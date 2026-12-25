@@ -3,13 +3,14 @@ import {
   alertStaff,
   confirmCardPayment,
   declineCardPayment,
+  markCardRefund,
   recordCardRefund,
   settleCardPayment,
 } from './card-payment';
 import {
   type CardPayment,
-  changeCardRefund,
   getCardPayment,
+  moveCardPayment,
   parseOrderReference,
   readCardPayment,
   sameMode,
@@ -21,6 +22,7 @@ import {
   findStoredCards,
   replaceStoredCard,
 } from './stored-card';
+import { TRPCError } from '@trpc/server';
 import { and, eq, sql } from 'drizzle-orm';
 import { createHash } from 'node:crypto';
 import { z } from 'zod';
@@ -29,10 +31,19 @@ import {
   saasSubscriptionEvents as events,
   saasPaymentTransactions as payments,
 } from '@/core-payments/schema/payments';
+import { sendStaffAlert } from '@/core/lib/email/staff-alert';
 import { createLogger } from '@/core/lib/infra/logger';
-import { db } from '@/server/db';
+import { type DbClient, db } from '@/server/db';
 
 const logger = createLogger('inovio-postback');
+/** Events that end a purchase or change a card on the word of the caller alone. */
+const NEEDS_PROOF = [
+  'CREDIT',
+  'REVERSAL',
+  'CHARGEBACK',
+  'BLACKLIST PAYMENT NUMBER',
+  'PAYMENT AAU UPDATE',
+];
 const record = z.record(z.string(), z.unknown());
 const nested = (value: unknown) => record.safeParse(value).data ?? {};
 
@@ -48,6 +59,8 @@ export interface InovioPostback {
   transId: string;
   reference: string;
   amountCents: number | null;
+  /** A credit after which nothing of the order is left at the gateway. */
+  allReturned: boolean;
   currency: string | null;
   customerId: string;
   cardId: string;
@@ -82,6 +95,7 @@ export function parseInovioPostback(raw: string): InovioPostback | null {
     }
     return '';
   };
+  const type = first(event.TYPE, event._TYPE, event['-TYPE']).toUpperCase();
   let amountCents: number | null = null;
   for (const value of [
     event.TRANS_AMOUNT,
@@ -91,15 +105,32 @@ export function parseInovioPostback(raw: string): InovioPostback | null {
     order.PO_VALUE_AUTHORIZED,
   ])
     amountCents ??= cents(gatewayText(value));
+  // The order totals of a credit describe the sale and what is left of it. The credited
+  // amount is its own negative line. More than one may include earlier credits.
+  if (type === 'CREDIT') {
+    const direct = first(event.TRANS_AMOUNT, transaction.TRANS_AMOUNT);
+    const returned = [order.LINE_ITEM]
+      .flat()
+      .map((line) => gatewayText(nested(line).LI_AMOUNT))
+      .filter((value) => value.startsWith('-'));
+    amountCents = direct
+      ? cents(direct)
+      : returned.length === 1
+        ? cents(returned[0]?.slice(1) ?? '')
+        : null;
+  }
+  const left = gatewayText(order.PO_VALUE);
   const currency = first(
     event.REQUEST_CURRENCY,
     event.CURR_CODE_ALPHA,
+    transaction.CURR_CODE_ALPHA,
     order.CURR_CODE_ALPHA,
-    order.REQUEST_CURRENCY
+    order.REQUEST_CURRENCY,
+    order.CURRENCY
   ).toLowerCase();
-  const last4 = first(event.PMT_L4, card.PMT_L4);
+  const last4 = first(event.PMT_L4, card.PMT_L4, card.PAYMENT_LAST4);
   return {
-    type: first(event.TYPE, event._TYPE, event['-TYPE']).toUpperCase(),
+    type,
     status: first(
       transaction.TRANS_STATUS_NAME,
       event.TRANS_STATUS_NAME
@@ -107,9 +138,10 @@ export function parseInovioPostback(raw: string): InovioPostback | null {
     transId: first(transaction.TRANS_ID, event.TRANS_ID),
     reference: first(order.PO_ID_XTL, event.PO_ID_XTL, event.XTL_ORDER_ID),
     amountCents,
+    allReturned: type === 'CREDIT' && /^0+(\.0+)?$/.test(left),
     currency: /^[a-z]{3}$/.test(currency) ? currency : null,
     customerId: first(event.CUST_ID, customer.CUST_ID),
-    cardId: first(event.PMT_ID, card.PMT_ID),
+    cardId: first(event.PMT_ID, card.PMT_ID, card.PAYMENT_ID),
     brand: first(event.CARD_BRAND_NAME, card.CARD_BRAND_NAME),
     last4: /^\d{4}$/.test(last4) ? last4 : '',
   };
@@ -179,8 +211,8 @@ async function updateStoredCard(event: InovioPostback, blocked: boolean) {
   return sealed.length > 0;
 }
 
-async function claimOnce(key: string) {
-  const inserted = await db
+async function claimOnce(key: string, client: DbClient = db) {
+  const inserted = await client
     .insert(events)
     .values({
       providerId: INOVIO,
@@ -198,7 +230,6 @@ async function refund(
   event: InovioPostback,
   raw: string
 ) {
-  const already = payment.state.refundedCents ?? 0;
   const forced = event.type !== 'CREDIT';
   // The holder disputes this card, so it must not be charged again anywhere.
   const renewal = renewalSchema.safeParse(payment.request.renewal).data;
@@ -212,38 +243,96 @@ async function refund(
       },
       true
     );
-  if (payment.state.stage === 'refunded') {
-    // Repeat a delivery that failed the first time.
+  if (forced) {
     await recordCardRefund(payment);
     return;
   }
-  const amount = event.amountCents ?? payment.amountCents;
-  const { refundOpen, refundEchoes } = payment.state;
-  // A part that staff sent back from here comes back as a report about it.
-  const own =
-    refundEchoes?.includes(amount) ||
-    (refundOpen === amount && already + amount < payment.amountCents);
-  if (forced || (!own && already + amount >= payment.amountCents)) {
-    await recordCardRefund(payment);
+  const { amountCents: amount, allReturned } = event;
+  if (
+    !event.transId ||
+    (amount === null && !allReturned) ||
+    (event.status && event.status !== 'APPROVED') ||
+    event.currency !== payment.currency.toLowerCase()
+  ) {
+    await alertStaff(
+      'Verify incomplete or mismatched Inovio credit at the gateway',
+      payment.id
+    );
     return;
   }
-  if (!(await claimOnce(createHash('sha256').update(raw).digest('hex'))))
-    return;
-  let echo = false;
-  await changeCardRefund(payment.id, (state) => {
+  const key = createHash('sha256')
+    .update(JSON.stringify(['credit', payment.id, event.transId]))
+    .digest('hex');
+  const result = await db.transaction(async (tx) => {
+    const [row] = await tx
+      .select()
+      .from(payments)
+      .where(and(eq(payments.id, payment.id), eq(payments.providerId, INOVIO)))
+      .limit(1)
+      .for('update');
+    const current = readCardPayment(row);
+    if (!current || !sameMode(current)) return null;
+    // A previous delivery may have failed after commit. Dispatch is itself idempotent.
+    if (current.state.stage === 'refunded') return current;
+    // Recognise receipts written before stable credit IDs were introduced.
+    const legacy =
+      INOVIO + ':postback:' + createHash('sha256').update(raw).digest('hex');
+    const [old] = await tx
+      .select({ id: events.id })
+      .from(events)
+      .where(
+        and(eq(events.providerId, INOVIO), eq(events.providerEventId, legacy))
+      )
+      .limit(1);
+    if (old || !(await claimOnce(key, tx))) return null;
+    const state = current.state;
     const echoes = state.refundEchoes ?? [];
-    const known = echoes.indexOf(amount);
-    if (known >= 0) {
-      echo = true;
-      return { refundEchoes: echoes.filter((_, index) => index !== known) };
-    }
-    echo = state.refundOpen === amount;
-    return {
-      refundedCents: (state.refundedCents ?? 0) + amount,
-      ...(echo && { refundOpen: null }),
-    };
+    const known = amount === null ? -1 : echoes.indexOf(amount);
+    const total = (state.refundedCents ?? 0) + (amount ?? 0);
+    const full = allReturned || (known < 0 && total === current.amountCents);
+    if (!full && known < 0 && total > current.amountCents) return 'review';
+    if (!full && state.stage !== 'settled')
+      throw new TRPCError({
+        code: 'PRECONDITION_FAILED',
+        message: 'Credit arrived before settlement',
+      });
+    const updated = full
+      ? await markCardRefund(current, tx)
+      : await moveCardPayment(
+          current,
+          ['settled'],
+          {
+            stage: 'settled',
+            ...(known >= 0
+              ? { refundEchoes: echoes.filter((_, index) => index !== known) }
+              : {
+                  refundedCents: total,
+                  ...(state.refundOpen === amount && { refundOpen: null }),
+                }),
+          },
+          {},
+          tx
+        );
+    if (!updated)
+      throw new TRPCError({
+        code: 'CONFLICT',
+        message: 'Credit could not be recorded',
+      });
+    if (full) return updated;
+    return known >= 0 || state.refundOpen === amount ? null : 'partial';
   });
-  if (echo) return;
+  if (result === null) return;
+  if (result === 'review') {
+    await alertStaff(
+      'Inovio credit exceeds the remaining amount. Check the payment',
+      payment.id
+    );
+    return;
+  }
+  if (result !== 'partial') {
+    await recordCardRefund(result);
+    return;
+  }
   await alertStaff(
     'Inovio credited a part of a payment. The purchase stays active',
     payment.id
@@ -252,8 +341,9 @@ async function refund(
 
 /**
  * Act on one postback. Throwing makes the route answer with an error, and Inovio sends
- * it again. The merchant account does not have to sign its calls. So an unsigned call is accepted, but it cannot make a purchase paid by
- * itself: it makes us ask the gateway, see `confirmCardPayment`.
+ * it again. The merchant account does not have to sign its calls. An unsigned result of a
+ * purchase only makes us ask the gateway, see `confirmCardPayment`. Everything that takes
+ * money or access back needs a signature.
  */
 export async function handleInovioPostback(
   raw: string,
@@ -261,6 +351,26 @@ export async function handleInovioPostback(
 ): Promise<string> {
   const event = parseInovioPostback(raw);
   if (!event) return 'unreadable';
+  // An unsigned call may only make us ask the gateway about a payment. Anybody can send
+  // one, so its alert is limited and names what to look up.
+  if (!signed && NEEDS_PROOF.includes(event.type)) {
+    const found = await findPayment(event);
+    logger.error('Unsigned Inovio event ignored', { type: event.type });
+    await sendStaffAlert(
+      'inovio-webhook',
+      new Error('Unsigned Inovio event ignored. Check the merchant portal'),
+      undefined,
+      {
+        kind: 'unverified',
+        diagnostics: {
+          type: event.type,
+          transactionId: found?.payment.id ?? 'unknown',
+          gatewayId: event.transId.slice(0, 40),
+        },
+      }
+    );
+    return 'unverified';
+  }
   switch (event.type) {
     case 'BLACKLIST PAYMENT NUMBER':
       await updateStoredCard(event, true);

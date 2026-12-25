@@ -22,7 +22,7 @@ import { saasPaymentTransactions as payments } from '@/core-payments/schema/paym
 import { TransactionStatus } from '@/core-payments/types/payment';
 import { sendStaffAlert } from '@/core/lib/email/staff-alert';
 import { createLogger } from '@/core/lib/infra/logger';
-import { db } from '@/server/db';
+import { type DbClient, db } from '@/server/db';
 
 const logger = createLogger('inovio-payments');
 
@@ -659,8 +659,8 @@ export async function cancelCardPayment(id: string, userId: string) {
 }
 
 /** Full refund or chargeback, whoever started it. */
-export async function recordCardRefund(payment: CardPayment) {
-  const reversed = await moveCardPayment(
+export async function markCardRefund(payment: CardPayment, tx: DbClient) {
+  return moveCardPayment(
     payment,
     // A refund can overtake its approval. The late approval must then find a closed payment.
     [
@@ -678,8 +678,16 @@ export async function recordCardRefund(payment: CardPayment) {
       refundedAt: new Date().toISOString(),
       refundedCents: payment.amountCents,
     },
-    { status: TransactionStatus.REFUNDED }
+    { status: TransactionStatus.REFUNDED },
+    tx
   );
+}
+
+export async function recordCardRefund(payment: CardPayment) {
+  const reversed =
+    payment.state.stage === 'refunded'
+      ? payment
+      : await markCardRefund(payment, db);
   const current = reversed ?? (await getCardPayment(payment.id));
   if (current?.state.stage !== 'refunded') return false;
   return deliverCardEvents(

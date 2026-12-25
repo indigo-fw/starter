@@ -110,6 +110,53 @@ it('reads every postback shape Inovio uses', () => {
   ).toBeNull();
 });
 
+it('reads a credit from the lines of the order, as the gateway sends it', () => {
+  const credit = (left: string, ...lines: string[]) =>
+    parseInovioPostback(
+      JSON.stringify({
+        EVENT: {
+          TYPE: 'CREDIT',
+          TRANS_ID: 56,
+          CUSTOMER: { CUST_ID: 7 },
+          PAYMENT: { PAYMENT_ID: 8, PAYMENT_LAST4: '1111' },
+          PURCHASE_ORDER: {
+            PO_ID_XTL: 'order',
+            CURRENCY: 'EUR',
+            PO_VALUE: left,
+            PO_VALUE_SETTLED: '19.99',
+            LINE_ITEM: lines.map((LI_AMOUNT) => ({ LI_AMOUNT })),
+          },
+        },
+      })
+    );
+  expect(credit('0', '19.99', '-19.99')).toMatchObject({
+    amountCents: 1999,
+    allReturned: true,
+    currency: 'eur',
+    transId: '56',
+    cardId: '8',
+    last4: '1111',
+  });
+  expect(credit('14.99', '19.99', '-5')).toMatchObject({
+    amountCents: 500,
+    allReturned: false,
+  });
+  // Neither the price of the sale nor a sum of several credits is taken for this one.
+  expect(credit('19.99', '19.99')).toMatchObject({
+    amountCents: null,
+    allReturned: false,
+  });
+  expect(credit('9.99', '19.99', '-5', '-5')?.amountCents).toBeNull();
+  expect(credit('0.00')).toMatchObject({
+    amountCents: null,
+    allReturned: true,
+  });
+  expect(
+    parseInovioPostback('{"TYPE":"PURCHASE","PURCHASE_ORDER":{"PO_VALUE":"0"}}')
+      ?.allReturned
+  ).toBe(false);
+});
+
 it('checks a card before it leaves the browser', () => {
   const now = new Date('2026-12-23T00:00:00Z');
   const card = { number: '4111 1111 1111 1111', expiry: '12/26', code: '123' };

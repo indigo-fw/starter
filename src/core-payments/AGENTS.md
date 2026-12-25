@@ -64,10 +64,13 @@ The code is passed on in that one request and is never stored, logged, queued or
 - `saved-cards.ts`: the cards a buyer may pay with again, only by the owner of the payment.
   Brand and last four digits are all the browser gets. A removed card is never charged again.
 - `card-events.ts`: one claim per outcome. Browser answer, postback and sweep may race.
-- `postback.ts`: a call without a valid signature is accepted unless
-  `INOVIO_POSTBACK_REQUIRE_SIGNATURE=true`, but its approval or decline only makes the app ask
-  the gateway, because the buyer can see the order reference. A credit of the full
-  amount ends the purchase, a partial one alerts staff.
+- `postback.ts` requires a valid signature for refunds, disputes and card updates.
+  Unsigned purchase results can only trigger a gateway lookup. With
+  `INOVIO_POSTBACK_REQUIRE_SIGNATURE=true` a missing secret returns 503.
+  A credit has a transaction ID of its own. Real ones carry no TRANS_AMOUNT: the amount is
+  the negative line of the order, and PO_VALUE is what is left of it, 0 after a full refund.
+  A locked payment and the receipt commit together. Credits without a readable amount,
+  with another currency or above the price go to staff.
 - `refundCardPayment` sends back all that is left or a part. A part keeps the purchase, and the
   report of the gateway about it is recognised by its amount and not counted again.
 - `renewals.ts` implements `RenewalProvider`. core-subscriptions decides when to charge

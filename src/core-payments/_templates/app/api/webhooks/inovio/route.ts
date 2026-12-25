@@ -17,11 +17,6 @@ const reply = (body: string, status: number) =>
     headers: { 'Content-Type': 'text/plain', 'Cache-Control': 'no-store' },
   });
 
-/**
- * Signatures are only required with
- * INOVIO_POSTBACK_REQUIRE_SIGNATURE=true and a known secret. Until then the log says
- * whether real calls are signed, so the owner can see when it is safe to require them.
- */
 export async function POST(request: Request) {
   if (Number(request.headers.get('content-length') ?? 0) > MAX_BYTES)
     return reply('ERROR', 413);
@@ -29,16 +24,18 @@ export async function POST(request: Request) {
   if (raw.length > MAX_BYTES) return reply('ERROR', 413);
   const secret = inovioPostbackSecret();
   const signed = verifyInovioPostback(raw, request.headers, secret);
+  const required =
+    process.env.INOVIO_POSTBACK_REQUIRE_SIGNATURE?.trim() === 'true';
+  if (required && !secret) {
+    logger.error('Inovio requires a postback secret');
+    return reply('ERROR', 503);
+  }
   if (isPostbackTest(raw))
     return secret && !signed
       ? reply('Signature verification failed', 400)
       : reply('100', 200);
   logger.info('Inovio postback received', { signed });
-  if (
-    !signed &&
-    secret &&
-    process.env.INOVIO_POSTBACK_REQUIRE_SIGNATURE?.trim() === 'true'
-  ) {
+  if (!signed && required) {
     logger.error('Inovio postback has no valid signature');
     await sendStaffAlert(
       'inovio-webhook',
