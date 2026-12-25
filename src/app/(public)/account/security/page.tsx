@@ -2,6 +2,7 @@
 
 import { useLayoutEffect, useRef, useState } from 'react';
 
+import { ConnectedApplications } from '@/core/components/ConnectedApplications';
 import { useConfirm } from '@/core/hooks';
 import { useHydrated } from '@/core/hooks/useHydrated';
 import { browserViewIdentity } from '@/core/lib/auth/browser-view';
@@ -378,6 +379,7 @@ function BrowserSecurity({ browserId }: { browserId: string }) {
           )}
         </div>
       </div>
+      <ConnectedApplications browserId={browserId} />
     </div>
   );
 }

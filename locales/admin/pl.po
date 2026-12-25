@@ -41,36 +41,36 @@ msgstr "Na razie nie ma autorów."
 
 #: src/app/dashboard/(panel)/authors/page.tsx:81
 #: src/app/dashboard/(panel)/authors/[id]/page.tsx:157
-#: src/app/dashboard/(panel)/cms/menus/page.tsx:105
-#: src/app/dashboard/(panel)/forms/page.tsx:129
+#: src/app/dashboard/(panel)/cms/menus/page.tsx:120
+#: src/app/dashboard/(panel)/forms/page.tsx:133
 #: src/app/dashboard/(panel)/forms/[id]/page.tsx:223
-#: src/app/dashboard/(panel)/organizations/page.tsx:199
-#: src/app/dashboard/(panel)/projects/page.tsx:123
-#: src/app/dashboard/(panel)/projects/page.tsx:189
+#: src/app/dashboard/(panel)/organizations/page.tsx:221
+#: src/app/dashboard/(panel)/projects/page.tsx:143
+#: src/app/dashboard/(panel)/projects/page.tsx:220
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:244
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:195
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:325
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:197
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:329
 #: src/app/dashboard/(panel)/settings/job-queue/page.tsx:86
 #: src/app/dashboard/(panel)/settings/job-queue/page.tsx:364
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:129
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:203
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:153
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:245
 #: src/app/dashboard/(panel)/store/new/page.tsx:101
-#: src/app/dashboard/(panel)/store/page.tsx:174
+#: src/app/dashboard/(panel)/store/page.tsx:207
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:393
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:547
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:589
 #: src/app/dashboard/(panel)/users/[id]/page.tsx:339
-#: src/components/admin/CategoryForm.tsx:335
-#: src/components/admin/PortfolioForm.tsx:359
-#: src/components/admin/TermForm.tsx:243
+#: src/components/admin/CategoryForm.tsx:394
+#: src/components/admin/PortfolioForm.tsx:427
+#: src/components/admin/TermForm.tsx:266
 #: src/core-authors/_templates/app/dashboard/(panel)/authors/page.tsx:71
 #: src/core-authors/_templates/app/dashboard/(panel)/authors/[id]/page.tsx:154
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:187
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:324
 #: src/core-multisite/_templates/app/dashboard/(panel)/settings/sites/page.tsx:80
 #: src/core-store/_templates/app/dashboard/(panel)/store/attributes/page.tsx:113
 #: src/core-store/_templates/app/dashboard/(panel)/store/attributes/page.tsx:198
 #: src/core-store/_templates/app/dashboard/(panel)/store/new/page.tsx:133
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:207
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:215
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:351
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:616
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:657
@@ -79,22 +79,22 @@ msgstr "Nazwa"
 
 #: src/app/dashboard/(panel)/authors/page.tsx:82
 #: src/app/dashboard/(panel)/authors/[id]/page.tsx:166
-#: src/app/dashboard/(panel)/cms/menus/page.tsx:106
-#: src/app/dashboard/(panel)/forms/page.tsx:130
+#: src/app/dashboard/(panel)/cms/menus/page.tsx:121
+#: src/app/dashboard/(panel)/forms/page.tsx:134
 #: src/app/dashboard/(panel)/forms/[id]/page.tsx:235
-#: src/app/dashboard/(panel)/organizations/page.tsx:211
+#: src/app/dashboard/(panel)/organizations/page.tsx:233
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:263
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:326
-#: src/app/dashboard/(panel)/settings/import/page.tsx:593
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:330
+#: src/app/dashboard/(panel)/settings/import/page.tsx:607
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:398
-#: src/components/admin/CategoryForm.tsx:348
-#: src/components/admin/CmsListView.tsx:782
-#: src/components/admin/PortfolioForm.tsx:372
-#: src/components/admin/ShowcaseForm.tsx:351
-#: src/components/admin/TermForm.tsx:256
+#: src/components/admin/CategoryForm.tsx:407
+#: src/components/admin/CmsListView.tsx:961
+#: src/components/admin/PortfolioForm.tsx:440
+#: src/components/admin/ShowcaseForm.tsx:411
+#: src/components/admin/TermForm.tsx:279
 #: src/core-authors/_templates/app/dashboard/(panel)/authors/page.tsx:72
 #: src/core-authors/_templates/app/dashboard/(panel)/authors/[id]/page.tsx:163
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:192
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:343
 #: src/core-multisite/_templates/app/dashboard/(panel)/settings/sites/create/page.tsx:50
 #: src/core-multisite/_templates/app/dashboard/(panel)/settings/sites/page.tsx:81
 #: src/core-multisite/_templates/app/dashboard/(panel)/settings/sites/[id]/page.tsx:173
@@ -103,7 +103,7 @@ msgid "Slug"
 msgstr "Ślimak"
 
 #: src/app/dashboard/(panel)/authors/page.tsx:83
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:179
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:181
 #: src/app/dashboard/(panel)/settings/billing/components/StaffWallet.tsx:446
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:175
 #: src/core-authors/_templates/app/dashboard/(panel)/authors/page.tsx:73
@@ -112,20 +112,20 @@ msgid "Actions"
 msgstr "Akcje"
 
 #: src/app/dashboard/(panel)/authors/page.tsx:109
-#: src/app/dashboard/(panel)/cms/menus/page.tsx:120
-#: src/app/dashboard/(panel)/projects/page.tsx:236
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:358
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:361
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:365
+#: src/app/dashboard/(panel)/cms/menus/page.tsx:142
+#: src/app/dashboard/(panel)/projects/page.tsx:283
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:360
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:363
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:369
 #: src/app/dashboard/(panel)/settings/discount-codes/page.tsx:791
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:231
-#: src/app/dashboard/(panel)/store/page.tsx:232
-#: src/components/admin/CmsListView.tsx:939
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:282
+#: src/app/dashboard/(panel)/store/page.tsx:279
+#: src/components/admin/CmsListView.tsx:1150
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:349
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:352
 #: src/core-authors/_templates/app/dashboard/(panel)/authors/page.tsx:99
 #: src/core-multisite/_templates/app/dashboard/(panel)/settings/sites/page.tsx:132
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:282
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:295
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/discount-codes/page.tsx:712
 msgid "Edit"
 msgstr "Edytuj"
@@ -137,40 +137,40 @@ msgstr "Usunąć tego autora?"
 
 #: src/app/dashboard/(panel)/authors/page.tsx:119
 #: src/app/dashboard/(panel)/authors/page.tsx:126
-#: src/app/dashboard/(panel)/cms/menus/page.tsx:127
-#: src/app/dashboard/(panel)/cms/menus/page.tsx:144
+#: src/app/dashboard/(panel)/cms/menus/page.tsx:151
+#: src/app/dashboard/(panel)/cms/menus/page.tsx:171
 #: src/app/dashboard/(panel)/cms/redirects/page.tsx:248
-#: src/app/dashboard/(panel)/forms/page.tsx:247
-#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:262
-#: src/app/dashboard/(panel)/media/page.tsx:295
-#: src/app/dashboard/(panel)/media/page.tsx:337
-#: src/app/dashboard/(panel)/notifications/page.tsx:162
-#: src/app/dashboard/(panel)/organizations/page.tsx:514
-#: src/app/dashboard/(panel)/projects/page.tsx:243
-#: src/app/dashboard/(panel)/projects/page.tsx:285
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:374
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:393
+#: src/app/dashboard/(panel)/forms/page.tsx:261
+#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:268
+#: src/app/dashboard/(panel)/media/page.tsx:299
+#: src/app/dashboard/(panel)/media/page.tsx:349
+#: src/app/dashboard/(panel)/notifications/page.tsx:164
+#: src/app/dashboard/(panel)/organizations/page.tsx:631
+#: src/app/dashboard/(panel)/projects/page.tsx:295
+#: src/app/dashboard/(panel)/projects/page.tsx:344
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:378
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:397
 #: src/app/dashboard/(panel)/settings/discount-codes/page.tsx:806
 #: src/app/dashboard/(panel)/settings/discount-codes/page.tsx:828
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:238
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:255
-#: src/app/dashboard/(panel)/store/page.tsx:239
-#: src/app/dashboard/(panel)/store/page.tsx:281
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:291
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:310
+#: src/app/dashboard/(panel)/store/page.tsx:288
+#: src/app/dashboard/(panel)/store/page.tsx:338
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:363
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:565
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:632
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:643
-#: src/components/admin/CmsListView.tsx:1005
+#: src/components/admin/CmsListView.tsx:1228
 #: src/core-authors/_templates/app/dashboard/(panel)/authors/page.tsx:109
 #: src/core-authors/_templates/app/dashboard/(panel)/authors/page.tsx:116
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:293
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:337
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:322
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:372
 #: src/core-multisite/_templates/app/dashboard/(panel)/settings/sites/[id]/page.tsx:93
 #: src/core-store/_templates/app/dashboard/(panel)/store/attributes/page.tsx:246
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:376
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:289
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:334
-#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:197
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:413
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:304
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:354
+#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:223
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:329
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:634
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:846
@@ -181,9 +181,9 @@ msgid "Delete"
 msgstr "Usuń"
 
 #: src/app/dashboard/(panel)/authors/page.tsx:141
-#: src/app/dashboard/(panel)/cms/activity/page.tsx:159
-#: src/app/dashboard/(panel)/projects/page.tsx:265
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:306
+#: src/app/dashboard/(panel)/cms/activity/page.tsx:187
+#: src/app/dashboard/(panel)/projects/page.tsx:317
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:308
 #: src/app/dashboard/(panel)/users/[id]/page.tsx:471
 #: src/app/dashboard/(panel)/users/[id]/page.tsx:553
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:299
@@ -191,13 +191,13 @@ msgid "Page {page} of {totalPages}"
 msgstr "Strona {page} z {totalPages}"
 
 #: src/app/dashboard/(panel)/authors/page.tsx:150
-#: src/components/admin/CmsListView.tsx:972
+#: src/components/admin/CmsListView.tsx:1189
 msgid "Previous page"
 msgstr "Previous page"
 
 #: src/app/dashboard/(panel)/authors/page.tsx:159
 #: src/app/dashboard/(panel)/users/page.tsx:728
-#: src/components/admin/CmsListView.tsx:980
+#: src/components/admin/CmsListView.tsx:1199
 msgid "Next page"
 msgstr "Następna strona"
 
@@ -213,13 +213,13 @@ msgstr "Autor zapisany"
 
 #: src/app/dashboard/(panel)/authors/[id]/page.tsx:130
 #: src/app/dashboard/(panel)/settings/email-templates/page.tsx:227
-#: src/app/dashboard/(panel)/settings/import/page.tsx:519
-#: src/app/dashboard/(panel)/settings/import/page.tsx:672
-#: src/components/admin/CategoryForm.tsx:289
-#: src/components/admin/PortfolioForm.tsx:313
-#: src/components/admin/PostForm.tsx:862
-#: src/components/admin/ShowcaseForm.tsx:292
-#: src/components/admin/TermForm.tsx:199
+#: src/app/dashboard/(panel)/settings/import/page.tsx:528
+#: src/app/dashboard/(panel)/settings/import/page.tsx:686
+#: src/components/admin/CategoryForm.tsx:348
+#: src/components/admin/PortfolioForm.tsx:381
+#: src/components/admin/PostForm.tsx:998
+#: src/components/admin/ShowcaseForm.tsx:352
+#: src/components/admin/TermForm.tsx:222
 msgid "Back"
 msgstr "Wstecz"
 
@@ -229,14 +229,14 @@ msgid "Edit Author"
 msgstr "Edytuj autora"
 
 #: src/app/dashboard/(panel)/authors/[id]/page.tsx:148
-#: src/app/dashboard/(panel)/cms/menus/page.tsx:80
+#: src/app/dashboard/(panel)/cms/menus/page.tsx:92
 #: src/app/dashboard/(panel)/cms/redirects/page.tsx:398
-#: src/app/dashboard/(panel)/organizations/page.tsx:187
-#: src/app/dashboard/(panel)/organizations/page.tsx:225
-#: src/app/dashboard/(panel)/projects/page.tsx:148
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:299
+#: src/app/dashboard/(panel)/organizations/page.tsx:208
+#: src/app/dashboard/(panel)/organizations/page.tsx:255
+#: src/app/dashboard/(panel)/projects/page.tsx:172
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:303
 #: src/app/dashboard/(panel)/settings/discount-codes/page.tsx:703
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:181
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:219
 #: src/app/dashboard/(panel)/store/new/page.tsx:91
 #: src/core-authors/_templates/app/dashboard/(panel)/authors/[id]/page.tsx:146
 #: src/core-store/_templates/app/dashboard/(panel)/store/new/page.tsx:121
@@ -246,22 +246,22 @@ msgstr "Utwórz"
 
 #: src/app/dashboard/(panel)/authors/[id]/page.tsx:148
 #: src/app/dashboard/(panel)/forms/[id]/page.tsx:211
-#: src/app/dashboard/(panel)/projects/page.tsx:148
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:387
+#: src/app/dashboard/(panel)/projects/page.tsx:172
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:389
 #: src/app/dashboard/(panel)/settings/email-templates/page.tsx:260
-#: src/app/dashboard/(panel)/settings/page.tsx:216
+#: src/app/dashboard/(panel)/settings/page.tsx:234
 #: src/app/dashboard/(panel)/settings/translations/page.tsx:193
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:371
-#: src/components/admin/CategoryForm.tsx:310
-#: src/components/admin/PortfolioForm.tsx:334
-#: src/components/admin/PostForm.tsx:907
-#: src/components/admin/ShowcaseForm.tsx:313
-#: src/components/admin/TermForm.tsx:220
+#: src/components/admin/CategoryForm.tsx:369
+#: src/components/admin/PortfolioForm.tsx:402
+#: src/components/admin/PostForm.tsx:1043
+#: src/components/admin/ShowcaseForm.tsx:373
+#: src/components/admin/TermForm.tsx:243
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:378
 #: src/core-authors/_templates/app/dashboard/(panel)/authors/[id]/page.tsx:146
 #: src/core-multisite/_templates/app/dashboard/(panel)/settings/sites/[id]/page.tsx:181
 #: src/core-store/_templates/app/dashboard/(panel)/store/attributes/page.tsx:169
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:222
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:250
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:337
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:825
 msgid "Save"
@@ -278,7 +278,7 @@ msgid "Avatar"
 msgstr "Avatar"
 
 #: src/app/dashboard/(panel)/authors/[id]/page.tsx:199
-#: src/app/dashboard/(panel)/organizations/page.tsx:436
+#: src/app/dashboard/(panel)/organizations/page.tsx:532
 #: src/app/dashboard/(panel)/settings/job-queue/page.tsx:419
 #: src/core-authors/_templates/app/dashboard/(panel)/authors/[id]/page.tsx:196
 #: src/core-multisite/_templates/app/dashboard/(panel)/settings/sites/[id]/page.tsx:119
@@ -315,91 +315,91 @@ msgstr "LinkedIn"
 msgid "Could not load author."
 msgstr "Could not load author."
 
-#: src/app/dashboard/(panel)/cms/activity/page.tsx:51
-#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:108
+#: src/app/dashboard/(panel)/cms/activity/page.tsx:62
+#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:129
 msgid "Activity Log"
 msgstr "Dziennik aktywności"
 
-#: src/app/dashboard/(panel)/cms/activity/page.tsx:62
+#: src/app/dashboard/(panel)/cms/activity/page.tsx:78
 msgid "All types"
 msgstr "Wszystkie typy"
 
-#: src/app/dashboard/(panel)/cms/activity/page.tsx:72
+#: src/app/dashboard/(panel)/cms/activity/page.tsx:93
 msgid "All actions"
 msgstr "Wszystkie akcje"
 
-#: src/app/dashboard/(panel)/cms/activity/page.tsx:86
+#: src/app/dashboard/(panel)/cms/activity/page.tsx:109
 msgid "Filter by user..."
 msgstr "Filtruj wg użytkownika..."
 
-#: src/app/dashboard/(panel)/cms/activity/page.tsx:104
+#: src/app/dashboard/(panel)/cms/activity/page.tsx:127
 #: src/app/dashboard/(panel)/cms/redirects/page.tsx:133
-#: src/app/dashboard/(panel)/forms/page.tsx:111
+#: src/app/dashboard/(panel)/forms/page.tsx:113
 #: src/app/dashboard/(panel)/settings/billing/components/StaffWallet.tsx:63
 #: src/app/dashboard/(panel)/settings/chat/conversations/page.tsx:121
 #: src/app/dashboard/(panel)/settings/translations/page.tsx:77
-#: src/app/dashboard/(panel)/store/orders/page.tsx:128
-#: src/app/dashboard/(panel)/store/page.tsx:136
+#: src/app/dashboard/(panel)/store/orders/page.tsx:160
+#: src/app/dashboard/(panel)/store/page.tsx:156
 #: src/app/dashboard/(panel)/users/page.tsx:274
 #: src/components/admin/AdminSidebar.tsx:227
 #: src/components/admin/AdminSidebar.tsx:398
-#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:181
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:174
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:284
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:251
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:156
+#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:203
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:184
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:316
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:286
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:164
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/StaffWallet.tsx:63
 msgid "Search"
 msgstr "Szukaj"
 
-#: src/app/dashboard/(panel)/cms/activity/page.tsx:117
+#: src/app/dashboard/(panel)/cms/activity/page.tsx:140
 msgid "No activity recorded yet."
 msgstr "Brak zarejestrowanej aktywności."
 
-#: src/app/dashboard/(panel)/cms/activity/page.tsx:123
+#: src/app/dashboard/(panel)/cms/activity/page.tsx:146
 #: src/app/dashboard/(panel)/users/[id]/page.tsx:520
-#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:225
+#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:249
 msgid "Time"
 msgstr "Czas"
 
-#: src/app/dashboard/(panel)/cms/activity/page.tsx:124
+#: src/app/dashboard/(panel)/cms/activity/page.tsx:147
 #: src/app/dashboard/(panel)/users/[id]/page.tsx:521
-#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:223
+#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:247
 msgid "Action"
 msgstr "Akcja"
 
-#: src/app/dashboard/(panel)/cms/activity/page.tsx:125
-#: src/app/dashboard/(panel)/organizations/page.tsx:399
+#: src/app/dashboard/(panel)/cms/activity/page.tsx:148
+#: src/app/dashboard/(panel)/organizations/page.tsx:477
 #: src/app/dashboard/(panel)/settings/chat/conversations/page.tsx:147
 #: src/app/dashboard/(panel)/settings/chat/stats/page.tsx:253
-#: src/app/dashboard/(panel)/settings/support/page.tsx:678
+#: src/app/dashboard/(panel)/settings/support/page.tsx:680
 #: src/app/dashboard/(panel)/users/page.tsx:331
 #: src/components/admin/AdminSidebar.tsx:245
 #: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/conversations/page.tsx:110
 #: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/stats/page.tsx:253
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:678
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:680
 msgid "User"
 msgstr "Użytkownik"
 
-#: src/app/dashboard/(panel)/cms/activity/page.tsx:126
+#: src/app/dashboard/(panel)/cms/activity/page.tsx:149
 #: src/app/dashboard/(panel)/cms/redirects/page.tsx:153
 #: src/app/dashboard/(panel)/forms/[id]/page.tsx:356
 #: src/app/dashboard/(panel)/settings/billing/components/DiscountCodesTable.tsx:66
 #: src/app/dashboard/(panel)/settings/chat/stats/page.tsx:324
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:327
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:331
 #: src/app/dashboard/(panel)/settings/discount-codes/page.tsx:427
 #: src/app/dashboard/(panel)/settings/discount-codes/page.tsx:732
 #: src/app/dashboard/(panel)/store/new/page.tsx:105
-#: src/app/dashboard/(panel)/store/page.tsx:175
+#: src/app/dashboard/(panel)/store/page.tsx:208
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:402
 #: src/app/dashboard/(panel)/users/[id]/page.tsx:522
 #: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/stats/page.tsx:324
 #: src/core-store/_templates/app/dashboard/(panel)/store/attributes/page.tsx:126
 #: src/core-store/_templates/app/dashboard/(panel)/store/attributes/page.tsx:200
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:151
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:312
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:158
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:346
 #: src/core-store/_templates/app/dashboard/(panel)/store/new/page.tsx:143
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:208
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:216
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:373
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/DiscountCodesTable.tsx:66
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/discount-codes/page.tsx:397
@@ -407,65 +407,65 @@ msgstr "Użytkownik"
 msgid "Type"
 msgstr "Typ"
 
-#: src/app/dashboard/(panel)/cms/activity/page.tsx:127
+#: src/app/dashboard/(panel)/cms/activity/page.tsx:150
 #: src/app/dashboard/(panel)/users/[id]/page.tsx:523
 msgid "Entity"
 msgstr "Encja"
 
-#: src/app/dashboard/(panel)/cms/menus/page.tsx:25
+#: src/app/dashboard/(panel)/cms/menus/page.tsx:29
 msgid "Menu created"
 msgstr "Menu utworzone"
 
-#: src/app/dashboard/(panel)/cms/menus/page.tsx:35
+#: src/app/dashboard/(panel)/cms/menus/page.tsx:39
 msgid "Menu deleted"
 msgstr "Menu usunięte"
 
-#: src/app/dashboard/(panel)/cms/menus/page.tsx:51
+#: src/app/dashboard/(panel)/cms/menus/page.tsx:56
 msgid "Menus"
 msgstr "Menu"
 
-#: src/app/dashboard/(panel)/cms/menus/page.tsx:58
+#: src/app/dashboard/(panel)/cms/menus/page.tsx:64
 msgid "New Menu"
 msgstr "Nowe menu"
 
-#: src/app/dashboard/(panel)/cms/menus/page.tsx:70
+#: src/app/dashboard/(panel)/cms/menus/page.tsx:80
 #: src/app/dashboard/(panel)/cms/menus/[id]/page.tsx:73
 msgid "Menu name"
 msgstr "Nazwa menu"
 
-#: src/app/dashboard/(panel)/cms/menus/page.tsx:87
+#: src/app/dashboard/(panel)/cms/menus/page.tsx:102
 #: src/app/dashboard/(panel)/cms/redirects/page.tsx:88
-#: src/app/dashboard/(panel)/organizations/page.tsx:228
-#: src/app/dashboard/(panel)/organizations/page.tsx:474
-#: src/app/dashboard/(panel)/projects/page.tsx:151
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:415
+#: src/app/dashboard/(panel)/organizations/page.tsx:262
+#: src/app/dashboard/(panel)/organizations/page.tsx:578
+#: src/app/dashboard/(panel)/projects/page.tsx:179
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:417
 #: src/app/dashboard/(panel)/settings/billing/components/StaffWallet.tsx:412
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:306
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:310
 #: src/app/dashboard/(panel)/settings/discount-codes/page.tsx:711
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:184
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:226
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:616
 #: src/app/dashboard/(panel)/users/page.tsx:576
 #: src/components/admin/BlockUserDialog.tsx:71
 #: src/components/admin/ReasonDialog.tsx:47
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:406
 #: src/core-store/_templates/app/dashboard/(panel)/store/attributes/page.tsx:172
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:225
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:429
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:257
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:486
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:703
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/StaffWallet.tsx:412
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/discount-codes/page.tsx:644
 msgid "Cancel"
 msgstr "Anuluj"
 
-#: src/app/dashboard/(panel)/cms/menus/page.tsx:99
+#: src/app/dashboard/(panel)/cms/menus/page.tsx:114
 msgid "No menus yet. Create your first one."
 msgstr "Brak menu. Utwórz pierwsze."
 
-#: src/app/dashboard/(panel)/cms/menus/page.tsx:142
+#: src/app/dashboard/(panel)/cms/menus/page.tsx:166
 msgid "Delete menu?"
 msgstr "Usunąć menu?"
 
-#: src/app/dashboard/(panel)/cms/menus/page.tsx:143
+#: src/app/dashboard/(panel)/cms/menus/page.tsx:167
 msgid "\"{name}\" and all its items will be permanently deleted."
 msgstr "\"{name}\" i wszystkie jego elementy zostaną trwale usunięte."
 
@@ -515,8 +515,8 @@ msgid "Old Slug"
 msgstr "Stary slug"
 
 #: src/app/dashboard/(panel)/cms/redirects/page.tsx:152
-#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:224
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:203
+#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:248
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:213
 msgid "Target"
 msgstr "Cel"
 
@@ -525,22 +525,22 @@ msgid "Prefix"
 msgstr "Prefiks"
 
 #: src/app/dashboard/(panel)/cms/redirects/page.tsx:155
-#: src/app/dashboard/(panel)/forms/page.tsx:134
-#: src/app/dashboard/(panel)/projects/page.tsx:191
+#: src/app/dashboard/(panel)/forms/page.tsx:138
+#: src/app/dashboard/(panel)/projects/page.tsx:222
 #: src/app/dashboard/(panel)/settings/billing/components/ChurnedSubscriptionsTable.tsx:174
 #: src/app/dashboard/(panel)/settings/billing/components/SubscriptionsTable.tsx:96
 #: src/app/dashboard/(panel)/settings/billing/components/SubscriptionsTable.tsx:146
 #: src/app/dashboard/(panel)/settings/billing/components/SubscriptionsTable.tsx:158
 #: src/app/dashboard/(panel)/settings/job-queue/page.tsx:365
-#: src/app/dashboard/(panel)/settings/support/page.tsx:410
+#: src/app/dashboard/(panel)/settings/support/page.tsx:412
 #: src/app/dashboard/(panel)/settings/support/[id]/page.tsx:682
-#: src/components/admin/CmsListView.tsx:801
+#: src/components/admin/CmsListView.tsx:984
 #: src/core-multisite/_templates/app/dashboard/(panel)/settings/sites/page.tsx:83
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/ChurnedSubscriptionsTable.tsx:174
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/SubscriptionsTable.tsx:96
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/SubscriptionsTable.tsx:146
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/SubscriptionsTable.tsx:158
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:410
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:412
 #: src/core-support/_templates/app/dashboard/(panel)/settings/support/[id]/page.tsx:682
 msgid "Created"
 msgstr "Utworzono"
@@ -550,19 +550,19 @@ msgid "Delete redirect"
 msgstr "Usuń przekierowanie"
 
 #: src/app/dashboard/(panel)/cms/redirects/page.tsx:213
-#: src/app/dashboard/(panel)/forms/page.tsx:217
-#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:234
-#: src/app/dashboard/(panel)/media/page.tsx:311
-#: src/app/dashboard/(panel)/store/orders/page.tsx:217
-#: src/app/dashboard/(panel)/store/page.tsx:256
+#: src/app/dashboard/(panel)/forms/page.tsx:227
+#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:236
+#: src/app/dashboard/(panel)/media/page.tsx:315
+#: src/app/dashboard/(panel)/store/orders/page.tsx:272
+#: src/app/dashboard/(panel)/store/page.tsx:305
 #: src/app/dashboard/(panel)/users/page.tsx:520
-#: src/components/admin/CmsListView.tsx:966
-#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:290
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:310
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:396
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:376
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:306
-#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:213
+#: src/components/admin/CmsListView.tsx:1179
+#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:326
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:339
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:433
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:416
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:321
+#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:239
 msgid "Page {page} of {totalPages} ({total} total)"
 msgstr "Strona {page} z {totalPages} (łącznie: {total})"
 
@@ -626,50 +626,50 @@ msgstr "{created} created, {skipped} already there."
 msgid "No such page:"
 msgstr "No such page:"
 
-#: src/app/dashboard/(panel)/forms/page.tsx:46
+#: src/app/dashboard/(panel)/forms/page.tsx:47
 msgid "Form deleted"
 msgstr "Formularz usunięty"
 
-#: src/app/dashboard/(panel)/forms/page.tsx:74
+#: src/app/dashboard/(panel)/forms/page.tsx:75
 msgid "Forms"
 msgstr "Formularze"
 
-#: src/app/dashboard/(panel)/forms/page.tsx:79
+#: src/app/dashboard/(panel)/forms/page.tsx:80
 #: src/app/dashboard/(panel)/forms/[id]/page.tsx:197
 msgid "New Form"
 msgstr "Nowy formularz"
 
-#: src/app/dashboard/(panel)/forms/page.tsx:93
+#: src/app/dashboard/(panel)/forms/page.tsx:95
 msgid "Search forms..."
 msgstr "Szukaj formularzy..."
 
-#: src/app/dashboard/(panel)/forms/page.tsx:123
+#: src/app/dashboard/(panel)/forms/page.tsx:126
 msgid "No forms found."
 msgstr "Nie znaleziono formularzy."
 
-#: src/app/dashboard/(panel)/forms/page.tsx:123
+#: src/app/dashboard/(panel)/forms/page.tsx:127
 msgid "No forms yet. Create your first form."
 msgstr "Brak formularzy. Utwórz pierwszy formularz."
 
-#: src/app/dashboard/(panel)/forms/page.tsx:131
+#: src/app/dashboard/(panel)/forms/page.tsx:135
 #: src/app/dashboard/(panel)/forms/[id]/page.tsx:292
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:112
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:227
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:114
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:229
 #: src/app/dashboard/(panel)/settings/billing/components/DiscountCodesTable.tsx:99
 #: src/app/dashboard/(panel)/settings/billing/components/SubscriptionSummary.tsx:80
 #: src/app/dashboard/(panel)/settings/chat/conversations/page.tsx:87
 #: src/app/dashboard/(panel)/settings/chat/queue/page.tsx:131
 #: src/app/dashboard/(panel)/settings/discount-codes/page.tsx:691
 #: src/app/dashboard/(panel)/settings/discount-codes/page.tsx:776
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:175
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:216
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:207
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:267
 #: src/app/dashboard/(panel)/users/page.tsx:410
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:110
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:223
 #: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/conversations/page.tsx:83
 #: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/queue/page.tsx:131
 #: src/core-multisite/_templates/app/dashboard/(panel)/settings/sites/page.tsx:27
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:363
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:402
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/DiscountCodesTable.tsx:99
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/SubscriptionSummary.tsx:80
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/discount-codes/page.tsx:624
@@ -677,35 +677,35 @@ msgstr "Brak formularzy. Utwórz pierwszy formularz."
 msgid "Active"
 msgstr "Aktywny"
 
-#: src/app/dashboard/(panel)/forms/page.tsx:132
+#: src/app/dashboard/(panel)/forms/page.tsx:136
 #: src/app/dashboard/(panel)/forms/[id]/page.tsx:304
 msgid "Fields"
 msgstr "Pola"
 
-#: src/app/dashboard/(panel)/forms/page.tsx:133
-#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:135
+#: src/app/dashboard/(panel)/forms/page.tsx:137
+#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:136
 msgid "Submissions"
 msgstr "Zgłoszenia"
 
-#: src/app/dashboard/(panel)/forms/page.tsx:162
-#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:203
+#: src/app/dashboard/(panel)/forms/page.tsx:169
+#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:205
 msgid "Yes"
 msgstr "Tak"
 
-#: src/app/dashboard/(panel)/forms/page.tsx:167
-#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:204
+#: src/app/dashboard/(panel)/forms/page.tsx:174
+#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:206
 msgid "No"
 msgstr "Nie"
 
-#: src/app/dashboard/(panel)/forms/page.tsx:190
+#: src/app/dashboard/(panel)/forms/page.tsx:197
 msgid "Edit form"
 msgstr "Edytuj formularz"
 
-#: src/app/dashboard/(panel)/forms/page.tsx:199
+#: src/app/dashboard/(panel)/forms/page.tsx:209
 msgid "Delete form"
 msgstr "Usuń formularz"
 
-#: src/app/dashboard/(panel)/forms/page.tsx:243
+#: src/app/dashboard/(panel)/forms/page.tsx:257
 msgid "Delete form?"
 msgstr "Usunąć formularz?"
 
@@ -834,156 +834,156 @@ msgid "API endpoint for direct submissions:"
 msgstr "Endpoint API do bezpośrednich zgłoszeń:"
 
 #: src/app/dashboard/(panel)/forms/[id]/page.tsx:509
-#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:113
+#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:114
 msgid "Form not found."
 msgstr "Formularz nie znaleziony."
 
-#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:43
+#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:44
 msgid "Submission deleted"
 msgstr "Zgłoszenie usunięte"
 
-#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:72
+#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:73
 msgid "Export downloaded"
 msgstr "Eksport pobrany"
 
-#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:74
-#: src/components/admin/CmsListView.tsx:347
-#: src/components/admin/CmsListView.tsx:380
+#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:75
+#: src/components/admin/CmsListView.tsx:431
+#: src/components/admin/CmsListView.tsx:466
 msgid "Export failed"
 msgstr "Eksport nie powiódł się"
 
-#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:146
+#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:147
 msgid "CSV"
 msgstr "CSV"
 
-#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:153
+#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:154
 msgid "JSON"
 msgstr "JSON"
 
-#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:167
+#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:169
 msgid "No submissions yet."
 msgstr "Brak zgłoszeń."
 
-#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:174
+#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:176
 msgid "Submitted"
 msgstr "Wysłano"
 
-#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:180
+#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:182
 msgid "IP"
 msgstr "IP"
 
-#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:216
+#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:218
 msgid "Delete submission"
 msgstr "Usuń zgłoszenie"
 
-#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:260
+#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:266
 msgid "Delete submission?"
 msgstr "Usunąć zgłoszenie?"
 
-#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:261
+#: src/app/dashboard/(panel)/forms/[id]/submissions/page.tsx:267
 msgid "Delete this submission? This cannot be undone."
 msgstr "Usunąć to zgłoszenie? Tej operacji nie można cofnąć."
 
-#: src/app/dashboard/(panel)/media/page.tsx:67
+#: src/app/dashboard/(panel)/media/page.tsx:68
 msgid "File deleted"
 msgstr "Plik usunięty"
 
-#: src/app/dashboard/(panel)/media/page.tsx:94
+#: src/app/dashboard/(panel)/media/page.tsx:95
 msgid "Upload failed"
 msgstr "Przesyłanie nie powiodło się"
 
-#: src/app/dashboard/(panel)/media/page.tsx:110
+#: src/app/dashboard/(panel)/media/page.tsx:111
 msgid "Failed to upload {name}"
 msgstr "Nie udało się przesłać {name}"
 
-#: src/app/dashboard/(panel)/media/page.tsx:115
+#: src/app/dashboard/(panel)/media/page.tsx:117
 msgid "1 file uploaded"
 msgid_plural "{count} files uploaded"
 msgstr[0] "1 file uploaded"
 msgstr[1] "{count} files uploaded"
 
-#: src/app/dashboard/(panel)/media/page.tsx:164
+#: src/app/dashboard/(panel)/media/page.tsx:168
 msgid "Media Library"
 msgstr "Biblioteka mediów"
 
-#: src/app/dashboard/(panel)/media/page.tsx:184
+#: src/app/dashboard/(panel)/media/page.tsx:189
 msgid "Uploading..."
 msgstr "Przesyłanie..."
 
-#: src/app/dashboard/(panel)/media/page.tsx:184
+#: src/app/dashboard/(panel)/media/page.tsx:189
 msgid "Upload"
 msgstr "Prześlij"
 
-#: src/app/dashboard/(panel)/media/page.tsx:220
+#: src/app/dashboard/(panel)/media/page.tsx:227
 msgid "No media files yet."
 msgstr "Brak plików multimedialnych."
 
-#: src/app/dashboard/(panel)/media/page.tsx:226
+#: src/app/dashboard/(panel)/media/page.tsx:234
 msgid "Upload your first file"
 msgstr "Prześlij pierwszy plik"
 
-#: src/app/dashboard/(panel)/media/page.tsx:279
+#: src/app/dashboard/(panel)/media/page.tsx:283
 msgid "Copy URL"
 msgstr "Kopiuj URL"
 
-#: src/app/dashboard/(panel)/media/page.tsx:335
+#: src/app/dashboard/(panel)/media/page.tsx:345
 msgid "Delete file?"
 msgstr "Usunąć plik?"
 
-#: src/app/dashboard/(panel)/media/page.tsx:336
+#: src/app/dashboard/(panel)/media/page.tsx:346
 msgid "\"{name}\" will be deleted."
 msgstr "\"{name}\" zostanie usunięty."
 
-#: src/app/dashboard/(panel)/notifications/page.tsx:45
+#: src/app/dashboard/(panel)/notifications/page.tsx:46
 msgid "Notifications"
 msgstr "Powiadomienia"
 
-#: src/app/dashboard/(panel)/notifications/page.tsx:53
+#: src/app/dashboard/(panel)/notifications/page.tsx:55
 msgid "Mark all read"
 msgstr "Oznacz wszystkie jako przeczytane"
 
-#: src/app/dashboard/(panel)/notifications/page.tsx:62
+#: src/app/dashboard/(panel)/notifications/page.tsx:64
 msgid "Notifications on this browser"
 msgstr "Powiadomienia w tej przeglądarce"
 
-#: src/app/dashboard/(panel)/notifications/page.tsx:63
+#: src/app/dashboard/(panel)/notifications/page.tsx:65
 msgid "Only a generic alert appears on the lock screen. Anyone using this browser can see it."
 msgstr "Na ekranie blokady pojawi się tylko ogólne powiadomienie. Może je zobaczyć każdy, kto używa tej przeglądarki."
 
-#: src/app/dashboard/(panel)/notifications/page.tsx:66
+#: src/app/dashboard/(panel)/notifications/page.tsx:68
 msgid "Turn on browser alerts"
 msgstr "Włącz powiadomienia w przeglądarce"
 
-#: src/app/dashboard/(panel)/notifications/page.tsx:67
+#: src/app/dashboard/(panel)/notifications/page.tsx:69
 msgid "Turn off browser alerts"
 msgstr "Wyłącz powiadomienia w przeglądarce"
 
-#: src/app/dashboard/(panel)/notifications/page.tsx:68
+#: src/app/dashboard/(panel)/notifications/page.tsx:70
 msgid "Notifications are blocked. Allow them in your browser settings first."
 msgstr "Powiadomienia są zablokowane. Najpierw zezwól na nie w ustawieniach przeglądarki."
 
-#: src/app/dashboard/(panel)/notifications/page.tsx:71
+#: src/app/dashboard/(panel)/notifications/page.tsx:73
 msgid "Could not update browser alerts. Check your account and browser settings."
 msgstr "Nie udało się zmienić powiadomień. Sprawdź ustawienia konta i przeglądarki."
 
-#: src/app/dashboard/(panel)/notifications/page.tsx:74
+#: src/app/dashboard/(panel)/notifications/page.tsx:76
 msgid "Check again"
 msgstr "Sprawdź ponownie"
 
-#: src/app/dashboard/(panel)/notifications/page.tsx:75
+#: src/app/dashboard/(panel)/notifications/page.tsx:77
 msgid "Checking this browser..."
 msgstr "Sprawdzanie przeglądarki..."
 
-#: src/app/dashboard/(panel)/notifications/page.tsx:76
+#: src/app/dashboard/(panel)/notifications/page.tsx:78
 msgid "Browser alerts are off"
 msgstr "Powiadomienia w przeglądarce są wyłączone"
 
-#: src/app/dashboard/(panel)/notifications/page.tsx:77
+#: src/app/dashboard/(panel)/notifications/page.tsx:79
 msgid "Browser alerts are on"
 msgstr "Powiadomienia w przeglądarce są włączone"
 
-#: src/app/dashboard/(panel)/notifications/page.tsx:81
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:146
+#: src/app/dashboard/(panel)/notifications/page.tsx:83
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:148
 #: src/app/dashboard/(panel)/settings/billing/components/ChurnedSubscriptionsTable.tsx:153
 #: src/app/dashboard/(panel)/settings/billing/components/RecentTransactionsTable.tsx:63
 #: src/app/dashboard/(panel)/settings/billing/components/StaffWallet.tsx:185
@@ -1005,7 +1005,7 @@ msgstr "Powiadomienia w przeglądarce są włączone"
 msgid "Loading..."
 msgstr "Ładowanie..."
 
-#: src/app/dashboard/(panel)/notifications/page.tsx:86
+#: src/app/dashboard/(panel)/notifications/page.tsx:88
 #: src/app/dashboard/(panel)/settings/discount-codes/page.tsx:164
 #: src/app/dashboard/(panel)/settings/discount-codes/page.tsx:186
 #: src/app/dashboard/(panel)/settings/discount-codes/page.tsx:208
@@ -1018,8 +1018,8 @@ msgstr "Ładowanie..."
 msgid "Error"
 msgstr "Błąd"
 
-#: src/app/dashboard/(panel)/notifications/page.tsx:96
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:142
+#: src/app/dashboard/(panel)/notifications/page.tsx:98
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:144
 #: src/app/dashboard/(panel)/settings/billing/components/StaffWallet.tsx:209
 #: src/app/dashboard/(panel)/settings/chat/queue/page.tsx:72
 #: src/app/dashboard/(panel)/settings/chat/queue/page.tsx:175
@@ -1030,8 +1030,8 @@ msgstr "Błąd"
 #: src/app/dashboard/(panel)/settings/job-queue/page.tsx:137
 #: src/app/dashboard/(panel)/settings/job-queue/page.tsx:406
 #: src/app/dashboard/(panel)/settings/support/chat/[id]/page.tsx:210
-#: src/app/dashboard/(panel)/settings/support/page.tsx:391
-#: src/app/dashboard/(panel)/settings/support/page.tsx:565
+#: src/app/dashboard/(panel)/settings/support/page.tsx:393
+#: src/app/dashboard/(panel)/settings/support/page.tsx:567
 #: src/app/dashboard/(panel)/settings/support/[id]/page.tsx:280
 #: src/app/dashboard/(panel)/users/page.tsx:741
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:138
@@ -1040,24 +1040,24 @@ msgstr "Błąd"
 #: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/queue/page.tsx:180
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/StaffWallet.tsx:209
 #: src/core-support/_templates/app/dashboard/(panel)/settings/support/chat/[id]/page.tsx:210
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:391
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:565
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:393
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:567
 #: src/core-support/_templates/app/dashboard/(panel)/settings/support/[id]/page.tsx:280
 msgid "Retry"
 msgstr "Ponów"
 
-#: src/app/dashboard/(panel)/notifications/page.tsx:103
+#: src/app/dashboard/(panel)/notifications/page.tsx:105
 msgid "No notifications yet"
 msgstr "Brak powiadomień"
 
-#: src/app/dashboard/(panel)/notifications/page.tsx:152
+#: src/app/dashboard/(panel)/notifications/page.tsx:154
 msgid "Mark read"
 msgstr "Oznacz jako przeczytane"
 
-#: src/app/dashboard/(panel)/notifications/page.tsx:179
-#: src/app/dashboard/(panel)/projects/page.tsx:262
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:159
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:303
+#: src/app/dashboard/(panel)/notifications/page.tsx:181
+#: src/app/dashboard/(panel)/projects/page.tsx:314
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:161
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:305
 #: src/app/dashboard/(panel)/settings/billing/components/ChurnedSubscriptionsTable.tsx:267
 #: src/app/dashboard/(panel)/settings/billing/components/SubscriptionsTable.tsx:238
 #: src/app/dashboard/(panel)/settings/chat/conversations/page.tsx:256
@@ -1076,15 +1076,15 @@ msgstr "Oznacz jako przeczytane"
 msgid "Previous"
 msgstr "Poprzednia"
 
-#: src/app/dashboard/(panel)/notifications/page.tsx:189
-#: src/app/dashboard/(panel)/projects/page.tsx:272
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:319
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:410
+#: src/app/dashboard/(panel)/notifications/page.tsx:191
+#: src/app/dashboard/(panel)/projects/page.tsx:329
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:321
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:412
 #: src/app/dashboard/(panel)/settings/billing/components/ChurnedSubscriptionsTable.tsx:274
 #: src/app/dashboard/(panel)/settings/billing/components/SubscriptionsTable.tsx:245
 #: src/app/dashboard/(panel)/settings/chat/conversations/page.tsx:266
 #: src/app/dashboard/(panel)/settings/chat/flagged/page.tsx:186
-#: src/app/dashboard/(panel)/settings/import/page.tsx:456
+#: src/app/dashboard/(panel)/settings/import/page.tsx:468
 #: src/app/dashboard/(panel)/settings/job-queue/page.tsx:91
 #: src/app/dashboard/(panel)/settings/support/page.tsx:107
 #: src/app/dashboard/(panel)/settings/translations/page.tsx:125
@@ -1098,56 +1098,56 @@ msgstr "Poprzednia"
 msgid "Next"
 msgstr "Następna"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:71
+#: src/app/dashboard/(panel)/organizations/page.tsx:78
 msgid "Organization created"
 msgstr "Organizacja utworzona"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:82
+#: src/app/dashboard/(panel)/organizations/page.tsx:89
 msgid "Organization deleted"
 msgstr "Organizacja usunięta"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:93
+#: src/app/dashboard/(panel)/organizations/page.tsx:100
 msgid "Left organization"
 msgstr "Opuszczono organizację"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:104
+#: src/app/dashboard/(panel)/organizations/page.tsx:111
 msgid "Invitation sent"
 msgstr "Zaproszenie wysłane"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:115
+#: src/app/dashboard/(panel)/organizations/page.tsx:122
 msgid "Member removed"
 msgstr "Członek usunięty"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:123
+#: src/app/dashboard/(panel)/organizations/page.tsx:130
 msgid "Invitation canceled"
 msgstr "Zaproszenie anulowane"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:131
+#: src/app/dashboard/(panel)/organizations/page.tsx:138
 msgid "Invitation accepted"
 msgstr "Zaproszenie zaakceptowane"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:180
-#: src/app/dashboard/(panel)/organizations/page.tsx:320
+#: src/app/dashboard/(panel)/organizations/page.tsx:200
+#: src/app/dashboard/(panel)/organizations/page.tsx:380
 msgid "Organizations"
 msgstr "Organizacje"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:196
+#: src/app/dashboard/(panel)/organizations/page.tsx:218
 msgid "Create Organization"
 msgstr "Utwórz organizację"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:205
+#: src/app/dashboard/(panel)/organizations/page.tsx:227
 msgid "My Organization"
 msgstr "Moja organizacja"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:217
+#: src/app/dashboard/(panel)/organizations/page.tsx:239
 msgid "my-organization (auto-generated if empty)"
 msgstr "moja-organizacja (generowane automatycznie jeśli puste)"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:245
+#: src/app/dashboard/(panel)/organizations/page.tsx:279
 msgid "No organizations yet. Create one to get started."
 msgstr "Brak organizacji. Utwórz pierwszą, aby rozpocząć."
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:252
+#: src/app/dashboard/(panel)/organizations/page.tsx:286
 #: src/app/dashboard/(panel)/settings/billing/components/ChurnedSubscriptionsTable.tsx:169
 #: src/app/dashboard/(panel)/settings/billing/components/RecentTransactionsTable.tsx:76
 #: src/app/dashboard/(panel)/settings/billing/components/SubscriptionsTable.tsx:153
@@ -1157,89 +1157,89 @@ msgstr "Brak organizacji. Utwórz pierwszą, aby rozpocząć."
 msgid "Organization"
 msgstr "Organizacja"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:253
-#: src/app/dashboard/(panel)/organizations/page.tsx:369
-#: src/app/dashboard/(panel)/organizations/page.tsx:400
-#: src/app/dashboard/(panel)/organizations/page.tsx:465
+#: src/app/dashboard/(panel)/organizations/page.tsx:287
+#: src/app/dashboard/(panel)/organizations/page.tsx:435
+#: src/app/dashboard/(panel)/organizations/page.tsx:478
+#: src/app/dashboard/(panel)/organizations/page.tsx:566
 #: src/app/dashboard/(panel)/users/page.tsx:332
 #: src/app/dashboard/(panel)/users/[id]/page.tsx:361
 msgid "Role"
 msgstr "Rola"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:291
+#: src/app/dashboard/(panel)/organizations/page.tsx:336
 #: src/app/dashboard/(panel)/settings/billing/components/DiscountCodesTable.tsx:49
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/DiscountCodesTable.tsx:49
 msgid "Manage"
 msgstr "Zarządzaj"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:341
+#: src/app/dashboard/(panel)/organizations/page.tsx:404
 #: src/core-multisite/_templates/app/dashboard/(panel)/settings/sites/[id]/page.tsx:285
 msgid "Members"
 msgstr "Członkowie"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:349
+#: src/app/dashboard/(panel)/organizations/page.tsx:412
 msgid "Invite"
 msgstr "Zaproś"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:358
+#: src/app/dashboard/(panel)/organizations/page.tsx:424
 #: src/app/dashboard/(panel)/users/[id]/page.tsx:350
 msgid "Email"
 msgstr "E-mail"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:375
+#: src/app/dashboard/(panel)/organizations/page.tsx:443
 #: src/app/dashboard/(panel)/settings/chat/conversations/page.tsx:108
 msgid "Member"
 msgstr "Członek"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:376
+#: src/app/dashboard/(panel)/organizations/page.tsx:444
 msgid "Admin"
 msgstr "Administrator"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:381
+#: src/app/dashboard/(panel)/organizations/page.tsx:455
 #: src/app/dashboard/(panel)/settings/support/chat/[id]/page.tsx:406
 #: src/core-support/_templates/app/dashboard/(panel)/settings/support/chat/[id]/page.tsx:406
 msgid "Send"
 msgstr "Wyślij"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:457
+#: src/app/dashboard/(panel)/organizations/page.tsx:553
 msgid "Pending Invitations"
 msgstr "Oczekujące zaproszenia"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:465
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:207
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:317
+#: src/app/dashboard/(panel)/organizations/page.tsx:566
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:226
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:351
 msgid "Expires"
 msgstr "Wygaśnie"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:484
+#: src/app/dashboard/(panel)/organizations/page.tsx:588
 msgid "Danger Zone"
 msgstr "Strefa niebezpieczna"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:492
+#: src/app/dashboard/(panel)/organizations/page.tsx:601
 msgid "Leave Organization"
 msgstr "Opuść organizację"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:501
+#: src/app/dashboard/(panel)/organizations/page.tsx:615
 msgid "Delete Organization"
 msgstr "Usuń organizację"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:512
+#: src/app/dashboard/(panel)/organizations/page.tsx:626
 msgid "Delete organization?"
 msgstr "Usunąć organizację?"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:513
+#: src/app/dashboard/(panel)/organizations/page.tsx:627
 msgid "Permanently delete \"{name}\"? This will remove all members and data. This action cannot be undone."
 msgstr "Trwale usunąć \"{name}\"? Spowoduje to usunięcie wszystkich członków i danych. Tej operacji nie można cofnąć."
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:525
+#: src/app/dashboard/(panel)/organizations/page.tsx:642
 msgid "Leave organization?"
 msgstr "Opuścić organizację?"
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:526
+#: src/app/dashboard/(panel)/organizations/page.tsx:643
 msgid "Leave \"{name}\"? You will lose access to this organization."
 msgstr "Opuścić \"{name}\"? Utracisz dostęp do tej organizacji."
 
-#: src/app/dashboard/(panel)/organizations/page.tsx:527
+#: src/app/dashboard/(panel)/organizations/page.tsx:647
 msgid "Leave"
 msgstr "Opuść"
 
@@ -1247,66 +1247,66 @@ msgstr "Opuść"
 msgid "Hello {name}"
 msgstr "Hello {name}"
 
-#: src/app/dashboard/(panel)/projects/page.tsx:40
+#: src/app/dashboard/(panel)/projects/page.tsx:48
 msgid "Project created"
 msgstr "Projekt utworzony"
 
-#: src/app/dashboard/(panel)/projects/page.tsx:49
+#: src/app/dashboard/(panel)/projects/page.tsx:57
 msgid "Project updated"
 msgstr "Projekt zaktualizowany"
 
-#: src/app/dashboard/(panel)/projects/page.tsx:58
+#: src/app/dashboard/(panel)/projects/page.tsx:66
 msgid "Project deleted"
 msgstr "Projekt usunięty"
 
-#: src/app/dashboard/(panel)/projects/page.tsx:104
+#: src/app/dashboard/(panel)/projects/page.tsx:117
 msgid "Projects"
 msgstr "Projekty"
 
-#: src/app/dashboard/(panel)/projects/page.tsx:111
-#: src/app/dashboard/(panel)/projects/page.tsx:120
+#: src/app/dashboard/(panel)/projects/page.tsx:128
+#: src/app/dashboard/(panel)/projects/page.tsx:139
 msgid "New Project"
 msgstr "Nowy projekt"
 
-#: src/app/dashboard/(panel)/projects/page.tsx:120
+#: src/app/dashboard/(panel)/projects/page.tsx:139
 msgid "Edit Project"
 msgstr "Edytuj projekt"
 
-#: src/app/dashboard/(panel)/projects/page.tsx:129
-#: src/components/admin/PortfolioForm.tsx:367
+#: src/app/dashboard/(panel)/projects/page.tsx:149
+#: src/components/admin/PortfolioForm.tsx:435
 msgid "Project name"
 msgstr "Nazwa projektu"
 
-#: src/app/dashboard/(panel)/projects/page.tsx:135
+#: src/app/dashboard/(panel)/projects/page.tsx:155
 #: src/app/dashboard/(panel)/store/new/page.tsx:118
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:423
-#: src/components/admin/CategoryForm.tsx:394
-#: src/components/admin/PortfolioForm.tsx:484
-#: src/components/admin/ShowcaseForm.tsx:487
+#: src/components/admin/CategoryForm.tsx:453
+#: src/components/admin/PortfolioForm.tsx:559
+#: src/components/admin/ShowcaseForm.tsx:552
 #: src/core-store/_templates/app/dashboard/(panel)/store/new/page.tsx:166
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:396
 msgid "Description"
 msgstr "Opis"
 
-#: src/app/dashboard/(panel)/projects/page.tsx:141
+#: src/app/dashboard/(panel)/projects/page.tsx:161
 msgid "Optional description"
 msgstr "Opcjonalny opis"
 
-#: src/app/dashboard/(panel)/projects/page.tsx:164
+#: src/app/dashboard/(panel)/projects/page.tsx:195
 msgid "Search projects..."
 msgstr "Szukaj projektów..."
 
-#: src/app/dashboard/(panel)/projects/page.tsx:180
+#: src/app/dashboard/(panel)/projects/page.tsx:211
 msgid "No projects match your search."
 msgstr "Brak projektów pasujących do wyszukiwania."
 
-#: src/app/dashboard/(panel)/projects/page.tsx:181
+#: src/app/dashboard/(panel)/projects/page.tsx:212
 msgid "No projects yet. Create one to get started."
 msgstr "Brak projektów. Utwórz pierwszy, aby rozpocząć."
 
-#: src/app/dashboard/(panel)/projects/page.tsx:190
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:101
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:178
+#: src/app/dashboard/(panel)/projects/page.tsx:221
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:103
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:180
 #: src/app/dashboard/(panel)/settings/billing/components/ChurnedSubscriptionsTable.tsx:171
 #: src/app/dashboard/(panel)/settings/billing/components/DiscountCodesTable.tsx:69
 #: src/app/dashboard/(panel)/settings/billing/components/RecentTransactionsTable.tsx:79
@@ -1316,32 +1316,32 @@ msgstr "Brak projektów. Utwórz pierwszy, aby rozpocząć."
 #: src/app/dashboard/(panel)/settings/chat/conversations/page.tsx:78
 #: src/app/dashboard/(panel)/settings/chat/conversations/page.tsx:159
 #: src/app/dashboard/(panel)/settings/discount-codes/page.tsx:736
-#: src/app/dashboard/(panel)/settings/import/page.tsx:594
-#: src/app/dashboard/(panel)/settings/support/page.tsx:407
-#: src/app/dashboard/(panel)/settings/support/page.tsx:626
+#: src/app/dashboard/(panel)/settings/import/page.tsx:608
+#: src/app/dashboard/(panel)/settings/support/page.tsx:409
+#: src/app/dashboard/(panel)/settings/support/page.tsx:628
 #: src/app/dashboard/(panel)/settings/support/[id]/page.tsx:670
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:205
-#: src/app/dashboard/(panel)/store/orders/page.tsx:169
-#: src/app/dashboard/(panel)/store/page.tsx:177
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:247
+#: src/app/dashboard/(panel)/store/orders/page.tsx:212
+#: src/app/dashboard/(panel)/store/page.tsx:210
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:411
 #: src/app/dashboard/(panel)/users/page.tsx:333
-#: src/components/admin/CategoryForm.tsx:465
-#: src/components/admin/CmsListView.tsx:762
-#: src/components/admin/PortfolioForm.tsx:569
-#: src/components/admin/PostForm.tsx:1002
-#: src/components/admin/PostForm.tsx:1006
-#: src/components/admin/ShowcaseForm.tsx:543
-#: src/components/admin/TermForm.tsx:276
+#: src/components/admin/CategoryForm.tsx:526
+#: src/components/admin/CmsListView.tsx:937
+#: src/components/admin/PortfolioForm.tsx:647
+#: src/components/admin/PostForm.tsx:1141
+#: src/components/admin/PostForm.tsx:1145
+#: src/components/admin/ShowcaseForm.tsx:610
+#: src/components/admin/TermForm.tsx:299
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:99
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:174
 #: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/conversations/page.tsx:74
 #: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/conversations/page.tsx:122
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:204
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:214
 #: src/core-multisite/_templates/app/dashboard/(panel)/settings/sites/page.tsx:82
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:316
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:303
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:210
-#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:138
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:350
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:338
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:218
+#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:147
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:360
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/ChurnedSubscriptionsTable.tsx:171
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/DiscountCodesTable.tsx:69
@@ -1350,51 +1350,51 @@ msgstr "Brak projektów. Utwórz pierwszy, aby rozpocząć."
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/SubscriptionSummary.tsx:147
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/page.tsx:290
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/discount-codes/page.tsx:668
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:407
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:626
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:409
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:628
 #: src/core-support/_templates/app/dashboard/(panel)/settings/support/[id]/page.tsx:670
 msgid "Status"
 msgstr "Status"
 
-#: src/app/dashboard/(panel)/projects/page.tsx:220
+#: src/app/dashboard/(panel)/projects/page.tsx:262
 msgid "Archive"
 msgstr "Archiwizuj"
 
-#: src/app/dashboard/(panel)/projects/page.tsx:228
-#: src/components/admin/CmsListView.tsx:913
+#: src/app/dashboard/(panel)/projects/page.tsx:275
+#: src/components/admin/CmsListView.tsx:1116
 #: src/core-multisite/_templates/app/dashboard/(panel)/settings/sites/page.tsx:127
 #: src/core-multisite/_templates/app/dashboard/(panel)/settings/sites/[id]/page.tsx:151
 msgid "Restore"
 msgstr "Przywróć"
 
-#: src/app/dashboard/(panel)/projects/page.tsx:283
+#: src/app/dashboard/(panel)/projects/page.tsx:340
 msgid "Delete project?"
 msgstr "Usunąć projekt?"
 
-#: src/app/dashboard/(panel)/projects/page.tsx:284
-#: src/app/dashboard/(panel)/store/page.tsx:280
+#: src/app/dashboard/(panel)/projects/page.tsx:341
+#: src/app/dashboard/(panel)/store/page.tsx:335
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:631
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:330
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:351
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:845
 msgid "Delete \"{name}\"? This action cannot be undone."
 msgstr "Usunąć \"{name}\"? Tej operacji nie można cofnąć."
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:85
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:168
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:86
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:170
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:85
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:164
 msgid "Affiliates"
 msgstr "Partnerzy"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:111
-#: src/app/dashboard/(panel)/settings/support/page.tsx:273
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:113
+#: src/app/dashboard/(panel)/settings/support/page.tsx:275
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:109
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:273
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:275
 msgid "All Statuses"
 msgstr "Wszystkie statusy"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:113
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:229
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:115
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:231
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:111
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:225
 #: src/core-multisite/_templates/app/dashboard/(panel)/settings/sites/page.tsx:27
@@ -1402,8 +1402,8 @@ msgstr "Wszystkie statusy"
 msgid "Suspended"
 msgstr "Zawieszony"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:114
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:231
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:116
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:233
 #: src/app/dashboard/(panel)/users/page.tsx:406
 #: src/app/dashboard/(panel)/users/[id]/page.tsx:254
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:112
@@ -1411,65 +1411,65 @@ msgstr "Zawieszony"
 msgid "Banned"
 msgstr "Zablokowany"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:130
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:132
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:126
 msgid "Could not update affiliate. Check the current status."
 msgstr "Nie udało się zaktualizować partnera. Sprawdź bieżący status."
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:135
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:137
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:131
 msgid "Affiliate data unavailable."
 msgstr "Dane programu partnerskiego są niedostępne."
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:149
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:151
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:145
 msgid "No affiliates found"
 msgstr "Nie znaleziono partnerów"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:174
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:176
 #: src/app/dashboard/(panel)/settings/billing/components/DiscountCodesTable.tsx:65
 #: src/app/dashboard/(panel)/settings/discount-codes/page.tsx:411
 #: src/app/dashboard/(panel)/settings/discount-codes/page.tsx:731
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:170
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:138
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:311
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:145
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:345
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/DiscountCodesTable.tsx:65
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/discount-codes/page.tsx:381
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/discount-codes/page.tsx:664
 msgid "Code"
 msgstr "Kod"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:175
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:347
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:504
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:177
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:349
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:506
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:171
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:338
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:495
 msgid "Commission"
 msgstr "Prowizja"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:176
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:178
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:172
 msgid "Referrals"
 msgstr "Polecenia"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:177
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:179
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:173
 msgid "Earnings"
 msgstr "Zarobki"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:232
-#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:249
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:234
+#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:279
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:228
 msgid "Unknown"
 msgstr "Nieznane"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:251
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:253
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:244
 msgid "Check receipts"
 msgstr "Sprawdź potwierdzenia płatności"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:267
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:269
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:260
 #: src/core-multisite/_templates/app/dashboard/(panel)/settings/sites/page.tsx:35
 #: src/core-multisite/_templates/app/dashboard/(panel)/settings/sites/page.tsx:109
@@ -1478,123 +1478,123 @@ msgstr "Sprawdź potwierdzenia płatności"
 msgid "Suspend"
 msgstr "Zawieś"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:283
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:285
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:276
 msgid "Activate"
 msgstr "Aktywuj"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:447
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:451
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:493
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:449
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:453
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:495
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:438
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:442
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:484
 msgid "Commission review"
 msgstr "Weryfikacja prowizji"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:454
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:456
 #: src/app/dashboard/(panel)/settings/billing/components/StaffWallet.tsx:76
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:445
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/StaffWallet.tsx:76
 msgid "Close"
 msgstr "Zamknij"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:458
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:460
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:449
 msgid "First eligible purchase in USD. This check does not authorize payouts."
 msgstr "Pierwszy kwalifikujący się zakup w USD. Ta weryfikacja nie zatwierdza wypłaty."
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:466
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:468
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:457
 msgid "Checking receipts..."
 msgstr "Sprawdzanie potwierdzeń płatności..."
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:468
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:470
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:459
 msgid "Cannot verify these receipts."
 msgstr "Nie można zweryfikować tych potwierdzeń płatności."
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:470
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:472
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:461
 msgid "Receipt checks are disabled."
 msgstr "Weryfikacja potwierdzeń płatności jest wyłączona."
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:474
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:476
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:465
 msgid "This partner is inactive."
 msgstr "Ten partner jest nieaktywny."
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:478
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:480
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:469
 msgid "Referral count and net commission agree with the journal."
 msgstr "Liczba poleceń i prowizja netto są zgodne z dziennikiem księgowym."
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:482
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:484
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:473
 msgid "Partner totals disagree with the journal. Investigate before settlement."
 msgstr "Sumy partnera różnią się od zapisów w dzienniku księgowym. Sprawdź różnice przed rozliczeniem."
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:488
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:490
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:479
 msgid "No referrals found."
 msgstr "Nie znaleziono poleceń."
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:500
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:502
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:491
 msgid "Referral"
 msgstr "Polecenie"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:501
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:503
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:492
 msgid "Receipt check"
 msgstr "Weryfikacja płatności"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:502
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:504
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:493
 msgid "Purchase"
 msgstr "Zakup"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:503
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:505
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:494
 msgid "Original rate"
 msgstr "Pierwotna stawka"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:505
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:507
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:496
 msgid "Recovered"
 msgstr "Odzyskano"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:519
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:521
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:510
 msgid "Matched"
 msgstr "Zgodne"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:521
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:523
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:512
 msgid "Reversed"
 msgstr "Cofnięto"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:523
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:525
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:514
 msgid "Awaiting a purchase"
 msgstr "Oczekiwanie na zakup"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:524
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:526
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:515
 msgid "Needs review"
 msgstr "Wymaga weryfikacji"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:556
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:558
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:547
 msgid "First page"
 msgstr "Pierwsza strona"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:565
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:567
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:556
 msgid "Next referrals"
 msgstr "Kolejne polecenia"
 
-#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:576
+#: src/app/dashboard/(panel)/settings/affiliates/page.tsx:578
 #: src/app/dashboard/(panel)/settings/billing/components/StaffWallet.tsx:236
 #: src/app/dashboard/(panel)/settings/job-queue/page.tsx:236
 #: src/core-affiliates/_templates/app/dashboard/(panel)/settings/affiliates/page.tsx:567
@@ -1677,11 +1677,11 @@ msgstr "Nie znaleziono subskrypcji."
 #: src/app/dashboard/(panel)/settings/billing/components/ChurnedSubscriptionsTable.tsx:162
 #: src/app/dashboard/(panel)/settings/billing/components/ChurnedSubscriptionsTable.tsx:173
 #: src/app/dashboard/(panel)/settings/billing/components/SubscriptionSummary.tsx:159
-#: src/app/dashboard/(panel)/settings/support/page.tsx:411
+#: src/app/dashboard/(panel)/settings/support/page.tsx:413
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/ChurnedSubscriptionsTable.tsx:162
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/ChurnedSubscriptionsTable.tsx:173
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/SubscriptionSummary.tsx:159
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:411
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:413
 msgid "Updated"
 msgstr "Zaktualizowano"
 
@@ -1745,7 +1745,7 @@ msgstr "Nie udało się wczytać kodów rabatowych."
 #: src/app/dashboard/(panel)/settings/billing/components/DiscountCodesTable.tsx:59
 #: src/app/dashboard/(panel)/settings/discount-codes/page.tsx:366
 #: src/app/dashboard/(panel)/settings/discount-codes/page.tsx:720
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:116
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:122
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/DiscountCodesTable.tsx:44
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/DiscountCodesTable.tsx:59
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/discount-codes/page.tsx:336
@@ -1760,7 +1760,7 @@ msgstr "Brak kodów rabatowych."
 
 #: src/app/dashboard/(panel)/settings/billing/components/DiscountCodesTable.tsx:67
 #: src/app/dashboard/(panel)/settings/discount-codes/page.tsx:733
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:313
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:347
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/DiscountCodesTable.tsx:67
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/discount-codes/page.tsx:666
 msgid "Value"
@@ -1768,7 +1768,7 @@ msgstr "Wartość"
 
 #: src/app/dashboard/(panel)/settings/billing/components/DiscountCodesTable.tsx:68
 #: src/core-store/_templates/app/dashboard/(panel)/store/attributes/page.tsx:203
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:315
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:349
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/DiscountCodesTable.tsx:68
 msgid "Usage"
 msgstr "Użycie"
@@ -1782,8 +1782,8 @@ msgstr "Plan-specific terms"
 
 #: src/app/dashboard/(panel)/settings/billing/components/DiscountCodesTable.tsx:99
 #: src/app/dashboard/(panel)/settings/discount-codes/page.tsx:776
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:216
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:363
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:267
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:402
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/DiscountCodesTable.tsx:99
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/discount-codes/page.tsx:697
 msgid "Inactive"
@@ -1870,20 +1870,20 @@ msgid "Amount"
 msgstr "Kwota"
 
 #: src/app/dashboard/(panel)/settings/billing/components/RecentTransactionsTable.tsx:81
-#: src/app/dashboard/(panel)/settings/import/page.tsx:595
-#: src/app/dashboard/(panel)/store/orders/page.tsx:171
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:183
+#: src/app/dashboard/(panel)/settings/import/page.tsx:609
+#: src/app/dashboard/(panel)/store/orders/page.tsx:214
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:232
 #: src/app/dashboard/(panel)/users/[id]/page.tsx:447
-#: src/components/admin/CmsListView.tsx:773
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:205
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:305
-#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:139
+#: src/components/admin/CmsListView.tsx:948
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:215
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:340
+#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:148
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/RecentTransactionsTable.tsx:81
 msgid "Date"
 msgstr "Data"
 
 #: src/app/dashboard/(panel)/settings/billing/components/RecentTransactionsTable.tsx:94
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:224
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:275
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/RecentTransactionsTable.tsx:94
 msgid "Test"
 msgstr "Test"
@@ -1945,15 +1945,15 @@ msgstr "Stałe tokeny"
 
 #: src/app/dashboard/(panel)/settings/billing/components/StaffWallet.tsx:243
 #: src/app/dashboard/(panel)/settings/billing/components/SubscriptionSummary.tsx:174
-#: src/app/dashboard/(panel)/settings/support/page.tsx:248
-#: src/app/dashboard/(panel)/store/orders/page.tsx:170
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:212
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:287
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:304
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:407
+#: src/app/dashboard/(panel)/settings/support/page.tsx:250
+#: src/app/dashboard/(panel)/store/orders/page.tsx:213
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:275
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:388
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:339
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:456
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/StaffWallet.tsx:243
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/SubscriptionSummary.tsx:174
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:248
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:250
 msgid "Total"
 msgstr "Łącznie"
 
@@ -1998,7 +1998,7 @@ msgstr "Odejmij tokeny"
 #: src/app/dashboard/(panel)/settings/chat/flagged/page.tsx:120
 #: src/components/admin/BlockUserDialog.tsx:39
 #: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/flagged/page.tsx:120
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:410
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:461
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/StaffWallet.tsx:403
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/components/StaffWallet.tsx:471
 msgid "Reason"
@@ -2128,9 +2128,9 @@ msgstr "Zakres niestandardowy"
 #: src/app/dashboard/(panel)/settings/billing/page.tsx:254
 #: src/app/dashboard/(panel)/settings/billing/page.tsx:318
 #: src/app/dashboard/(panel)/settings/support/[id]/page.tsx:689
-#: src/app/dashboard/(panel)/store/orders/page.tsx:136
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:263
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:258
+#: src/app/dashboard/(panel)/store/orders/page.tsx:172
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:298
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:269
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/page.tsx:249
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/page.tsx:253
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/page.tsx:317
@@ -2141,8 +2141,8 @@ msgstr "Od"
 #: src/app/dashboard/(panel)/settings/billing/page.tsx:261
 #: src/app/dashboard/(panel)/settings/billing/page.tsx:265
 #: src/app/dashboard/(panel)/settings/billing/page.tsx:318
-#: src/app/dashboard/(panel)/store/orders/page.tsx:144
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:274
+#: src/app/dashboard/(panel)/store/orders/page.tsx:183
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:309
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/page.tsx:260
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/page.tsx:264
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/billing/page.tsx:317
@@ -2167,7 +2167,7 @@ msgstr "Persony AI, z którymi użytkownicy mogą rozmawiać."
 #: src/app/dashboard/(panel)/settings/chat/characters/page.tsx:25
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:564
 #: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/page.tsx:25
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:294
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:649
 msgid "New Character"
 msgstr "Nowa postać"
 
@@ -2184,27 +2184,27 @@ msgid "Make and upload pictures"
 msgstr "Make and upload pictures"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:274
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:196
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:354
 msgid "Tagline"
 msgstr "Hasło"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:284
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:199
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:364
 msgid "System Prompt"
 msgstr "Prompt systemowy"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:294
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:202
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:374
 msgid "Personality (visible to users)"
 msgstr "Osobowość (widoczna dla użytkowników)"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:304
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:205
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:384
 msgid "Greeting Message"
 msgstr "Wiadomość powitalna"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:314
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:208
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:394
 msgid "Avatar URL"
 msgstr "URL awatara"
 
@@ -2213,12 +2213,12 @@ msgid "Avatar video URL"
 msgstr "Avatar video URL"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:336
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:213
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:406
 msgid "Character Traits"
 msgstr "Cechy postaci"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:340
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:215
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:410
 msgid "Gender"
 msgstr "Płeć"
 
@@ -2227,42 +2227,42 @@ msgid "Age"
 msgstr "Age"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:364
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:216
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:416
 msgid "Sexuality"
 msgstr "Seksualność"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:370
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:217
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:422
 msgid "Ethnicity"
 msgstr "Pochodzenie"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:376
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:218
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:428
 msgid "Personality"
 msgstr "Osobowość"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:382
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:219
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:434
 msgid "Kink"
 msgstr "Zgięcie"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:388
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:220
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:440
 msgid "Job"
 msgstr "Zawód"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:394
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:221
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:446
 msgid "Relationship"
 msgstr "Związek"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:402
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:224
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:454
 msgid "Hobbies"
 msgstr "Hobby"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:413
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:230
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:465
 msgid "Visual Appearance"
 msgstr "Wygląd"
 
@@ -2271,30 +2271,30 @@ msgid "More words about the look"
 msgstr "More words about the look"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:436
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:243
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:528
 msgid "Image Generation Settings"
 msgstr "Ustawienia generowania obrazów"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:440
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:255
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:329
-#: src/components/admin/ShowcaseForm.tsx:468
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:247
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:257
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:333
+#: src/components/admin/ShowcaseForm.tsx:531
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:542
 msgid "Sort Order"
 msgstr "Kolejność sortowania"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:449
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:249
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:551
 msgid "Token Cost Multiplier"
 msgstr "Mnożnik kosztu tokenów"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:463
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:252
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:565
 msgid "Custom Negative Prompt"
 msgstr "Niestandardowy prompt negatywny"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:474
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:254
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:576
 msgid "LoRA Config"
 msgstr "Konfiguracja LoRA"
 
@@ -2307,18 +2307,18 @@ msgid "Public. Off: hidden from the lists, open chats go on."
 msgstr "Public. Off: hidden from the lists, open chats go on."
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:529
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:267
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:614
 msgid "Create Character"
 msgstr "Utwórz postać"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:529
 #: src/app/dashboard/(panel)/users/[id]/page.tsx:419
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:267
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:614
 msgid "Save Changes"
 msgstr "Zapisz zmiany"
 
 #: src/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:564
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:294
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:649
 msgid "Edit Character"
 msgstr "Edytuj postać"
 
@@ -2640,60 +2640,60 @@ msgstr "Śr. ms"
 msgid "Rate"
 msgstr "Wskaźnik"
 
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:60
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:61
 msgid "Custom field created"
 msgstr "Pole niestandardowe utworzone"
 
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:69
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:70
 msgid "Custom field updated"
 msgstr "Pole niestandardowe zaktualizowane"
 
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:78
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:79
 msgid "Custom field deleted"
 msgstr "Pole niestandardowe usunięte"
 
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:169
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:170
 msgid "Custom Fields"
 msgstr "Pola niestandardowe"
 
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:181
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:182
 msgid "New Field"
 msgstr "Nowe pole"
 
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:205
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:207
 msgid "e.g. Author Bio"
 msgstr "np. Biogram autora"
 
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:210
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:212
 msgid "Field Type"
 msgstr "Typ pola"
 
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:234
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:328
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:236
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:332
 msgid "Content Types"
 msgstr "Typy treści"
 
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:276
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:278
 msgid "Choices (one per line)"
 msgstr "Opcje (jedna na linię)"
 
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:285
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:287
 msgid "Option A\nOption B\nOption C"
 msgstr "Option A\nOption B\nOption C"
 
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:299
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:303
 #: src/app/dashboard/(panel)/settings/discount-codes/page.tsx:703
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:181
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:219
 #: src/app/dashboard/(panel)/users/page.tsx:583
 #: src/core-subscriptions/_templates/app/dashboard/(panel)/settings/discount-codes/page.tsx:636
 msgid "Update"
 msgstr "Zaktualizuj"
 
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:319
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:323
 msgid "No custom fields defined yet."
 msgstr "Brak zdefiniowanych pól niestandardowych."
 
-#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:389
+#: src/app/dashboard/(panel)/settings/custom-fields/page.tsx:393
 msgid "Delete custom field?"
 msgstr "Usunąć pole niestandardowe?"
 
@@ -2862,9 +2862,9 @@ msgstr "Szablony e-mail"
 
 #: src/app/dashboard/(panel)/settings/email-templates/page.tsx:281
 #: src/app/dashboard/(panel)/settings/support/chat/[id]/page.tsx:344
-#: src/app/dashboard/(panel)/settings/support/page.tsx:406
+#: src/app/dashboard/(panel)/settings/support/page.tsx:408
 #: src/core-support/_templates/app/dashboard/(panel)/settings/support/chat/[id]/page.tsx:344
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:406
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:408
 msgid "Subject"
 msgstr "Temat"
 
@@ -2882,8 +2882,8 @@ msgstr "Dostępne zmienne"
 
 #: src/app/dashboard/(panel)/settings/email-templates/page.tsx:333
 #: src/app/dashboard/(panel)/settings/email-templates/page.tsx:338
-#: src/app/dashboard/(panel)/settings/import/page.tsx:530
-#: src/components/admin/PostForm.tsx:883
+#: src/app/dashboard/(panel)/settings/import/page.tsx:539
+#: src/components/admin/PostForm.tsx:1019
 msgid "Preview"
 msgstr "Podgląd"
 
@@ -2907,11 +2907,11 @@ msgstr "Resetuj"
 #: src/app/dashboard/(panel)/settings/email-templates/page.tsx:457
 #: src/app/dashboard/(panel)/settings/email-templates/page.tsx:460
 #: src/app/dashboard/(panel)/settings/translations/page.tsx:54
-#: src/components/admin/CategoryForm.tsx:513
-#: src/components/admin/PortfolioForm.tsx:606
-#: src/components/admin/PostForm.tsx:710
-#: src/components/admin/ShowcaseForm.tsx:580
-#: src/components/admin/TermForm.tsx:304
+#: src/components/admin/CategoryForm.tsx:585
+#: src/components/admin/PortfolioForm.tsx:693
+#: src/components/admin/PostForm.tsx:830
+#: src/components/admin/ShowcaseForm.tsx:656
+#: src/components/admin/TermForm.tsx:331
 msgid "Language"
 msgstr "Język"
 
@@ -2928,178 +2928,178 @@ msgstr "Niestandardowy"
 msgid "Variables: {vars}"
 msgstr "Zmienne: {vars}"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:125
+#: src/app/dashboard/(panel)/settings/import/page.tsx:134
 msgid "File size exceeds 50MB limit"
 msgstr "Rozmiar pliku przekracza limit 50MB"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:152
+#: src/app/dashboard/(panel)/settings/import/page.tsx:161
 msgid "Failed to read file"
 msgstr "Nie udało się odczytać pliku"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:187
+#: src/app/dashboard/(panel)/settings/import/page.tsx:196
 msgid "Please select a file first"
 msgstr "Najpierw wybierz plik"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:223
+#: src/app/dashboard/(panel)/settings/import/page.tsx:232
 msgid "No items selected"
 msgstr "Nie wybrano elementów"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:302
+#: src/app/dashboard/(panel)/settings/import/page.tsx:313
 msgid "Import Content"
 msgstr "Importuj treści"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:335
+#: src/app/dashboard/(panel)/settings/import/page.tsx:347
 msgid "Import Format"
 msgstr "Format importu"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:368
+#: src/app/dashboard/(panel)/settings/import/page.tsx:380
 msgid "Select File"
 msgstr "Wybierz plik"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:394
+#: src/app/dashboard/(panel)/settings/import/page.tsx:406
 msgid "Click to change file"
 msgstr "Kliknij, aby zmienić plik"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:401
+#: src/app/dashboard/(panel)/settings/import/page.tsx:413
 msgid "Click to select a file (max 50MB)"
 msgstr "Kliknij, aby wybrać plik (maks. 50MB)"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:411
+#: src/app/dashboard/(panel)/settings/import/page.tsx:423
 msgid "Import Options"
 msgstr "Opcje importu"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:415
+#: src/app/dashboard/(panel)/settings/import/page.tsx:427
 msgid "Post Type"
 msgstr "Typ wpisu"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:422
+#: src/app/dashboard/(panel)/settings/import/page.tsx:434
 msgid "Blog Post"
 msgstr "Wpis na blogu"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:423
+#: src/app/dashboard/(panel)/settings/import/page.tsx:435
 #: src/app/dashboard/(panel)/settings/support/page.tsx:100
 #: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:100
 msgid "Page"
 msgstr "Strona"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:428
+#: src/app/dashboard/(panel)/settings/import/page.tsx:440
 msgid "Override Status"
 msgstr "Nadpisz status"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:439
+#: src/app/dashboard/(panel)/settings/import/page.tsx:451
 msgid "Keep original status"
 msgstr "Zachowaj oryginalny status"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:440
+#: src/app/dashboard/(panel)/settings/import/page.tsx:452
 msgid "Import all as Draft"
 msgstr "Importuj wszystko jako szkic"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:442
+#: src/app/dashboard/(panel)/settings/import/page.tsx:454
 msgid "Import all as Published"
 msgstr "Importuj wszystko jako opublikowane"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:467
+#: src/app/dashboard/(panel)/settings/import/page.tsx:479
 msgid "Map CSV Columns"
 msgstr "Mapuj kolumny CSV"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:469
+#: src/app/dashboard/(panel)/settings/import/page.tsx:481
 msgid "Map your CSV column headers to CMS fields. Only Title is required."
 msgstr "Przypisz nagłówki kolumn CSV do pól CMS. Wymagany jest tylko tytuł."
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:500
+#: src/app/dashboard/(panel)/settings/import/page.tsx:509
 msgid "-- Skip --"
 msgstr "-- Pomiń --"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:546
+#: src/app/dashboard/(panel)/settings/import/page.tsx:555
 msgid "Warnings"
 msgstr "Ostrzeżenia"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:563
+#: src/app/dashboard/(panel)/settings/import/page.tsx:572
 msgid "{selected} of {total} items selected"
 msgstr "Zaznaczono {selected} z {total}"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:571
+#: src/app/dashboard/(panel)/settings/import/page.tsx:583
 msgid "Deselect all"
 msgstr "Odznacz wszystkie"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:572
+#: src/app/dashboard/(panel)/settings/import/page.tsx:584
 msgid "Select all"
 msgstr "Zaznacz wszystkie"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:592
-#: src/components/admin/CategoryForm.tsx:363
-#: src/components/admin/CmsListView.tsx:756
-#: src/components/admin/PortfolioForm.tsx:387
-#: src/components/admin/ShowcaseForm.tsx:338
-#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:137
+#: src/app/dashboard/(panel)/settings/import/page.tsx:606
+#: src/components/admin/CategoryForm.tsx:422
+#: src/components/admin/CmsListView.tsx:927
+#: src/components/admin/PortfolioForm.tsx:455
+#: src/components/admin/ShowcaseForm.tsx:398
+#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:146
 msgid "Title"
 msgstr "Tytuł"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:596
+#: src/app/dashboard/(panel)/settings/import/page.tsx:610
 #: src/config/dashboard-home.tsx:57
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:721
 msgid "Categories"
 msgstr "Kategorie"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:636
+#: src/app/dashboard/(panel)/settings/import/page.tsx:650
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:414
-#: src/components/admin/CategoryForm.tsx:475
-#: src/components/admin/CmsListView.tsx:790
-#: src/components/admin/PortfolioForm.tsx:579
-#: src/components/admin/PostForm.tsx:1014
-#: src/components/admin/ShowcaseForm.tsx:553
-#: src/components/admin/TaxonomyOverview.tsx:22
-#: src/components/admin/TermForm.tsx:286
+#: src/components/admin/CategoryForm.tsx:538
+#: src/components/admin/CmsListView.tsx:969
+#: src/components/admin/PortfolioForm.tsx:659
+#: src/components/admin/PostForm.tsx:1156
+#: src/components/admin/ShowcaseForm.tsx:622
+#: src/components/admin/TaxonomyOverview.tsx:23
+#: src/components/admin/TermForm.tsx:311
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:367
-#: src/components/admin/CmsListView.tsx:42
+#: src/components/admin/CmsListView.tsx:48
 msgid "Published"
 msgstr "Opublikowany"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:637
+#: src/app/dashboard/(panel)/settings/import/page.tsx:651
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:413
-#: src/components/admin/CategoryForm.tsx:473
-#: src/components/admin/PortfolioForm.tsx:577
-#: src/components/admin/PostForm.tsx:1013
-#: src/components/admin/ShowcaseForm.tsx:551
-#: src/components/admin/TermForm.tsx:284
+#: src/components/admin/CategoryForm.tsx:536
+#: src/components/admin/PortfolioForm.tsx:657
+#: src/components/admin/PostForm.tsx:1154
+#: src/components/admin/ShowcaseForm.tsx:620
+#: src/components/admin/TermForm.tsx:309
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:366
-#: src/components/admin/CmsListView.tsx:41
+#: src/components/admin/CmsListView.tsx:47
 msgid "Draft"
 msgstr "Szkic"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:658
+#: src/app/dashboard/(panel)/settings/import/page.tsx:672
 msgid "No items found in this file"
 msgstr "Nie znaleziono elementów w tym pliku"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:688
+#: src/app/dashboard/(panel)/settings/import/page.tsx:702
 msgid "Importing..."
 msgstr "Importowanie..."
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:689
+#: src/app/dashboard/(panel)/settings/import/page.tsx:703
 msgid "Import"
 msgstr "Importuj"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:689
+#: src/app/dashboard/(panel)/settings/import/page.tsx:703
 msgid "items"
 msgstr "elementów"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:703
+#: src/app/dashboard/(panel)/settings/import/page.tsx:717
 msgid "Import Complete"
 msgstr "Import zakończony"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:705
+#: src/app/dashboard/(panel)/settings/import/page.tsx:719
 msgid "items created"
 msgstr "elementów utworzonych"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:707
+#: src/app/dashboard/(panel)/settings/import/page.tsx:721
 msgid "skipped"
 msgstr "pominiętych"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:718
+#: src/app/dashboard/(panel)/settings/import/page.tsx:732
 msgid "Errors"
 msgstr "Błędy"
 
-#: src/app/dashboard/(panel)/settings/import/page.tsx:739
+#: src/app/dashboard/(panel)/settings/import/page.tsx:750
 msgid "Import More"
 msgstr "Importuj więcej"
 
@@ -3210,56 +3210,56 @@ msgstr "Brak zadań o tym statusie."
 msgid "ID"
 msgstr "ID"
 
-#: src/app/dashboard/(panel)/settings/page.tsx:38
+#: src/app/dashboard/(panel)/settings/page.tsx:48
 msgid "Settings saved"
 msgstr "Ustawienia zapisane"
 
-#: src/app/dashboard/(panel)/settings/page.tsx:48
+#: src/app/dashboard/(panel)/settings/page.tsx:58
 msgid "Reset \"{key}\" to default"
 msgstr "Zresetowano \"{key}\" do domyślnego"
 
-#: src/app/dashboard/(panel)/settings/page.tsx:62
+#: src/app/dashboard/(panel)/settings/page.tsx:72
 msgid "GA4 connection successful"
 msgstr "Połączenie GA4 udane"
 
-#: src/app/dashboard/(panel)/settings/page.tsx:69
+#: src/app/dashboard/(panel)/settings/page.tsx:80
 msgid "Created 1 SEO override page"
 msgid_plural "Created {count} SEO override pages"
 msgstr[0] "Created 1 SEO override page"
 msgstr[1] "Created {count} SEO override pages"
 
-#: src/app/dashboard/(panel)/settings/page.tsx:203
+#: src/app/dashboard/(panel)/settings/page.tsx:220
 msgid "Settings"
 msgstr "Ustawienia"
 
-#: src/app/dashboard/(panel)/settings/page.tsx:232
+#: src/app/dashboard/(panel)/settings/page.tsx:257
 msgid "Connect a GA4 property to display analytics on the dashboard. Requires a service account with Analytics read access."
 msgstr "Połącz właściwość GA4, aby wyświetlać analitykę na panelu. Wymaga konta serwisowego z dostępem do odczytu Analytics."
 
-#: src/app/dashboard/(panel)/settings/page.tsx:246
-#: src/app/dashboard/(panel)/settings/page.tsx:271
+#: src/app/dashboard/(panel)/settings/page.tsx:278
+#: src/app/dashboard/(panel)/settings/page.tsx:305
 msgid "Reset to default"
 msgstr "Przywróć domyślny"
 
-#: src/app/dashboard/(panel)/settings/page.tsx:263
+#: src/app/dashboard/(panel)/settings/page.tsx:295
 msgid "Modified"
 msgstr "Zmodyfikowany"
 
-#: src/app/dashboard/(panel)/settings/page.tsx:303
+#: src/app/dashboard/(panel)/settings/page.tsx:337
 msgid "Test Connection"
 msgstr "Testuj połączenie"
 
-#: src/app/dashboard/(panel)/settings/page.tsx:314
-#: src/components/admin/CmsListView.tsx:638
-#: src/components/admin/CmsListView.tsx:641
+#: src/app/dashboard/(panel)/settings/page.tsx:348
+#: src/components/admin/CmsListView.tsx:796
+#: src/components/admin/CmsListView.tsx:799
 msgid "SEO Overrides"
 msgstr "Nadpisania SEO"
 
-#: src/app/dashboard/(panel)/settings/page.tsx:316
+#: src/app/dashboard/(panel)/settings/page.tsx:350
 msgid "Create CMS pages to override SEO metadata for coded routes (homepage, login, etc.)."
 msgstr "Utwórz strony CMS, aby nadpisać metadane SEO dla zakodowanych tras (strona główna, logowanie itp.)."
 
-#: src/app/dashboard/(panel)/settings/page.tsx:325
+#: src/app/dashboard/(panel)/settings/page.tsx:361
 msgid "Manage SEO Overrides"
 msgstr "Zarządzaj nadpisaniami SEO"
 
@@ -3269,9 +3269,9 @@ msgid "Chat closed"
 msgstr "Czat zamknięty"
 
 #: src/app/dashboard/(panel)/settings/support/chat/[id]/page.tsx:202
-#: src/app/dashboard/(panel)/settings/support/page.tsx:556
+#: src/app/dashboard/(panel)/settings/support/page.tsx:558
 #: src/core-support/_templates/app/dashboard/(panel)/settings/support/chat/[id]/page.tsx:202
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:556
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:558
 msgid "Chat unavailable. Refresh to check your access."
 msgstr "Chat unavailable. Refresh to check your access."
 
@@ -3318,9 +3318,9 @@ msgid "Newer messages"
 msgstr "Nowsze wiadomości"
 
 #: src/app/dashboard/(panel)/settings/support/chat/[id]/page.tsx:324
-#: src/app/dashboard/(panel)/settings/support/page.tsx:642
+#: src/app/dashboard/(panel)/settings/support/page.tsx:644
 #: src/core-support/_templates/app/dashboard/(panel)/settings/support/chat/[id]/page.tsx:324
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:642
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:644
 msgid "Visitor"
 msgstr "Odwiedzający"
 
@@ -3330,9 +3330,9 @@ msgid "Chat email"
 msgstr "E-mail czatu"
 
 #: src/app/dashboard/(panel)/settings/support/chat/[id]/page.tsx:339
-#: src/app/dashboard/(panel)/settings/support/page.tsx:628
+#: src/app/dashboard/(panel)/settings/support/page.tsx:630
 #: src/core-support/_templates/app/dashboard/(panel)/settings/support/chat/[id]/page.tsx:339
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:628
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:630
 msgid "Started"
 msgstr "Rozpoczęto"
 
@@ -3373,184 +3373,184 @@ msgstr "Close tickets"
 msgid "Close {count} tickets"
 msgstr "Close {count} tickets"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:165
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:165
+#: src/app/dashboard/(panel)/settings/support/page.tsx:166
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:166
 msgid "Nothing was closed. Check the number again."
 msgstr "Nothing was closed. Check the number again."
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:169
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:169
+#: src/app/dashboard/(panel)/settings/support/page.tsx:171
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:171
 msgid "{count} tickets closed."
 msgstr "{count} tickets closed."
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:234
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:234
+#: src/app/dashboard/(panel)/settings/support/page.tsx:236
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:236
 msgid "Tickets of one member."
 msgstr "Tickets of one member."
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:236
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:236
+#: src/app/dashboard/(panel)/settings/support/page.tsx:238
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:238
 msgid "Show all tickets"
 msgstr "Show all tickets"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:288
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:288
+#: src/app/dashboard/(panel)/settings/support/page.tsx:290
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:290
 msgid "All Priorities"
 msgstr "Wszystkie priorytety"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:297
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:297
+#: src/app/dashboard/(panel)/settings/support/page.tsx:299
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:299
 msgid "Topic"
 msgstr "Temat zgłoszenia"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:305
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:305
+#: src/app/dashboard/(panel)/settings/support/page.tsx:307
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:307
 msgid "All topics"
 msgstr "Wszystkie tematy"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:323
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:323
+#: src/app/dashboard/(panel)/settings/support/page.tsx:325
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:325
 msgid "Unread tickets"
 msgstr "Nieprzeczytane zgłoszenia"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:337
-#: src/app/dashboard/(panel)/settings/support/page.tsx:341
-#: src/app/dashboard/(panel)/settings/support/page.tsx:349
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:337
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:341
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:349
+#: src/app/dashboard/(panel)/settings/support/page.tsx:339
+#: src/app/dashboard/(panel)/settings/support/page.tsx:343
+#: src/app/dashboard/(panel)/settings/support/page.tsx:351
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:339
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:343
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:351
 msgid "Mark all as read"
 msgstr "Oznacz wszystkie jako przeczytane"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:338
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:338
+#: src/app/dashboard/(panel)/settings/support/page.tsx:340
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:340
 msgid "Clear unread markers for the whole support team, including tickets outside these filters?"
 msgstr "Clear unread markers for the whole support team, including tickets outside these filters?"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:367
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:367
+#: src/app/dashboard/(panel)/settings/support/page.tsx:369
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:369
 msgid "Starred tickets"
 msgstr "Zgłoszenia z gwiazdką"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:373
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:373
+#: src/app/dashboard/(panel)/settings/support/page.tsx:375
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:375
 msgid "Check for newer replies and try again."
 msgstr "Sprawdź, czy są nowe odpowiedzi, i spróbuj ponownie."
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:377
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:377
+#: src/app/dashboard/(panel)/settings/support/page.tsx:379
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:379
 msgid "Could not update this star. Check the latest ticket list."
 msgstr "Nie udało się zmienić oznaczenia. Sprawdź aktualną listę zgłoszeń."
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:385
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:385
+#: src/app/dashboard/(panel)/settings/support/page.tsx:387
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:387
 msgid "Ticket list unavailable. Try again."
 msgstr "Lista zgłoszeń jest niedostępna. Spróbuj ponownie."
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:400
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:400
+#: src/app/dashboard/(panel)/settings/support/page.tsx:402
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:402
 msgid "No tickets found."
 msgstr "Nie znaleziono zgłoszeń."
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:408
+#: src/app/dashboard/(panel)/settings/support/page.tsx:410
 #: src/app/dashboard/(panel)/settings/support/[id]/page.tsx:676
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:408
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:410
 #: src/core-support/_templates/app/dashboard/(panel)/settings/support/[id]/page.tsx:676
 msgid "Priority"
 msgstr "Priorytet"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:409
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:409
+#: src/app/dashboard/(panel)/settings/support/page.tsx:411
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:411
 msgid "Source"
 msgstr "Źródło"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:424
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:424
+#: src/app/dashboard/(panel)/settings/support/page.tsx:426
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:426
 msgid "Unstar ticket"
 msgstr "Usuń gwiazdkę ze zgłoszenia"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:425
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:425
+#: src/app/dashboard/(panel)/settings/support/page.tsx:427
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:427
 msgid "Star ticket"
 msgstr "Oznacz zgłoszenie gwiazdką"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:453
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:453
+#: src/app/dashboard/(panel)/settings/support/page.tsx:455
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:455
 msgid "Unread"
 msgstr "Nieprzeczytane"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:592
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:592
+#: src/app/dashboard/(panel)/settings/support/page.tsx:594
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:594
 msgid "Chat status"
 msgstr "Chat status"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:600
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:600
+#: src/app/dashboard/(panel)/settings/support/page.tsx:602
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:602
 msgid "Active (non-closed)"
 msgstr "Aktywne (niezamknięte)"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:601
-#: src/app/dashboard/(panel)/settings/support/page.tsx:646
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:601
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:646
+#: src/app/dashboard/(panel)/settings/support/page.tsx:603
+#: src/app/dashboard/(panel)/settings/support/page.tsx:648
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:603
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:648
 msgid "Email reply requested"
 msgstr "Email reply requested"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:602
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:602
+#: src/app/dashboard/(panel)/settings/support/page.tsx:604
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:604
 msgid "AI Active"
 msgstr "AI aktywne"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:603
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:603
+#: src/app/dashboard/(panel)/settings/support/page.tsx:605
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:605
 msgid "Agent Active"
 msgstr "Agent aktywny"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:604
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:604
+#: src/app/dashboard/(panel)/settings/support/page.tsx:606
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:606
 msgid "Escalated"
 msgstr "Eskalowane"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:605
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:605
+#: src/app/dashboard/(panel)/settings/support/page.tsx:607
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:607
 msgid "Closed"
 msgstr "Zamknięte"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:618
-#: src/components/admin/CmsListView.tsx:817
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:618
+#: src/app/dashboard/(panel)/settings/support/page.tsx:620
+#: src/components/admin/CmsListView.tsx:1006
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:620
 msgid "No results found."
 msgstr "Nie znaleziono wyników."
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:619
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:619
+#: src/app/dashboard/(panel)/settings/support/page.tsx:621
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:621
 msgid "No active chats."
 msgstr "Brak aktywnych czatów."
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:625
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:625
+#: src/app/dashboard/(panel)/settings/support/page.tsx:627
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:627
 msgid "Visitor / User"
 msgstr "Odwiedzający / Użytkownik"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:627
+#: src/app/dashboard/(panel)/settings/support/page.tsx:629
 #: src/app/dashboard/(panel)/users/page.tsx:338
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:627
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:629
 msgid "Last Message"
 msgstr "Ostatnia wiadomość"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:750
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:750
+#: src/app/dashboard/(panel)/settings/support/page.tsx:746
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:746
 msgid "Support"
 msgstr "Wsparcie"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:764
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:764
+#: src/app/dashboard/(panel)/settings/support/page.tsx:760
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:760
 #: src/components/admin/QuickActionsWidget.tsx:31
 msgid "Tickets"
 msgstr "Zgłoszenia"
 
-#: src/app/dashboard/(panel)/settings/support/page.tsx:772
-#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:772
+#: src/app/dashboard/(panel)/settings/support/page.tsx:768
+#: src/core-support/_templates/app/dashboard/(panel)/settings/support/page.tsx:768
 msgid "Live Chats"
 msgstr "Czaty na żywo"
 
@@ -3570,7 +3570,7 @@ msgid "Reply sent"
 msgstr "Odpowiedź wysłana"
 
 #: src/app/dashboard/(panel)/settings/support/[id]/page.tsx:240
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:100
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:126
 #: src/core-support/_templates/app/dashboard/(panel)/settings/support/[id]/page.tsx:240
 msgid "Status updated"
 msgstr "Status zaktualizowany"
@@ -3656,8 +3656,8 @@ msgid "Staff"
 msgstr "Obsługa"
 
 #: src/app/dashboard/(panel)/settings/support/[id]/page.tsx:476
-#: src/app/dashboard/(panel)/store/orders/page.tsx:168
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:302
+#: src/app/dashboard/(panel)/store/orders/page.tsx:211
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:337
 #: src/core-support/_templates/app/dashboard/(panel)/settings/support/[id]/page.tsx:476
 msgid "Customer"
 msgstr "Klient"
@@ -3817,48 +3817,48 @@ msgstr "Translation of: {text}"
 msgid "Use the original again"
 msgstr "Use the original again"
 
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:39
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:43
 msgid "Webhook created"
 msgstr "Webhook utworzony"
 
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:48
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:52
 msgid "Webhook updated"
 msgstr "Webhook zaktualizowany"
 
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:57
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:61
 msgid "Webhook deleted"
 msgstr "Webhook usunięty"
 
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:64
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:69
 msgid "Test sent (status {status})"
 msgstr "Test wysłany (status {status})"
 
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:114
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:126
 msgid "Webhooks"
 msgstr "Webhooki"
 
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:119
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:138
 msgid "New Webhook"
 msgstr "Nowy webhook"
 
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:139
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:204
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:165
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:246
 msgid "URL"
 msgstr "URL"
 
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:152
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:180
 msgid "Events"
 msgstr "Zdarzenia"
 
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:197
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:239
 msgid "No webhooks configured."
 msgstr "Brak skonfigurowanych webhooków."
 
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:253
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:306
 msgid "Delete webhook?"
 msgstr "Usunąć webhook?"
 
-#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:254
+#: src/app/dashboard/(panel)/settings/webhooks/page.tsx:307
 msgid "\"{name}\" will be permanently deleted."
 msgstr "\"{name}\" zostanie trwale usunięty."
 
@@ -4052,244 +4052,244 @@ msgstr "Limit pobierania"
 msgid "Unlimited"
 msgstr "Nieograniczone"
 
-#: src/app/dashboard/(panel)/store/orders/page.tsx:84
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:160
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:96
+#: src/app/dashboard/(panel)/store/orders/page.tsx:106
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:172
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:102
 msgid "Orders"
 msgstr "Zamówienia"
 
-#: src/app/dashboard/(panel)/store/orders/page.tsx:115
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:233
+#: src/app/dashboard/(panel)/store/orders/page.tsx:142
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:268
 msgid "Search by order number..."
 msgstr "Wyszukaj według numeru zamówienia..."
 
-#: src/app/dashboard/(panel)/store/orders/page.tsx:138
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:265
+#: src/app/dashboard/(panel)/store/orders/page.tsx:174
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:300
 msgid "to"
 msgstr "do"
 
-#: src/app/dashboard/(panel)/store/orders/page.tsx:158
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:289
+#: src/app/dashboard/(panel)/store/orders/page.tsx:198
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:324
 msgid "No orders"
 msgstr "Brak zamówień"
 
-#: src/app/dashboard/(panel)/store/orders/page.tsx:160
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:293
+#: src/app/dashboard/(panel)/store/orders/page.tsx:202
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:328
 msgid "No orders match your search."
 msgstr "Nie znaleziono zamówień pasujących do Twojego wyszukiwania."
 
-#: src/app/dashboard/(panel)/store/orders/page.tsx:160
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:294
+#: src/app/dashboard/(panel)/store/orders/page.tsx:203
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:329
 msgid "No orders yet."
 msgstr "Jeszcze nie ma żadnych zamówień."
 
-#: src/app/dashboard/(panel)/store/orders/page.tsx:167
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:301
+#: src/app/dashboard/(panel)/store/orders/page.tsx:210
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:336
 msgid "Order #"
 msgstr "Numer zamówienia:"
 
-#: src/app/dashboard/(panel)/store/orders/page.tsx:201
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:344
+#: src/app/dashboard/(panel)/store/orders/page.tsx:256
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:382
 msgid "View"
 msgstr "Wyświetl"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:121
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:147
 msgid "Order not found."
 msgstr "Nie znaleziono zamówienia."
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:140
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:178
 msgid "Select a status"
 msgstr "Wybierz status"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:162
-#: src/components/admin/CategoryForm.tsx:481
-#: src/components/admin/TermForm.tsx:292
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:203
+#: src/components/admin/CategoryForm.tsx:544
+#: src/components/admin/TermForm.tsx:317
 msgid "Order"
 msgstr "Kolejność"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:176
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:221
 msgid "Order Information"
 msgstr "Informacje dotyczące zamówienia"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:179
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:225
 msgid "Order Number"
 msgstr "Numer zamówienia"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:187
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:238
 msgid "Payment"
 msgstr "Płatność"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:194
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:351
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:249
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:389
 msgid "Invoice"
 msgstr "Faktura"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:200
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:257
 msgid "Subtotal"
 msgstr "Suma częściowa"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:204
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:263
 msgid "Shipping"
 msgstr "Wysyłka"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:208
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:269
 msgid "Tax"
 msgstr "Podatek"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:218
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:283
 msgid "Discount"
 msgstr "Zniżka"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:224
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:290
 msgid "Tracking"
 msgstr "Śledzenie"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:233
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:270
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:309
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:371
 msgid "Update Status"
 msgstr "Aktualizacja statusu"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:236
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:312
 msgid "New Status"
 msgstr "Nowy status"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:238
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:318
 msgid "Select status..."
 msgstr "Wybierz status..."
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:239
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:319
 msgid "Processing"
 msgstr "Przetwarzanie"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:240
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:320
 msgid "Shipped"
 msgstr "Wysłano"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:241
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:321
 msgid "Delivered"
 msgstr "Dostarczono"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:242
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:322
 msgid "Cancelled"
 msgstr "Odwołane"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:243
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:323
 msgid "Refunded"
 msgstr "Zwrot kosztów"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:247
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:327
 msgid "Note (optional)"
 msgstr "Uwaga (opcjonalna)"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:248
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:333
 msgid "Internal note..."
 msgstr "Uwaga wewnętrzna..."
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:253
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:339
 msgid "Tracking Number"
 msgstr "Numer przesyłki"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:257
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:348
 msgid "Tracking URL"
 msgstr "Adres URL śledzenia"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:278
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:379
 msgid "Order Items"
 msgstr "Produkty w zamówieniu"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:283
-#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:135
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:384
+#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:144
 msgid "Product"
 msgstr "Produkt"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:284
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:385
 msgid "Variant"
 msgstr "Wariant"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:285
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:386
 msgid "Qty"
 msgstr "Ilość"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:286
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:387
 msgid "Unit Price"
 msgstr "Cena jednostkowa"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:309
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:420
 msgid "Timeline"
 msgstr "Oś czasu"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:325
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:449
 msgid "by"
 msgstr "autor:"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:342
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:475
 msgid "Admin Note"
 msgstr "Uwaga administratora"
 
-#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:350
+#: src/app/dashboard/(panel)/store/orders/[id]/page.tsx:485
 msgid "Customer Note"
 msgstr "Uwaga dla klienta"
 
-#: src/app/dashboard/(panel)/store/page.tsx:69
+#: src/app/dashboard/(panel)/store/page.tsx:78
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:217
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:72
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:78
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:187
 msgid "Product deleted"
 msgstr "Produkt usunięty"
 
-#: src/app/dashboard/(panel)/store/page.tsx:88
+#: src/app/dashboard/(panel)/store/page.tsx:98
 msgid "Store Products"
 msgstr "Produkty w sklepie"
 
-#: src/app/dashboard/(panel)/store/page.tsx:91
-#: src/app/dashboard/(panel)/store/page.tsx:165
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:102
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:198
+#: src/app/dashboard/(panel)/store/page.tsx:102
+#: src/app/dashboard/(panel)/store/page.tsx:198
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:110
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:206
 msgid "Add Product"
 msgstr "Dodaj produkt"
 
-#: src/app/dashboard/(panel)/store/page.tsx:123
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:138
+#: src/app/dashboard/(panel)/store/page.tsx:138
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:146
 msgid "Search products..."
 msgstr "Wyszukaj produkty..."
 
-#: src/app/dashboard/(panel)/store/page.tsx:158
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:185
+#: src/app/dashboard/(panel)/store/page.tsx:185
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:193
 msgid "No products"
 msgstr "Brak produktów"
 
-#: src/app/dashboard/(panel)/store/page.tsx:160
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:189
+#: src/app/dashboard/(panel)/store/page.tsx:189
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:197
 msgid "No products match your search."
 msgstr "Nie znaleziono produktów odpowiadających Twojemu wyszukiwaniu."
 
-#: src/app/dashboard/(panel)/store/page.tsx:160
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:190
+#: src/app/dashboard/(panel)/store/page.tsx:190
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:198
 msgid "Create your first product to get started."
 msgstr "Stwórz swój pierwszy produkt, aby rozpocząć."
 
-#: src/app/dashboard/(panel)/store/page.tsx:176
+#: src/app/dashboard/(panel)/store/page.tsx:209
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:549
 #: src/core-store/_templates/app/dashboard/(panel)/store/new/page.tsx:183
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:209
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:217
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:413
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:618
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:676
 msgid "Price"
 msgstr "Cena"
 
-#: src/app/dashboard/(panel)/store/page.tsx:178
+#: src/app/dashboard/(panel)/store/page.tsx:211
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:550
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:607
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:211
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:219
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:619
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:688
 msgid "Stock"
 msgstr "Zapasy"
 
-#: src/app/dashboard/(panel)/store/page.tsx:279
+#: src/app/dashboard/(panel)/store/page.tsx:334
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:630
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:329
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:350
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:844
 msgid "Delete product?"
 msgstr "Usunąć produkt?"
@@ -4328,7 +4328,7 @@ msgid "Edit Product"
 msgstr "Edytuj produkt"
 
 #: src/app/dashboard/(panel)/store/[id]/page.tsx:498
-#: src/components/admin/PortfolioForm.tsx:541
+#: src/components/admin/PortfolioForm.tsx:618
 #: src/core-store/_templates/app/dashboard/(panel)/store/new/page.tsx:352
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:581
 msgid "Featured Image"
@@ -4571,9 +4571,9 @@ msgid "Warn"
 msgstr "Warn"
 
 #: src/app/dashboard/(panel)/users/[id]/page.tsx:321
-#: src/components/admin/CmsListView.tsx:611
-#: src/components/admin/CmsListView.tsx:614
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:167
+#: src/components/admin/CmsListView.tsx:769
+#: src/components/admin/CmsListView.tsx:772
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:180
 msgid "Export"
 msgstr "Eksportuj"
 
@@ -4630,7 +4630,7 @@ msgid "Dark"
 msgstr "Ciemny"
 
 #: src/components/admin/AdminSidebar.tsx:84
-#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:249
+#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:278
 msgid "System"
 msgstr "System"
 
@@ -4683,301 +4683,301 @@ msgstr "Reason in your own words"
 msgid "Block"
 msgstr "Block"
 
-#: src/components/admin/CategoryForm.tsx:159
+#: src/components/admin/CategoryForm.tsx:194
 msgid "Category created"
 msgstr "Kategoria utworzona"
 
-#: src/components/admin/CategoryForm.tsx:173
+#: src/components/admin/CategoryForm.tsx:209
 msgid "Category updated"
 msgstr "Kategoria zaktualizowana"
 
-#: src/components/admin/CategoryForm.tsx:294
+#: src/components/admin/CategoryForm.tsx:353
 msgid "New Category"
 msgstr "Nowa kategoria"
 
-#: src/components/admin/CategoryForm.tsx:294
+#: src/components/admin/CategoryForm.tsx:353
 msgid "Edit Category"
 msgstr "Edytuj kategorię"
 
-#: src/components/admin/CategoryForm.tsx:343
+#: src/components/admin/CategoryForm.tsx:402
 msgid "Category name"
 msgstr "Nazwa kategorii"
 
-#: src/components/admin/CategoryForm.tsx:374
+#: src/components/admin/CategoryForm.tsx:433
 msgid "Display title (can differ from name)"
 msgstr "Tytuł wyświetlany (może różnić się od nazwy)"
 
-#: src/components/admin/CategoryForm.tsx:379
+#: src/components/admin/CategoryForm.tsx:438
 msgid "Icon"
 msgstr "Ikona"
 
-#: src/components/admin/CategoryForm.tsx:386
+#: src/components/admin/CategoryForm.tsx:445
 msgid "Icon name or URL"
 msgstr "Nazwa ikony lub URL"
 
-#: src/components/admin/CategoryForm.tsx:399
+#: src/components/admin/CategoryForm.tsx:458
 msgid "Category description..."
 msgstr "Opis kategorii..."
 
-#: src/components/admin/CategoryForm.tsx:410
-#: src/components/admin/CmsListView.tsx:855
-#: src/components/admin/PortfolioForm.tsx:500
-#: src/components/admin/ShowcaseForm.tsx:503
+#: src/components/admin/CategoryForm.tsx:469
+#: src/components/admin/CmsListView.tsx:1050
+#: src/components/admin/PortfolioForm.tsx:575
+#: src/components/admin/ShowcaseForm.tsx:568
 #: src/core-store/_templates/app/dashboard/(panel)/store/new/page.tsx:321
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:550
 msgid "SEO"
 msgstr "SEO"
 
-#: src/components/admin/CategoryForm.tsx:454
-#: src/components/admin/PortfolioForm.tsx:558
-#: src/components/admin/ShowcaseForm.tsx:621
+#: src/components/admin/CategoryForm.tsx:515
+#: src/components/admin/PortfolioForm.tsx:636
+#: src/components/admin/ShowcaseForm.tsx:701
 msgid "Tags"
 msgstr "Tagi"
 
-#: src/components/admin/CategoryForm.tsx:540
-#: src/components/admin/PortfolioForm.tsx:633
-#: src/components/admin/PostForm.tsx:1021
-#: src/components/admin/ShowcaseForm.tsx:607
+#: src/components/admin/CategoryForm.tsx:614
+#: src/components/admin/PortfolioForm.tsx:722
+#: src/components/admin/PostForm.tsx:1166
+#: src/components/admin/ShowcaseForm.tsx:685
 msgid "Publish Date"
 msgstr "Data publikacji"
 
-#: src/components/admin/CmsListView.tsx:43
-#: src/components/admin/PostForm.tsx:1015
+#: src/components/admin/CmsListView.tsx:49
+#: src/components/admin/PostForm.tsx:1159
 msgid "Scheduled"
 msgstr "Zaplanowany"
 
-#: src/components/admin/CmsListView.tsx:221
-#: src/components/admin/CmsListView.tsx:235
-#: src/components/admin/CmsListView.tsx:249
-#: src/components/admin/CmsListView.tsx:263
-#: src/components/admin/CmsListView.tsx:277
+#: src/components/admin/CmsListView.tsx:243
+#: src/components/admin/CmsListView.tsx:269
+#: src/components/admin/CmsListView.tsx:295
+#: src/components/admin/CmsListView.tsx:321
+#: src/components/admin/CmsListView.tsx:347
 msgid "Moved to trash"
 msgstr "Przeniesiono do kosza"
 
-#: src/components/admin/CmsListView.tsx:225
-#: src/components/admin/CmsListView.tsx:239
-#: src/components/admin/CmsListView.tsx:253
-#: src/components/admin/CmsListView.tsx:267
-#: src/components/admin/CmsListView.tsx:281
+#: src/components/admin/CmsListView.tsx:251
+#: src/components/admin/CmsListView.tsx:277
+#: src/components/admin/CmsListView.tsx:303
+#: src/components/admin/CmsListView.tsx:329
+#: src/components/admin/CmsListView.tsx:355
 msgid "Restored"
 msgstr "Przywrócono"
 
-#: src/components/admin/CmsListView.tsx:229
-#: src/components/admin/CmsListView.tsx:243
-#: src/components/admin/CmsListView.tsx:257
-#: src/components/admin/CmsListView.tsx:271
+#: src/components/admin/CmsListView.tsx:259
 #: src/components/admin/CmsListView.tsx:285
+#: src/components/admin/CmsListView.tsx:311
+#: src/components/admin/CmsListView.tsx:337
+#: src/components/admin/CmsListView.tsx:363
 msgid "Permanently deleted"
 msgstr "Trwale usunięto"
 
-#: src/components/admin/CmsListView.tsx:293
-#: src/components/admin/CmsListView.tsx:301
-#: src/components/admin/CmsListView.tsx:309
-#: src/components/admin/CmsListView.tsx:317
+#: src/components/admin/CmsListView.tsx:374
+#: src/components/admin/CmsListView.tsx:382
+#: src/components/admin/CmsListView.tsx:390
+#: src/components/admin/CmsListView.tsx:398
 msgid "Duplicated"
 msgstr "Zduplikowano"
 
-#: src/components/admin/CmsListView.tsx:378
+#: src/components/admin/CmsListView.tsx:463
 msgid "Exported 1 item"
 msgid_plural "Exported {count} items"
 msgstr[0] "Exported 1 item"
 msgstr[1] "Exported {count} items"
 
-#: src/components/admin/CmsListView.tsx:581
+#: src/components/admin/CmsListView.tsx:739
 msgid "Toggle columns"
 msgstr "Przełącz kolumny"
 
-#: src/components/admin/CmsListView.tsx:584
+#: src/components/admin/CmsListView.tsx:742
 msgid "Columns"
 msgstr "Kolumny"
 
-#: src/components/admin/CmsListView.tsx:649
-#: src/components/admin/PostForm.tsx:868
+#: src/components/admin/CmsListView.tsx:807
+#: src/components/admin/PostForm.tsx:1004
 msgid "New {label}"
 msgstr "Nowy {label}"
 
-#: src/components/admin/CmsListView.tsx:691
+#: src/components/admin/CmsListView.tsx:854
 msgid "Search {label}..."
 msgstr "Szukaj {label}..."
 
-#: src/components/admin/CmsListView.tsx:710
+#: src/components/admin/CmsListView.tsx:875
 msgid "All langs"
 msgstr "Wszystkie języki"
 
-#: src/components/admin/CmsListView.tsx:765
+#: src/components/admin/CmsListView.tsx:940
 msgid "Lang"
 msgstr "Jęz."
 
-#: src/components/admin/CmsListView.tsx:779
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:201
+#: src/components/admin/CmsListView.tsx:958
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:211
 msgid "Author"
 msgstr "Autor"
 
-#: src/components/admin/CmsListView.tsx:818
+#: src/components/admin/CmsListView.tsx:1007
 msgid "No items yet. Create your first one."
 msgstr "Brak elementów. Utwórz pierwszy."
 
-#: src/components/admin/CmsListView.tsx:846
+#: src/components/admin/CmsListView.tsx:1040
 msgid "(untitled)"
 msgstr "(bez tytułu)"
 
-#: src/components/admin/CmsListView.tsx:851
+#: src/components/admin/CmsListView.tsx:1045
 msgid "(homepage)"
 msgstr "(strona główna)"
 
-#: src/components/admin/CmsListView.tsx:859
+#: src/components/admin/CmsListView.tsx:1056
 msgid "This content is managed by a .mdx file and cannot be edited from the dashboard"
 msgstr "Ta treść jest zarządzana przez plik .mdx i nie może być edytowana z panelu"
 
-#: src/components/admin/CmsListView.tsx:860
+#: src/components/admin/CmsListView.tsx:1060
 msgid ".mdx"
 msgstr ".mdx"
 
-#: src/components/admin/CmsListView.tsx:920
+#: src/components/admin/CmsListView.tsx:1125
 msgid "Delete permanently"
 msgstr "Usuń trwale"
 
-#: src/components/admin/CmsListView.tsx:931
+#: src/components/admin/CmsListView.tsx:1139
 msgid "Duplicate"
 msgstr "Duplikuj"
 
-#: src/components/admin/CmsListView.tsx:946
-#: src/components/admin/CmsListView.tsx:1005
-#: src/components/admin/CmsListView.tsx:1016
+#: src/components/admin/CmsListView.tsx:1159
+#: src/components/admin/CmsListView.tsx:1228
+#: src/components/admin/CmsListView.tsx:1243
 msgid "Trash"
 msgstr "Kosz"
 
-#: src/components/admin/CmsListView.tsx:997
+#: src/components/admin/CmsListView.tsx:1215
 msgid "Delete permanently?"
 msgstr "Trwale usunąć?"
 
-#: src/components/admin/CmsListView.tsx:998
-#: src/components/admin/CmsListView.tsx:1014
+#: src/components/admin/CmsListView.tsx:1216
+#: src/components/admin/CmsListView.tsx:1237
 msgid "Move to trash?"
 msgstr "Przenieść do kosza?"
 
-#: src/components/admin/CmsListView.tsx:1002
+#: src/components/admin/CmsListView.tsx:1220
 msgid "\"{title}\" will be permanently deleted. This cannot be undone."
 msgstr "\"{title}\" zostanie trwale usunięty. Tej operacji nie można cofnąć."
 
-#: src/components/admin/CmsListView.tsx:1003
+#: src/components/admin/CmsListView.tsx:1224
 msgid "\"{title}\" will be moved to trash."
 msgstr "\"{title}\" zostanie przeniesiony do kosza."
 
-#: src/components/admin/CmsListView.tsx:1015
+#: src/components/admin/CmsListView.tsx:1238
 msgid "1 item will be moved to trash."
 msgid_plural "{count} items will be moved to trash."
 msgstr[0] "1 item will be moved to trash."
 msgstr[1] "{count} items will be moved to trash."
 
-#: src/components/admin/CmsListView.tsx:1032
+#: src/components/admin/CmsListView.tsx:1260
 msgid "Created 1 SEO override"
 msgid_plural "Created {count} SEO overrides"
 msgstr[0] "Created 1 SEO override"
 msgstr[1] "Created {count} SEO overrides"
 
-#: src/components/admin/CmsListView.tsx:1036
+#: src/components/admin/CmsListView.tsx:1269
 msgid "All SEO overrides already exist"
 msgstr "Wszystkie nadpisania SEO już istnieją"
 
-#: src/components/admin/PortfolioForm.tsx:165
+#: src/components/admin/PortfolioForm.tsx:201
 msgid "Portfolio item created"
 msgstr "Element portfolio utworzony"
 
-#: src/components/admin/PortfolioForm.tsx:179
+#: src/components/admin/PortfolioForm.tsx:216
 msgid "Portfolio item updated"
 msgstr "Element portfolio zaktualizowany"
 
-#: src/components/admin/PortfolioForm.tsx:318
+#: src/components/admin/PortfolioForm.tsx:386
 msgid "New Portfolio Item"
 msgstr "Nowy element portfolio"
 
-#: src/components/admin/PortfolioForm.tsx:318
+#: src/components/admin/PortfolioForm.tsx:386
 msgid "Edit Portfolio Item"
 msgstr "Edytuj element portfolio"
 
-#: src/components/admin/PortfolioForm.tsx:398
+#: src/components/admin/PortfolioForm.tsx:466
 msgid "Display title"
 msgstr "Tytuł wyświetlany"
 
-#: src/components/admin/PortfolioForm.tsx:406
+#: src/components/admin/PortfolioForm.tsx:474
 msgid "Project Details"
 msgstr "Szczegóły projektu"
 
-#: src/components/admin/PortfolioForm.tsx:410
+#: src/components/admin/PortfolioForm.tsx:478
 msgid "Client Name"
 msgstr "Nazwa klienta"
 
-#: src/components/admin/PortfolioForm.tsx:417
+#: src/components/admin/PortfolioForm.tsx:485
 msgid "Client or company name"
 msgstr "Nazwa klienta lub firmy"
 
-#: src/components/admin/PortfolioForm.tsx:422
+#: src/components/admin/PortfolioForm.tsx:490
 msgid "Project URL"
 msgstr "URL projektu"
 
-#: src/components/admin/PortfolioForm.tsx:434
+#: src/components/admin/PortfolioForm.tsx:502
 msgid "Tech Stack"
 msgstr "Stos technologiczny"
 
-#: src/components/admin/PortfolioForm.tsx:465
+#: src/components/admin/PortfolioForm.tsx:538
 msgid "Type and press Enter or comma to add"
 msgstr "Wpisz i naciśnij Enter lub przecinek, aby dodać"
 
-#: src/components/admin/PortfolioForm.tsx:470
+#: src/components/admin/PortfolioForm.tsx:543
 msgid "Completion Date"
 msgstr "Data ukończenia"
 
-#: src/components/admin/PortfolioForm.tsx:489
+#: src/components/admin/PortfolioForm.tsx:564
 msgid "Project description..."
 msgstr "Opis projektu..."
 
-#: src/components/admin/PostForm.tsx:104
-#: src/components/admin/PostForm.tsx:132
+#: src/components/admin/PostForm.tsx:136
+#: src/components/admin/PostForm.tsx:168
 msgid "None (top level)"
 msgstr "Brak (poziom główny)"
 
-#: src/components/admin/PostForm.tsx:116
+#: src/components/admin/PostForm.tsx:148
 msgid "Search pages..."
 msgstr "Szukaj stron..."
 
-#: src/components/admin/PostForm.tsx:150
+#: src/components/admin/PostForm.tsx:192
 msgid "No pages found"
 msgstr "Nie znaleziono stron"
 
-#: src/components/admin/PostForm.tsx:333
+#: src/components/admin/PostForm.tsx:401
 msgid "{label} created"
 msgstr "{label} utworzony"
 
-#: src/components/admin/PostForm.tsx:347
+#: src/components/admin/PostForm.tsx:417
 msgid "{label} updated"
 msgstr "{label} zaktualizowany"
 
-#: src/components/admin/PostForm.tsx:759
+#: src/components/admin/PostForm.tsx:882
 msgid "No categories yet."
 msgstr "Brak kategorii."
 
-#: src/components/admin/PostForm.tsx:869
+#: src/components/admin/PostForm.tsx:1005
 msgid "Edit {label}"
 msgstr "Edytuj {label}"
 
-#: src/components/admin/PostForm.tsx:893
+#: src/components/admin/PostForm.tsx:1029
 msgid "Publish"
 msgstr "Opublikuj"
 
-#: src/components/admin/PostForm.tsx:944
+#: src/components/admin/PostForm.tsx:1080
 msgid "{label} title"
 msgstr "Tytuł {label}"
 
-#: src/components/admin/PostForm.tsx:970
+#: src/components/admin/PostForm.tsx:1106
 msgid "Add Media"
 msgstr "Dodaj media"
 
-#: src/components/admin/PostForm.tsx:977
+#: src/components/admin/PostForm.tsx:1113
 msgid "Start writing your content..."
 msgstr "Zacznij pisać treść..."
 
-#: src/components/admin/PostForm.tsx:1039
+#: src/components/admin/PostForm.tsx:1186
 msgid "Revisions"
 msgstr "Wersje"
 
@@ -5049,61 +5049,61 @@ msgstr "Wyświetl stronę"
 msgid "Reason (saved in the audit log)"
 msgstr "Reason (saved in the audit log)"
 
-#: src/components/admin/ShowcaseForm.tsx:160
+#: src/components/admin/ShowcaseForm.tsx:196
 msgid "Showcase item created"
 msgstr "Element showcase utworzony"
 
-#: src/components/admin/ShowcaseForm.tsx:174
+#: src/components/admin/ShowcaseForm.tsx:211
 msgid "Showcase item updated"
 msgstr "Element showcase zaktualizowany"
 
-#: src/components/admin/ShowcaseForm.tsx:297
+#: src/components/admin/ShowcaseForm.tsx:357
 msgid "New Showcase Item"
 msgstr "Nowy element showcase"
 
-#: src/components/admin/ShowcaseForm.tsx:297
+#: src/components/admin/ShowcaseForm.tsx:357
 msgid "Edit Showcase Item"
 msgstr "Edytuj element showcase"
 
-#: src/components/admin/ShowcaseForm.tsx:346
+#: src/components/admin/ShowcaseForm.tsx:406
 msgid "Card title"
 msgstr "Tytuł karty"
 
-#: src/components/admin/ShowcaseForm.tsx:369
+#: src/components/admin/ShowcaseForm.tsx:429
 msgid "Card Configuration"
 msgstr "Konfiguracja karty"
 
-#: src/components/admin/ShowcaseForm.tsx:373
+#: src/components/admin/ShowcaseForm.tsx:433
 msgid "Card Type"
 msgstr "Typ karty"
 
-#: src/components/admin/ShowcaseForm.tsx:390
+#: src/components/admin/ShowcaseForm.tsx:450
 msgid "Layout Variant"
 msgstr "Wariant układu"
 
-#: src/components/admin/ShowcaseForm.tsx:424
+#: src/components/admin/ShowcaseForm.tsx:487
 msgid "Video Embed URL"
 msgstr "URL osadzenia wideo"
 
-#: src/components/admin/ShowcaseForm.tsx:439
+#: src/components/admin/ShowcaseForm.tsx:502
 #: src/core-store/_templates/app/dashboard/(panel)/store/new/page.tsx:354
 #: src/core-store/_templates/app/dashboard/(panel)/store/[id]/page.tsx:583
 msgid "Image URL"
 msgstr "URL obrazu"
 
-#: src/components/admin/ShowcaseForm.tsx:454
+#: src/components/admin/ShowcaseForm.tsx:517
 msgid "Thumbnail URL"
 msgstr "URL miniatury"
 
-#: src/components/admin/ShowcaseForm.tsx:479
+#: src/components/admin/ShowcaseForm.tsx:544
 msgid "Lower numbers appear first in the feed"
 msgstr "Niższe numery pojawiają się pierwsze w kanale"
 
-#: src/components/admin/ShowcaseForm.tsx:492
+#: src/components/admin/ShowcaseForm.tsx:557
 msgid "Card description..."
 msgstr "Opis karty..."
 
-#: src/components/admin/SortableFormPanel.tsx:47
+#: src/components/admin/SortableFormPanel.tsx:53
 msgid "Move {name}"
 msgstr "Move {name}"
 
@@ -5111,43 +5111,43 @@ msgstr "Move {name}"
 msgid "Total Tags"
 msgstr "Łączna liczba tagów"
 
-#: src/components/admin/TaxonomyOverview.tsx:28
+#: src/components/admin/TaxonomyOverview.tsx:30
 msgid "Relationships"
 msgstr "Powiązania"
 
-#: src/components/admin/TaxonomyOverview.tsx:34
+#: src/components/admin/TaxonomyOverview.tsx:37
 msgid "Orphaned"
 msgstr "Osierocone"
 
-#: src/components/admin/TaxonomyOverview.tsx:67
+#: src/components/admin/TaxonomyOverview.tsx:73
 msgid "Top Tags"
 msgstr "Najpopularniejsze tagi"
 
-#: src/components/admin/TaxonomyOverview.tsx:73
+#: src/components/admin/TaxonomyOverview.tsx:79
 msgid "Tag"
 msgstr "Etykieta"
 
-#: src/components/admin/TaxonomyOverview.tsx:74
+#: src/components/admin/TaxonomyOverview.tsx:80
 msgid "Posts"
 msgstr "Wpisy"
 
-#: src/components/admin/TermForm.tsx:94
+#: src/components/admin/TermForm.tsx:103
 msgid "Tag created"
 msgstr "Tag utworzony"
 
-#: src/components/admin/TermForm.tsx:105
+#: src/components/admin/TermForm.tsx:114
 msgid "Tag updated"
 msgstr "Tag zaktualizowany"
 
-#: src/components/admin/TermForm.tsx:204
+#: src/components/admin/TermForm.tsx:227
 msgid "New Tag"
 msgstr "Nowy tag"
 
-#: src/components/admin/TermForm.tsx:204
+#: src/components/admin/TermForm.tsx:227
 msgid "Edit Tag"
 msgstr "Edytuj tag"
 
-#: src/components/admin/TermForm.tsx:251
+#: src/components/admin/TermForm.tsx:274
 msgid "Tag name"
 msgstr "Nazwa tagu"
 
@@ -5191,23 +5191,23 @@ msgstr "User blocked"
 msgid "this member"
 msgstr "this member"
 
-#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:163
+#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:185
 msgid "Search by actor name..."
 msgstr "Wyszukaj według nazwiska aktora..."
 
-#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:210
+#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:232
 msgid "No activity events"
 msgstr "Brak wydarzeń związanych z aktywnością"
 
-#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:214
+#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:236
 msgid "No events match your filters."
 msgstr "Nie znaleziono wydarzeń spełniających podane kryteria."
 
-#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:215
+#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:237
 msgid "Activity events will appear here as users interact with the app."
 msgstr "W miarę jak użytkownicy będą korzystać z aplikacji, w tym miejscu będą pojawiać się informacje o ich działaniach."
 
-#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:222
+#: src/core-activity/_templates/app/dashboard/(panel)/activity/page.tsx:246
 msgid "Actor"
 msgstr "Aktor"
 
@@ -5219,93 +5219,93 @@ msgstr "Klucze API"
 msgid "Review organization API keys."
 msgstr "Review organization API keys."
 
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:232
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:469
 msgid "Hair Color"
 msgstr "Kolor włosów"
 
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:233
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:477
 msgid "Hair Texture"
 msgstr "Tekstura włosów"
 
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:234
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:488
 msgid "Hair Style"
 msgstr "Fryzura"
 
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:235
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:496
 msgid "Eye Color"
 msgstr "Kolor oczu"
 
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:236
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:504
 msgid "Skin"
 msgstr "Skóra"
 
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:237
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:512
 msgid "Body Type"
 msgstr "Budowa ciała"
 
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:245
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:532
 msgid "Model Preset"
 msgstr "Preset modelu"
 
-#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:260
+#: src/core-chat/_templates/app/dashboard/(panel)/settings/chat/characters/[id]/page.tsx:596
 msgid "Active (visible to users)"
 msgstr "Aktywna (widoczna dla użytkowników)"
 
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:69
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:77
 msgid "Comment updated"
 msgstr "Komentarz zaktualizowano"
 
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:78
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:86
 msgid "Comment deleted"
 msgstr "Komentarz usunięty"
 
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:115
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:124
 msgid "Comments"
 msgstr "Komentarze"
 
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:156
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:166
 msgid "Search comments..."
 msgstr "Wyszukaj komentarze..."
 
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:189
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:199
 msgid "No comments"
 msgstr "Brak komentarzy"
 
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:193
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:203
 msgid "No comments match your search."
 msgstr "Nie znaleziono komentarzy pasujących do Twojego wyszukiwania."
 
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:194
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:204
 msgid "No comments found."
 msgstr "Nie znaleziono żadnych komentarzy."
 
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:202
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:212
 msgid "Comment"
 msgstr "Komentarz"
 
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:230
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:245
 msgid "Anonymous"
 msgstr "Anonimowy"
 
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:267
-#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:179
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:287
+#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:200
 msgid "Approve"
 msgstr "Zatwierdzić"
 
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:276
-#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:187
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:298
+#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:213
 msgid "Reject"
 msgstr "Odrzuć"
 
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:285
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:309
 msgid "Spam"
 msgstr "Spam"
 
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:333
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:368
 msgid "Delete comment?"
 msgstr "Usunąć komentarz?"
 
-#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:334
+#: src/core-comments/_templates/app/dashboard/(panel)/comments/page.tsx:369
 msgid "Permanently delete this comment? This action cannot be undone."
 msgstr "Czy chcesz trwale usunąć ten komentarz? Tego działania nie da się cofnąć."
 
@@ -5322,10 +5322,10 @@ msgstr "Nazwa strony"
 
 #: src/core-multisite/_templates/app/dashboard/(panel)/settings/sites/create/page.tsx:50
 #: src/core-multisite/_templates/app/dashboard/(panel)/settings/sites/create/page.tsx:55
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:179
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:193
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:207
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:410
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:194
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:211
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:228
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:462
 msgid "optional"
 msgstr "opcjonalne"
 
@@ -5517,7 +5517,7 @@ msgid "Filterable"
 msgstr "Z możliwością filtrowania"
 
 #: src/core-store/_templates/app/dashboard/(panel)/store/attributes/page.tsx:169
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:222
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:250
 msgid "Saving..."
 msgstr "Zapisywanie..."
 
@@ -5529,71 +5529,71 @@ msgstr "Nie zdefiniowano żadnych atrybutów"
 msgid "Add your first attribute to enable product filtering."
 msgstr "Dodaj swój pierwszy atrybut, aby umożliwić filtrowanie produktów."
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:123
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:130
 msgid "Add Code"
 msgstr "Dodaj kod"
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:133
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:140
 msgid "New Discount Code"
 msgstr "Nowy kod rabatowy"
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:158
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:169
 msgid "Percentage"
 msgstr "Procent"
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:159
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:170
 msgid "Fixed Amount"
 msgstr "Stała kwota"
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:164
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:176
 msgid "Value (%)"
 msgstr "Wartość (%)"
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:164
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:177
 msgid "Value (EUR)"
 msgstr "Wartość (EUR)"
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:179
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:192
 msgid "Min Order (EUR)"
 msgstr "Minimalna wartość zamówienia (EUR)"
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:193
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:209
 msgid "Max Uses"
 msgstr "Maksymalne zastosowania"
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:266
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:298
 msgid "Search codes..."
 msgstr "Wyszukaj kody..."
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:299
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:331
 msgid "No discount codes"
 msgstr "Brak kodów rabatowych"
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:303
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:335
 msgid "No codes match your search."
 msgstr "Nie znaleziono kodów pasujących do Twojego wyszukiwania."
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:304
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:336
 msgid "Create your first discount code to offer promotions."
 msgstr "Utwórz swój pierwszy kod rabatowy, aby oferować promocje."
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:314
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:348
 msgid "Min Order"
 msgstr "Minimalne zamówienie"
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:338
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:376
 msgid "Percent"
 msgstr "Procent"
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:338
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:377
 msgid "Fixed"
 msgstr "Naprawiono"
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:367
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:406
 msgid "Never"
 msgstr "Nigdy"
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:376
+#: src/core-store/_templates/app/dashboard/(panel)/store/discounts/page.tsx:413
 msgid "Deactivate"
 msgstr "Wyłącz"
 
@@ -5635,49 +5635,49 @@ msgstr "Opcjonalnie"
 msgid "Tip: Projects can upgrade this to a MediaPickerButton for file uploads."
 msgstr "Wskazówka: W ramach projektów można to rozszerzyć do elementu MediaPickerButton w celu przesyłania plików."
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:167
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:180
 msgid "Exporting..."
 msgstr "Eksportowanie..."
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:173
-#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:98
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:186
+#: src/core-store/_templates/app/dashboard/(panel)/store/page.tsx:105
 msgid "Products"
 msgstr "Produkty"
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:359
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:399
 msgid "Refund"
 msgstr "Zwrot pieniędzy"
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:404
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:436
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:453
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:501
 msgid "Refund Order"
 msgstr "Zlecenie zwrotu środków"
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:418
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:470
 msgid "Enter reason for refund..."
 msgstr "Wpisz powód zwrotu..."
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:436
+#: src/core-store/_templates/app/dashboard/(panel)/store/orders/page.tsx:500
 msgid "Processing..."
 msgstr "Przetwarzanie..."
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:79
+#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:85
 msgid "Reviews"
 msgstr "Recenzje"
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:123
+#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:130
 msgid "No reviews to moderate"
 msgstr "Brak recenzji do moderacji"
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:127
+#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:134
 msgid "No reviews with this status."
 msgstr "Brak recenzji o tym statusie."
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:128
+#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:135
 msgid "Reviews will appear here once customers submit them."
 msgstr "Recenzje pojawią się tutaj, gdy tylko klienci je opublikują."
 
-#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:136
+#: src/core-store/_templates/app/dashboard/(panel)/store/reviews/page.tsx:145
 msgid "Rating"
 msgstr "Ocena"
 

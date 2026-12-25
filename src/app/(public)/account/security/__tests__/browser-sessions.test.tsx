@@ -38,6 +38,9 @@ vi.mock('@/lib/auth-client', () => ({
     },
   }),
 }));
+vi.mock('@/core/components/ConnectedApplications', () => ({
+  ConnectedApplications: () => null,
+}));
 vi.mock('@/core/hooks', () => ({ useConfirm: () => state.ask }));
 vi.mock('@/lib/translations', () => ({
   useBlankTranslations: () => (text: string) => text,

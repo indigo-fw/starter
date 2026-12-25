@@ -1,4 +1,9 @@
-import { pruneAgentAccess, revokeAgentTokens } from '../oauth-tokens';
+import {
+  listAgentAccess,
+  pruneAgentAccess,
+  revokeAgent,
+  revokeAgentTokens,
+} from '../oauth-tokens';
 import { sql } from 'drizzle-orm';
 import { randomUUID } from 'node:crypto';
 import { afterEach, beforeEach, expect, it } from 'vitest';
@@ -72,6 +77,39 @@ it('ends the agents of one account only', async () => {
   await token('a', other);
   await revokeAgentTokens(db, owner);
   expect([await tokens(owner), await tokens(other)]).toEqual([0, 1]);
+});
+
+it('lists the applications of one account and ends a chosen one', async () => {
+  for (const name of ['a', 'b', 'dead', 'foreign']) await client(name);
+  await token('a', owner);
+  await token('a', owner);
+  await token('b', owner, '-1 hour', '7 days');
+  await token('dead', owner, '-2 days', '-1 day');
+  await token('foreign', other);
+  await token('a', other);
+  await db.execute(sql`INSERT INTO oauth_consent(id,client_id,user_id,scopes,consent_given)
+    VALUES(${randomUUID()},${mark + 'a'},${owner},'openid',true)`);
+  const names = async (userId: string) =>
+    (await listAgentAccess(db, userId))
+      .map((row) => row.clientId.slice(mark.length))
+      .sort();
+  expect(await names(owner)).toEqual(['a', 'b']);
+  const listed = await listAgentAccess(db, owner);
+  expect(listed.find((row) => row.clientId === mark + 'a')).toMatchObject({
+    name: 'Tool',
+    allowedAt: expect.any(Date),
+  });
+
+  expect(await revokeAgent(db, owner, mark + 'foreign')).toBe(false);
+  expect(await revokeAgent(db, owner, mark + 'a')).toBe(true);
+  expect(await names(owner)).toEqual(['b']);
+  expect(await names(other)).toEqual(['a', 'foreign']);
+  expect(
+    await db.execute(
+      sql`SELECT id FROM oauth_consent WHERE user_id=${owner} AND client_id=${mark + 'a'}`
+    )
+  ).toHaveLength(0);
+  expect(await revokeAgent(db, owner, mark + 'a')).toBe(false);
 });
 
 it('removes dead tokens and forgotten clients, and keeps everything still in use', async () => {

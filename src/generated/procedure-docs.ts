@@ -34,6 +34,7 @@ export const PROCEDURE_DOCS: Record<string, string> = {
   "audit.list": "Paginated audit log with filters",
   "audit.recent": "Last N audit entries for dashboard widget",
   "auth.captureAttribution": "Capture marketing attribution after registration (ref code, UTM params, referrer, etc.) Uses module hooks — no-ops if core-affiliates is not installed.",
+  "auth.connectedApplications": "Applications the owner allowed to act for the account.",
   "auth.setPreferredLocale": "Save user's preferred UI locale. Called by LanguageSwitcher (fire-and-forget).",
   "auth.syncGeo": "Sync geo data (country, state, timezone, currency, IP) to the user record. Called once per session from the client. Updates only if IP changed or fields are empty.",
   "authors.candidates": "List authors for picker (lightweight)",

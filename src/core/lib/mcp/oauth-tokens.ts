@@ -1,7 +1,11 @@
-import { type SQL, eq, sql } from 'drizzle-orm';
+import { type SQL, and, desc, eq, gt, max, min, sql } from 'drizzle-orm';
 
 import type { DbClient } from '@/server/db';
-import { oauthAccessToken } from '@/server/db/schema/auth';
+import {
+  oauthAccessToken,
+  oauthApplication,
+  oauthConsent,
+} from '@/server/db/schema/auth';
 
 /**
  * Ends every agent the account has allowed. Call it wherever all other sessions of the account
@@ -12,6 +16,70 @@ export async function revokeAgentTokens(
   userId: string
 ): Promise<void> {
   await db.delete(oauthAccessToken).where(eq(oauthAccessToken.userId, userId));
+}
+
+/** Applications that can still act for the account. The name was chosen by the application. */
+export async function listAgentAccess(db: DbClient, userId: string) {
+  const renewed = max(oauthAccessToken.createdAt);
+  return db
+    .select({
+      clientId: oauthApplication.clientId,
+      name: oauthApplication.name,
+      allowedAt: min(oauthConsent.createdAt),
+      renewedAt: renewed,
+    })
+    .from(oauthAccessToken)
+    .innerJoin(
+      oauthApplication,
+      eq(oauthApplication.clientId, oauthAccessToken.clientId)
+    )
+    .leftJoin(
+      oauthConsent,
+      and(
+        eq(oauthConsent.clientId, oauthAccessToken.clientId),
+        eq(oauthConsent.userId, userId)
+      )
+    )
+    .where(
+      and(
+        eq(oauthAccessToken.userId, userId),
+        gt(
+          sql`greatest(${oauthAccessToken.refreshTokenExpiresAt},${oauthAccessToken.accessTokenExpiresAt})`,
+          sql`timezone('UTC',clock_timestamp())`
+        )
+      )
+    )
+    .groupBy(oauthApplication.clientId, oauthApplication.name)
+    .orderBy(desc(renewed), oauthApplication.clientId)
+    .limit(50);
+}
+
+/** Ends one application of one account. False when it had no access. */
+export async function revokeAgent(
+  db: DbClient,
+  userId: string,
+  clientId: string
+): Promise<boolean> {
+  return db.transaction(async (tx) => {
+    const removed = await tx
+      .delete(oauthAccessToken)
+      .where(
+        and(
+          eq(oauthAccessToken.userId, userId),
+          eq(oauthAccessToken.clientId, clientId)
+        )
+      )
+      .returning({ id: oauthAccessToken.id });
+    await tx
+      .delete(oauthConsent)
+      .where(
+        and(
+          eq(oauthConsent.userId, userId),
+          eq(oauthConsent.clientId, clientId)
+        )
+      );
+    return removed.length > 0;
+  });
 }
 
 /**

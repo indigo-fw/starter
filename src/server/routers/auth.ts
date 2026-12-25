@@ -14,7 +14,11 @@ import { isImpersonation } from '@/core/lib/auth/guest-history';
 import { changeInbox, inboxInput } from '@/core/lib/auth/inbox-change';
 import { requireRecentSession } from '@/core/lib/auth/session-policy';
 import { hasRequestMarketingConsent } from '@/core/lib/consent/storage';
-import { revokeAgentTokens } from '@/core/lib/mcp/oauth-tokens';
+import {
+  listAgentAccess,
+  revokeAgent,
+  revokeAgentTokens,
+} from '@/core/lib/mcp/oauth-tokens';
 import { hasHook, runGuard } from '@/core/lib/module/module-hooks';
 import { auth } from '@/lib/auth';
 import type { DrizzleDB, DrizzleDBOrTx } from '@/server/db';
@@ -342,6 +346,35 @@ export const authRouter = createTRPCRouter({
         settingsBrowser(owner, ctx.session.session, input.browserId),
         input.sessionId
       );
+    }),
+
+  /** Applications the owner allowed to act for the account. */
+  connectedApplications: protectedProcedure
+    .meta({ mcp: false })
+    .input(z.object({ browserId: browserInput }))
+    .query(async ({ ctx, input }) => {
+      const owner = ctx.session.user.id;
+      settingsBrowser(owner, ctx.session.session, input.browserId);
+      return listAgentAccess(ctx.db, owner);
+    }),
+
+  disconnectApplication: protectedProcedure
+    .meta({ mcp: false })
+    .input(
+      z.object({
+        clientId: z.string().min(1).max(200),
+        browserId: browserInput,
+      })
+    )
+    .mutation(async ({ ctx, input }) => {
+      const owner = ctx.session.user.id;
+      settingsBrowser(owner, ctx.session.session, input.browserId);
+      if (!(await revokeAgent(ctx.db, owner, input.clientId)))
+        throw new TRPCError({
+          code: 'NOT_FOUND',
+          message: 'Application not found',
+        });
+      return { success: true };
     }),
 
   /** Capture marketing attribution after registration (ref code, UTM params, referrer, etc.)
