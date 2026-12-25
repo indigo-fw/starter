@@ -1,0 +1,210 @@
+@layer theme, base, components, utilities;
+
+/* Landing pages, categories, collections and lists of pages. */
+@layer components {
+  .page-title {
+    padding-bottom: 6px;
+    background: linear-gradient(
+      in oklch to right,
+      var(--color-brand-400),
+      var(--color-accent-400),
+      var(--color-brand-400)
+    );
+    background-clip: text;
+    color: transparent;
+    font-weight: 700;
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  .page-card {
+    display: block;
+    overflow: hidden;
+    border: 1px solid color-mix(in oklab, var(--color-gray-700) 50%, transparent);
+    border-radius: 0.75rem;
+    background: linear-gradient(
+      to bottom right,
+      color-mix(in oklab, var(--color-gray-800) 50%, transparent),
+      color-mix(in oklab, var(--color-gray-900) 50%, transparent)
+    );
+    color: var(--color-white);
+    transition:
+      border-color var(--duration-slow) ease,
+      box-shadow var(--duration-slow) ease;
+
+    &:hover {
+      border-color: oklch(from var(--color-brand-500) l c h / 0.5);
+      box-shadow: 0 0 20px oklch(from var(--color-brand-500) l c h / 0.12);
+    }
+    &:is(a):hover .page-card-title,
+    & a:hover .page-card-title {
+      color: var(--color-brand-400);
+    }
+  }
+  .page-card-title {
+    transition: color var(--duration-normal) ease;
+  }
+
+  .page-tag {
+    border: 1px solid oklch(from var(--color-brand-500) l c h / 0.2);
+    border-radius: 0.375rem;
+    background: linear-gradient(
+      to right,
+      oklch(from var(--color-brand-500) l c h / 0.15),
+      oklch(from var(--color-accent-500) l c h / 0.15)
+    );
+    color: var(--color-brand-300);
+    font-size: 0.75rem;
+    font-weight: 500;
+    transition: border-color var(--duration-normal) ease;
+
+    &:hover {
+      border-color: oklch(from var(--color-brand-500) l c h / 0.5);
+    }
+  }
+
+  .page-pill {
+    border: 1px solid color-mix(in oklab, var(--color-gray-600) 50%, transparent);
+    border-radius: 9999px;
+    background: linear-gradient(
+      to right,
+      color-mix(in oklab, var(--color-gray-700) 50%, transparent),
+      color-mix(in oklab, var(--color-gray-800) 50%, transparent)
+    );
+    color: var(--color-gray-300);
+    font-weight: 500;
+    transition:
+      border-color var(--duration-normal) ease,
+      color var(--duration-normal) ease;
+
+    &:hover {
+      border-color: oklch(from var(--color-brand-500) l c h / 0.5);
+      color: var(--color-white);
+    }
+  }
+
+  .page-expand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--color-gray-300);
+    font-size: 1.25rem;
+    font-weight: 500;
+    cursor: pointer;
+
+    &:hover {
+      color: var(--color-brand-400);
+    }
+    &[aria-expanded='true'] svg {
+      transform: rotate(180deg);
+    }
+  }
+
+  /* The whole text stays in the document. Only its height is limited. */
+  .read-more:not(.is-open) .read-more-text {
+    max-height: var(--read-more-height);
+    overflow: hidden;
+    mask-image: linear-gradient(to bottom, black 55%, transparent 100%);
+  }
+  .read-more.is-lead {
+    --read-more-height: 6.5rem;
+  }
+  .read-more.is-body {
+    --read-more-height: 26rem;
+  }
+  @media (width >= 48rem) {
+    .read-more.is-lead {
+      --read-more-height: 8rem;
+    }
+    .read-more.is-body {
+      --read-more-height: 32rem;
+    }
+  }
+  .read-more.is-short .read-more-text {
+    max-height: none;
+    mask-image: none;
+  }
+  .read-more-toggle {
+    display: block;
+    margin: 1.25rem auto 0;
+    padding: 0.5rem 1.5rem;
+    border: 1px solid oklch(from var(--color-brand-500) l c h / 0.4);
+    border-radius: 2rem;
+    background: oklch(from var(--color-brand-500) l c h / 0.08);
+    color: var(--color-brand-300);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:hover {
+      border-color: var(--color-brand-500);
+      background: oklch(from var(--color-brand-500) l c h / 0.16);
+    }
+    .read-more.is-short & {
+      visibility: hidden;
+    }
+  }
+}
+
+@layer components {
+  .page-tile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    padding: 0.75rem;
+    border: 1px solid oklch(from var(--color-brand-500) l c h / 0.2);
+    border-radius: 0.75rem;
+    background: linear-gradient(
+      to bottom right,
+      var(--color-gray-800),
+      var(--color-gray-900)
+    );
+    color: var(--color-white);
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-align: center;
+    transition:
+      border-color var(--duration-slow) ease,
+      color var(--duration-slow) ease,
+      scale var(--duration-slow) ease;
+
+    &:hover {
+      scale: 1.05;
+      border-color: oklch(from var(--color-brand-400) l c h / 0.4);
+      color: var(--color-brand-300);
+    }
+    @media (width >= 64rem) {
+      padding: 1.25rem;
+      font-size: 1rem;
+    }
+  }
+
+  .page-toc {
+    margin-bottom: 2rem;
+    padding: 1.25rem 1.5rem;
+    border: 1px solid oklch(from var(--color-brand-500) l c h / 0.2);
+    border-radius: 0.75rem;
+    background: oklch(from var(--color-brand-500) l c h / 0.05);
+  }
+  html:has(.page-toc) {
+    scroll-padding-top: 6rem;
+    @media (prefers-reduced-motion: no-preference) {
+      scroll-behavior: smooth;
+    }
+  }
+
+  .page-panel {
+    padding: 1.25rem;
+    border: 1px solid color-mix(in oklab, var(--color-gray-700) 40%, transparent);
+    border-radius: 0.75rem;
+    background: linear-gradient(
+      to bottom right,
+      color-mix(in oklab, var(--color-gray-800) 60%, transparent),
+      color-mix(in oklab, var(--color-gray-900) 60%, transparent)
+    );
+    @media (width >= 48rem) {
+      padding: 2rem;
+    }
+  }
+}

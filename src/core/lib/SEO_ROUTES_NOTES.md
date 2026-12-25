@@ -1,0 +1,3 @@
+# SEO route catalogue and compiled runtime
+
+Development discovers direct page.tsx children of the public/auth groups. Production reads the emitted app-paths-manifest.json in the configured Next dist directory, keeps the same direct static page scope and deduplicates slugs. Nested pages, dynamic routes, route handlers and unrelated groups do not become direct CMS SEO override entries. A missing, redirected, oversized or invalid production manifest fails instead of silently falling back to source files or dropping overrides. Production does not need src/app page implementations to enumerate these routes.

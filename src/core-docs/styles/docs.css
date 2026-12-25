@@ -1,0 +1,26 @@
+@layer theme, base, components, utilities;
+
+@layer components {
+  /* ===================== Docs layout ===================== */
+  .docs-layout {
+    display: flex;
+    min-height: 100vh;
+  }
+
+  .docs-sidebar {
+    width: 16rem;
+    flex-shrink: 0;
+    border-right: 1px solid var(--border-subtle);
+    padding: 1.5rem 1rem;
+    overflow-y: auto;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+  }
+
+  .docs-main {
+    flex: 1;
+    max-width: 52rem;
+    padding: 2rem;
+  }
+}

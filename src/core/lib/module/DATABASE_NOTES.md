@@ -1,0 +1,22 @@
+# Module-owned database safeguards
+
+`ModuleConfig.databaseMigrations` ships post-schema SQL inside the owning subtree. Each append-only descriptor pins an increasing version ID, UTF-8 byte count and SHA-256. The implicit path is `src/<module>/database/<id>.sql`. Core has the always-present foundation; optional or paid SQL never moves into free core.
+
+`indigo:sync` captures every selected module's prerequisites and descriptors in generated/module-database.ts after validating all files. The normal migration runner preflights those bytes before database work. Under the existing application advisory lock it checks that selected receipt histories are exact manifest prefixes, applies ordinary ORM migrations, then commits pending module SQL and receipts atomically under a module transaction lock. ORM work has its own migration transaction: a module SQL failure does not reverse previously committed ORM changes. Startup fails closed until owned SQL is ready.
+
+Receipts use UUIDs in drizzle.indigo_module_migrations. Replays skip matching versions. Missing, reordered, removed or modified applied versions fail. Omitted modules keep data and receipts. Never repair drift by editing receipts or deleting old SQL; review the discrepancy and append an explicit upgrade.
+
+Files are bounded regular UTF-8 files within their owner, with no symlink traversal, exact sizes/hashes and a frozen preflight plan. Manifests validate module identity, strictly increasing versions, dependency cycles and missing prerequisites before reading SQL. The trusted-script lexer keeps function bodies and quoted data intact but refuses transaction-control statements. It is not a sandbox for untrusted SQL.
+
+Generated dependency and worker entrypoints first open a short-lived read-only readiness connection. They never migrate on startup. Deployments must include SQL files at their owning paths and run db:migrate before initialization. The Docker image copies src, including these assets.
+
+Initial invariant bundles adopt matching existing definitions, create missing safeguards and refuse conflicts or disabled triggers. Provenance carries only schema definitions/hashes and verified source migration hashes, never customer rows. A bootstrap version is immutable after use; later functional changes require a new owned version. Keep application Drizzle history immutable as well.
+
+Focused planner tests cover malformed SQL, path/byte/hash drift, ordering and dependency validation. Disposable PostgreSQL runner tests cover concurrent replay, atomic failure, history drift, omitted-module retention and read-only readiness. Every owning module verifies its captured object hashes and enabled triggers. Fresh profile verification generates only selected ORM tables without the old application SQL, applies the normal runner twice and runs applicable database regressions. Explicit old SQL-file tests stay in the historical suite. No real installer, Git mutation, provider or application database is part of that verifier.
+
+Public release needs a reviewed fresh free ORM baseline and matching generated integration, not a copy of full-framework application history. Source exclusion alone cannot remove paid objects from SQL or snapshots. Starter sync refuses owned paid table references in both formats in addition to source-boundary checks. Fresh-profile fixtures are verification aids, not release artifacts.
+
+Owned SQL files themselves must contain LF-stable bytes. The initial generator encodes historical function-body carriage returns as PostgreSQL escape strings, preserving the exact adopted function definition without storing raw CR bytes that Git would normalize. Candidate generation may use --target <new-directory>; the default still refuses to overwrite differing baselines. The original 70-entry inventory remains reproducible after later application migrations append because its entire source prefix is verified unchanged. Application migration 0070 adopts three existing composite reference indexes as unique constraints; the corresponding ORM declarations now permit fresh FK creation.
+
+
+Core 0004 installs the account guards for OAuth applications, invitations and password reset requests on fresh ORM schemas. Applications with historical guards adopt matching enabled definitions only. The disposable user-write-fence suite covers installation, repeated adoption and refusal of mismatched or disabled guards in rolled-back transactions.

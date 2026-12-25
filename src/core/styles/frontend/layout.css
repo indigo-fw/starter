@@ -1,0 +1,24 @@
+@layer theme, base, components, utilities;
+
+@layer components {
+  /* ===================== Layout Utilities ===================== */
+
+  .app-container-narrow {
+    max-width: 48rem; /* 768px */
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .app-section {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+
+  .app-section-alt {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+    background-color: var(--surface-section-alt);
+  }
+}

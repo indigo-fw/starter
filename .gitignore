@@ -1,0 +1,68 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# indigo generated
+.indigo/
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/.next-*/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files
+.env
+.env.local
+.env.*.local
+
+# personal MCP overrides (project-shared servers live in .mcp.json)
+.mcp.json.local
+# personal Claude Code settings (see .claude/settings.local.json.example)
+.claude/settings.local.json
+
+# deploy metadata written by `bun run build-info` (CI, before docker build)
+/build-info.json
+
+# uploads (user content)
+/uploads/*
+!/uploads/.gitkeep
+
+# generated translation JSON
+/locales/build/
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Private runtime media must never enter source or build artifacts.
+.private-storage/
+
+# Scratch files of coding agents
+.agent-tmp/

@@ -1,0 +1,32 @@
+@layer theme, base, components, utilities;
+
+@layer components {
+  /* ── Dialog (visual only — structural in overlay.css) ──
+   *
+   * Overridable variables (set on ancestor to customize):
+   *   --dialog-bg       Panel background (default: --surface-dialog)
+   *   --dialog-border   Panel border (default: --border-primary)
+   *   --dialog-shadow   Panel shadow (default: --shadow-dialog)
+   */
+
+  .dialog-panel {
+    background-color: var(--dialog-bg, var(--surface-dialog));
+    border: 1px solid var(--dialog-border, var(--border-primary));
+    border-radius: var(--radius-xl);
+    box-shadow: var(--dialog-shadow, var(--shadow-dialog));
+  }
+
+  .dialog-header {
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .dialog-body {
+    padding: 1.25rem 1.5rem;
+  }
+
+  .dialog-footer {
+    padding: 0.75rem 1.5rem;
+    border-top: 1px solid var(--border-subtle);
+  }
+}

@@ -1,0 +1,123 @@
+---
+title: core-affiliates
+section: Module Reference
+order: 318
+description: Referral tracking, marketing attribution, and affiliate partner management with commissions.
+---
+
+# core-affiliates
+
+<Badge>Primitive</Badge> <Badge>Free</Badge>
+
+`core-affiliates` provides referral tracking, first-touch marketing attribution, and affiliate partner management. Users can register as affiliates, earn commissions on conversions, and admins can analyze acquisition channels.
+
+## What it does
+
+- **Affiliate partners** — users register, get a unique referral code, and earn a commission percentage.
+- **Referral tracking** — captures the affiliate → referred-user relationship and records conversions.
+- **Marketing attribution** — first-touch capture of UTM parameters, referrer, ref code, and landing page per user.
+- **Admin analytics** — affiliate leaderboards, conversion rates, and attribution breakdowns by channel.
+- Ships an `AttributionCapture` component and an `AffiliateOverview` widget.
+
+## Installation
+
+```bash
+bun run indigo add core-affiliates
+```
+
+After installing, generate and apply the schema:
+
+```bash
+bun run db:generate
+bun run db:migrate
+```
+
+## Configuration
+
+Dependencies are wired through `setAffiliatesDeps()` in `config/deps/affiliates-deps.ts`:
+
+- `acquisitionReceipts` supplies optional verified receipt SQL. A payment transaction row alone cannot establish fulfillment or the buyer.
+- `getRevenueByUsers` — reserved for future use.
+
+Register acquisition privacy alongside the capture and settlement hooks. These handlers are independent of member invite settings.
+
+```typescript
+import { registerHook } from '@/core/lib/module/module-hooks';
+import { db } from '@/server/db';
+import { registerAcquisitionPrivacy } from '@/core-affiliates/lib/acquisition-privacy';
+import { recordConversion, recordRefund } from '@/core-affiliates/lib/affiliates';
+import { captureAttribution } from '@/core-affiliates/lib/attribution';
+
+registerAcquisitionPrivacy(db);
+registerHook('payment.conversion', (userId, referenceId, amountCents) =>
+  recordConversion(userId, referenceId, amountCents),
+);
+registerHook('payment.refund', (userId, referenceId, amountCents) =>
+  recordRefund(userId, referenceId, amountCents),
+);
+registerHook('attribution.capture', (userId, data, browser) =>
+  captureAttribution(userId, data, { required: true, browser }),
+  { id: 'core-affiliates.acquisition' },
+);
+```
+
+<Callout type="info">
+The dashboard groups native accounts by first touch, including public entry segments and referring origins. Guest counts represent unregistered accounts. Buyer conversion only uses signups. Payment amounts are optional and shown by currency. Refund coverage depends on recorded evidence. External statements, fees, partner commissions and payouts are outside this report.
+</Callout>
+
+## Partner accounts
+
+Registered native accounts may enroll once. Deployments with conditional settlement can supply `partnerProgramEnabled` and pass the same decision as `allowReferral` to capture. While paused, the account page retains existing earnings and hides enrollment and sharing. Staff cannot edit their own rate or status. Only the first eligible purchase per referral can earn a commission. Refunds can reduce earnings even after an account closes. The member page sends the displayed account ID with reads and registration, and offers a copyable link only while active.
+
+Staff use a current billing browser session in an unscoped, single-site deployment. The list and leaderboard omit owner IDs, email and names. Detail omits referred account IDs and payment metadata. Send the `browserId` returned by the displayed list or detail together with `expectedStatus` or `expectedCommissionPercent`. Reload older dashboards after upgrading. Missing fields are rejected, and an edit from a replaced session is forbidden. A conflicting value requires a fresh review.
+
+Choose **Edit** beside a rate, enter a whole percentage from 0 to 100 and select **Next**. Check the partner code and both rates before choosing **Save**. A banned partner cannot receive a rate change. The new rate applies when the next eligible purchase is recorded. Existing journal entries keep their original rates. An audit entry must commit with each enrollment, rate or status change. No payout is created by these controls.
+
+Account exports include sanitized first-touch fields, inbound referral status and the owner's partner totals. Erasure deletes the marketing record and suspends an active account. The existing code stays reserved. Referral ownership and journal entries remain for refund reconciliation. Establish a financial retention schedule before launch.
+
+## Schema
+
+| Table | Notable columns |
+|---|---|
+| `saas_affiliates` | `userId` (unique), `code` (unique referral code), `commissionPercent` (default 20), `status` (`active`/`suspended`/`banned`), `totalReferrals`, `totalEarningsCents` |
+| `saas_referrals` | `affiliateId`, `referredUserId` (unique), `referredOrgId`, `status` (`pending`/`converted`), `convertedAt` |
+| `saas_affiliate_events` | `affiliateId`, `referralId`, `type`, `amountCents`, `metadata` — affiliate activity log |
+| `saas_user_acquisitions` | `userId` (unique), `refCode`, `utmSource`, `utmMedium`, `utmCampaign`, `extra` (JSONB — utm_term/content, referrer, landing page), `capturedAt` |
+
+## API
+
+`affiliatesRouter` (mounted as `affiliates`):
+
+| Endpoint | Access | Purpose |
+|---|---|---|
+| `affiliates.getMyAffiliate` | protected | Get the current user's affiliate record |
+| `affiliates.register` | protected | Register the current user as an affiliate |
+| `affiliates.getStats` | protected | The user's own referral stats and recent events |
+| `affiliates.adminList` | admin (`billing`) | List all affiliates with filters |
+| `affiliates.adminGet` | admin (`billing`) | Affiliate detail with referrals and events |
+| `affiliates.updateStatus` | admin (`billing`) | Change an affiliate's status |
+| `affiliates.updateCommission` | admin (`billing`) | Change an affiliate's commission percentage |
+| `affiliates.getAffiliateStats` | admin (`billing`) | Dashboard stats and the top-affiliates leaderboard |
+
+`attributionsRouter` (mounted as `attributions`):
+
+| Endpoint | Access | Purpose |
+|---|---|---|
+| `attributions.distinctValues` | admin (`billing`) | Distinct sources/mediums/campaigns/ref codes for filters |
+| `attributions.breakdown` | billing browser, single site | Native first-touch registrations, unique net buyers, USD and EUR receipts, refunds and review counts by dimension. Dates refer to first touch in UTC. The legacy scalar total is unavailable for mixed currencies. |
+| `attributions.list` | admin (`billing`) | Browser staff only. Filtered acquisition IDs and campaign fields without contact details or raw extras |
+
+## Integration
+
+- Mount `AttributionCapture` inside the consent provider. The `auth.captureAttribution` and `affiliates.claimInvite` mutations require the displayed account ID in `owner`, a direct browser session and a current marketing cookie. Missing, duplicate, stale and declined choices stop capture. If you customize the default provider policy or cookie, match it in the server reader. A saved local preference alone cannot permit a retry. The browser binds pending requests to the original account before sending. It discards the pending cookie on an account change. These checks do not authorize a sale.
+- Use `captureAttribution()` inside the registered server handler for first-touch attribution. Forward the server-provided browser from the third hook argument. It is checked before and after the write so that an expired session cannot consume a first touch or reserve a referral. Only call `recordConversion()` and `recordRefund()` with verified amounts and a stable, provider-scoped purchase reference. If a webhook can only identify a recurring agreement, use it as a trigger for `reconcilePartner()` with an authoritative receipt reader. The reader runs inside the caller's settlement transaction. Check ownership, original grant and currency before returning evidence.
+- **Refunds.** Pass the cumulative refunded cents for the original payment. The module uses the original commission, rounds on the cumulative total and records only the difference. Equal and older callbacks do nothing. Early refunds wait for the corresponding purchase. Inconsistent historical entries require review. Total earnings stay nonnegative. Payout reconciliation remains separate.
+- `captureReferral()` records a referral after registration (active affiliates only, self-referrals blocked).
+- The `AffiliateOverview` page widget renders in the `billing` slot; a nav item `Affiliates` is registered under the `billing` group.
+- The seed `seedAffiliates` creates demo referrals and commissions.
+
+## Related
+
+- [core-payments](/docs/modules/core-payments)
+- [core-subscriptions](/docs/modules/core-subscriptions)
+- [Module Development](/docs/api/module-development)

@@ -1,0 +1,34 @@
+node_modules
+.next
+.git
+.gitignore
+uploads/*
+!uploads/.gitkeep
+.env
+.env.*
+!.env.example
+*.md
+!emails/*.md
+.github
+.vscode
+.idea
+coverage
+__tests__
+*.test.ts
+*.spec.ts
+# Agent/tooling config and dev-only trees — nothing the Dockerfile COPYs or the
+# build reads. (`docs/` stays: the runtime image copies it.)
+.claude
+.agents
+.codex
+.husky
+.indigo
+cloudflare
+docs-site
+e2e
+todos
+
+# Private runtime media must never enter source or build artifacts.
+.private-storage/
+# Local rehearsals may contain copies of customer data and database configuration.
+.agent-tmp/

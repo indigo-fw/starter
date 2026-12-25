@@ -1,0 +1,228 @@
+---
+title: core-subscriptions
+section: Module Reference
+order: 312
+description: Subscription lifecycle management — checkout, tokens, discount codes, feature gates, and dunning.
+---
+
+# core-subscriptions
+
+<Badge>Primitive</Badge> <Badge>Free</Badge>
+
+`core-subscriptions` manages the full subscription lifecycle on top of `core-payments`: checkout and customer portal sessions, plan changes, discount codes, usage-based token balances, feature gating, and dunning for failed payments.
+
+## What it does
+
+- **Three billing modes** — subscription-only, subscription + monthly token grants, or prepaid token packs only.
+- **Checkout and portal sessions** through any registered payment provider.
+- **Discount codes** — percentage, fixed-price, and trial discounts with per-plan overrides, usage limits, and time-limited offers.
+- **Token balances** — race-safe usage-based credit accounting (`addTokens`, `deductTokens`) with two buckets: an expiring plan allowance and permanent purchased credits (spent plan-first).
+- **Monthly token grants** — plans drip `monthlyTokens` every month (yearly subscribers included), race-proof via an atomic per-period claim.
+- **Token packs** — one-time purchasable credit bundles with Stripe checkout.
+- **Feature gates** — gate functionality by the org's plan.
+- **Dunning** — handle past-due and unpaid subscriptions.
+- **Admin billing analytics** — Current monthly plan estimates and successful payment totals per currency, subscription status counts and plan distribution over time.
+
+## Billing modes
+
+Set the mode in `config/billing.ts` via `setBillingConfig()`:
+
+| Mode | Behavior |
+|---|---|
+| `subscription` | Recurring plans only — no token accounting. |
+| `subscription-tokens` | Recurring plans that grant `plan.monthlyTokens` every month. By default yearly subscribers receive their tokens **month by month** (via the `token-grants` daily cron); set `yearlyTokenGrant: 'upfront'` to credit `monthlyTokens × 12` at once per yearly period. Token packs can be sold as top-ups. |
+| `tokens` | Prepaid token packs only. Subscription checkout is disabled; users buy packs and spend the balance until it runs out. |
+
+```ts
+// config/billing.ts
+setBillingConfig({
+  mode: 'subscription-tokens',
+  tokenPacks: [{ id: 'pack-small', name: 'Small', tokens: 1_000, priceCents: 900 }],
+  signupBonusTokens: 100,      // one-time credit for new signups
+  resetBalanceOnGrant: false,  // true = unspent PLAN tokens expire each month (purchased tokens never expire)
+  yearlyTokenGrant: 'monthly', // 'upfront' = yearly subs get monthlyTokens × 12 at once (never during trials)
+  // planTokenValidityMonths: 12, // each grant expires N months after issuance (per-grant lots)
+  // grantTokensDuringTrial: false, // withhold monthly grants from trialing subs (anti-farming)
+});
+```
+
+Balances have **two buckets**: subscription grants fill the expiring *plan* bucket, while packs, bonuses, and refunds fill the permanent *purchased* bucket. Deductions spend the plan bucket first, and `resetBalanceOnGrant` only ever expires plan tokens — purchased tokens are safe. Every debit records its per-bucket split (`planUsed` / `purchasedUsed`) in the ledger.
+
+With `planTokenValidityMonths` set, each grant becomes an **expiry lot** (`saas_token_lots`) that lapses N months after issuance. Deductions drain lots soonest-expiry-first; overdue lots are expired lazily on spend and swept by the daily cron.
+
+Monthly grants are race-proof: each grant starts with an atomic compare-and-set on the subscription's `lastGrantPeriodKey` (the scheduled grant date, anchored to the period start) inside the same transaction as the credit, so webhooks and the daily cron can never double-credit a period. Grants fire instantly on activation/renewal webhooks; the cron (1 AM UTC) sweeps all subscriptions in keyset-paginated batches and covers yearly-interval anniversaries and missed webhooks. Register it in `server.ts` alongside dunning:
+
+```ts
+registerCronJob({ name: 'token-grants', pattern: '0 1 * * *', handler: async () => {
+  const { runTokenGrantChecks } = await import('./src/core-subscriptions/lib/token-grants');
+  await runTokenGrantChecks();
+}});
+```
+
+Token pack purchases go through one-time Stripe checkout (`metadata.type === 'token_pack'`); the Stripe webhook route credits the pack on `payment.completed`. Packs are Stripe-only — the crypto provider does not support one-time pack checkout.
+
+## Installation
+
+```bash
+bun run indigo add core-subscriptions
+```
+
+After installing, generate and apply the schema:
+
+```bash
+bun run db:generate
+bun run db:migrate
+```
+
+<Callout type="info">
+`core-subscriptions` depends on `core-payments` for payment provider and transaction access (wired via DI). Install `core-payments` first.
+</Callout>
+
+## Configuration
+
+Dependencies are wired through `setSubscriptionsDeps()` in `config/deps/subscriptions-deps.ts`. It supplies `getPlans` / `getPlan` / `getPlanByProviderPriceId` / `getProviderPriceId`, `resolveOrgId`, `sendOrgNotification`, `enqueueTemplateEmail`, and `broadcastEvent`.
+
+<Steps>
+<Step title="Wire dependencies">
+
+Create `config/deps/subscriptions-deps.ts` (scaffolded on install) and import it as a side-effect in `server.ts`.
+
+</Step>
+<Step title="Define plans">
+
+Define your plans in `config/plans.ts` and call `setPlanResolver()` so the feature-gate can resolve plans.
+
+</Step>
+<Step title="Sync and migrate">
+
+Run `bun run indigo:sync` to register routers and schema, then `bun run db:generate` and `bun run db:migrate`.
+
+</Step>
+</Steps>
+
+Webhook routes remain in the project under `app/api/webhooks/`.
+
+### Billing page of the member
+
+`config/billing-slots.tsx` changes the page `/account/billing` without a copy of it:
+
+| Slot | What it does |
+|---|---|
+| `Intro` | A component below the heading, for example links to the terms |
+| `readOffer` | Reads an offer from the address: preselects a membership or shows one token pack |
+| `canBuyPacks` | Decides whether the member may buy token packs |
+| `tracksCheckout` | Decides whether purchase analytics may hold a new checkout for a moment |
+| `PurchaseConfirmed` | A component shown when the member returns and the provider confirmed the payment |
+
+Slots only shape the page. The server checks prices, plans and permissions itself.
+
+## Schema
+
+| Table | Notable columns |
+|---|---|
+| `saas_subscriptions` | `organizationId`, `providerId`, `providerCustomerId`, `providerSubscriptionId`, `planId`, `interval`, `status`, `currentPeriodStart/End`, `cancelAtPeriodEnd`, `trialEnd`, `gracePeriodEndsAt`, `lastGrantPeriodKey` |
+| `saas_discount_codes` | `code` (unique), `discountType`, `discountValue`, `trialDays`, `trialPriceCents`, `planSpecificDiscounts`, `maxUses`, `maxUsesPerUser`, `validFrom/Until`, `timeLimitHours` |
+| `saas_discount_usages` | `userId`, `discountCodeId`, `planId`, `appliedAt`, `usedAt`, `removedAt`, `transactionId` |
+| `saas_token_balances` | `organizationId` (unique), `balance` (purchased bucket), `planBalance` (expiring bucket), `lifetimeAdded`, `lifetimeUsed` |
+| `saas_token_lots` | `organizationId`, `initialAmount`, `remaining`, `expiresAt` — per-grant expiry lots (only with `planTokenValidityMonths`) |
+| `saas_token_transactions` | `organizationId`, `amount` (signed), `balanceAfter`, `reason`, `metadata` — append-only ledger |
+
+## API
+
+`billingRouter` (mounted as `billing`):
+
+| Endpoint | Access | Purpose |
+|---|---|---|
+| `billing.getBillingConfig` | protected | Billing mode + purchasable token packs |
+| `billing.getPlans` | protected | List available plans |
+| `billing.getProviders` | protected | List enabled payment providers |
+| `billing.getSubscription` | protected | Browser only. Plan, status and period fields for the current entitlement or latest history. Defaults to `free` only when absent. Processor identifiers stay private. |
+| `billing.getCustomerBillingState` | protected | Browser only. Current account, membership and checkout availability. |
+| `billing.createCheckoutSession` | protected | Start checkout for a plan/interval |
+| `billing.createPortalSession` | protected | Open the provider customer portal |
+| `billing.applyDiscountCode` | current browser, subscription mode | Validate and apply a discount code |
+| `billing.removeDiscountCode` | current browser, subscription mode | Remove the user's active discount |
+| `billing.getActiveDiscount` | current browser, subscription mode | Get the user's currently applied discount |
+| `billing.renewSubscription` | protected | Renew an expired/past-due subscription |
+| `billing.purchaseTokenPack` | protected | One-time checkout for a token pack |
+| `billing.getCheckoutHistory` | protected | Browser only. Original buyer's native attempts in the selected billing account, with verified receipt amounts when available. |
+| `billing.resumeCheckout` | protected | Browser only. Recheck a pending attempt before returning its existing merchant URL. |
+| `billing.getTokenBalance` | protected | Browser only. Org token balance and lifetime totals |
+| `billing.getTokenTransactions` | protected | Owner or admin token activity, with an optional same-account before cursor. Browser only. |
+| `billing.getStats` | admin (`billing`) | Current monthly plan estimates and successful payment totals per currency, subscription status counts and plan distribution |
+| `billing.listSubscriptions` | admin (`billing`) | Paginated subscription list with filters |
+| `billing.listChurned` | admin (`billing`) | Canceled/past-due/unpaid subscriptions |
+| `billing.listDiscountCodes` | admin (`billing`) | Discount codes with usage stats |
+| `billing.revenueOverTime` | admin (`billing`) | Successful payments by UTC creation day and currency, up to 10,000 groups |
+| `billing.reviewWallet` | admin (`billing`) | Review one organization by UUID and obtain browserId and revision for an adjustment |
+| `billing.addTokens` | admin (`billing`) | Credit tokens once per staff request UUID with browserId and expectedRevision |
+| `billing.deductTokens` | admin (`billing`) | Debit tokens once per staff request UUID with browserId and expectedRevision |
+
+For both manual adjustments, use the displayed billing staff session row ID as `browserId` and a new random v4 UUID as `requestId`. Keep that request ID across retries, even after signing back in as the same operator. Supply the organization ID, positive integer amount and a short internal reason without customer details. Credits accept a plan or purchased bucket. A matching replay returns the original post-adjustment balance and `replayed: true`. Read the current balance separately. The routes require a single-site billing staff browser and are excluded from MCP. Existing payment and usage refunds must follow their receipt-based paths.
+
+`discountCodesRouter` (mounted as `discountCodes`) — admin (`billing`) CRUD:
+
+| Endpoint | Access | Purpose |
+|---|---|---|
+| `discountCodes.catalogue` | admin (`billing`) | Configured prices, browserId and revision for interval offers. Supply this revision as `expectedCatalogue` on interval creation, price edits or reactivation. |
+| `discountCodes.list` | admin (`billing`) | Returns codes and browserId. Use this same staff browser for the catalogue and all writes. |
+| `discountCodes.get` | admin (`billing`) | Get a single discount code |
+| `discountCodes.create` | admin (`billing`) | Create a discount code with the displayed `browserId` |
+| `discountCodes.update` | admin (`billing`) | Update a discount code with the displayed `browserId` and `expectedRevision` |
+| `discountCodes.delete` | admin (`billing`) | Delete an unused discount code with the displayed `browserId` and `expectedRevision` |
+| `discountCodes.getUsageStats` | admin (`billing`) | Usage stats for a code |
+
+## Dunning
+
+`runDunningChecks()` (`lib/dunning.ts`) is registered in `server.ts` as the `dunning` cron and runs **hourly** (`0 * * * *`). Every check is idempotent — reminders are deduplicated through the audit log and the rest are state transitions — so extra runs are cheap no-ops. One run does, in order:
+
+1. **Payment reconciliation** — `SubscriptionsDeps.runReconciliation` (wired to `core-payments`) first, so a payment recovered from a lost webhook is seen by the checks below. See [core-payments](/docs/modules/core-payments#reconciliation).
+2. **Expiring reminders** — subscriptions ending within 7 days get one reminder email with `daysLeft`.
+3. **Expired subscriptions** — past `currentPeriodEnd` without renewal → `past_due`. Non-Stripe providers only; Stripe drives this through its webhooks.
+4. **Grace periods** — an `active` subscription whose `gracePeriodEndsAt` (set on a failed payment) has elapsed → `past_due`.
+5. **Long-overdue cleanup** — `past_due` for more than 30 days → cancelled and downgraded to the free plan. Non-Stripe providers only.
+
+### Reminders go out in the customer's local day
+
+Dates and send times for the expiring reminder are computed in the **organization owner's timezone** (`user.timezone`; falls back to the first member with a timezone, then UTC):
+
+- `daysLeft` is a whole-local-day difference (`localDaysUntil`), so "expires in 3 days" reads the same whichever hour the cron happened to run.
+- The reminder is sent only when the owner's local hour is in the **09:00–20:00 window** (`EXPIRING_SEND_WINDOW`). Outside it the subscription is skipped this run and picked up by a later one — no audit row is written until a send happens, so nothing is lost.
+- **Last-chance override:** with one local day or less remaining the reminder goes out regardless of the hour.
+
+This is why the cron is hourly: a once-a-day run at a fixed UTC hour would only ever open the window for the timezones where that hour lands between 09 and 20 local. The helpers (`localDayStr`, `localHour`, `startOfLocalDayUtc`, `localDaysUntil`) live in `@/core/lib/infra/datetime` and are reusable for any daily-cadence feature.
+
+```ts
+// server.ts
+registerCronJob({
+  name: 'dunning',
+  pattern: '0 * * * *',
+  handler: async () => {
+    const { runDunningChecks } = await import('./src/core-subscriptions/lib/dunning');
+    await runDunningChecks();
+  },
+});
+```
+
+## Integration
+
+- Token mutations `addTokens()` and `deductTokens()` use an atomic `UPDATE WHERE balance >= amount` and are race-safe — call them from feature handlers for usage-based billing.
+- Dunning checks (`runDunningChecks`) process expiring, past-due and unpaid subscriptions — see *Dunning* above.
+- The subscription webhook handler emits the core-owned hooks `payment.conversion` (on activation) and `payment.refund` (on `payment.refunded`, with the refunded amount); token-pack refunds emit `payment.refund` with `referenceId` `token_pack:<packId>`. `core-affiliates` consumes both for commissions and claw-backs.
+- Nav items are registered under the `billing` group (`Overview`, `Discount Codes`).
+- The seed `seedBilling` creates demo users, orgs, subscriptions, and token balances.
+
+## Related
+
+- [core-payments](/docs/modules/core-payments)
+- [core-payments-crypto](/docs/modules/core-payments-crypto)
+- [Module Development](/docs/api/module-development)
+
+
+## Entitlement and billing history
+
+Feature gates use `getEntitlementSubscription`, which requires a started, valid term and a future paid, trial or explicit grace deadline. Expired, unpaid, paused, unknown and future subscriptions do not grant features. A cancellation at period end keeps access through the paid deadline. These checks do not depend on background cleanup having run.
+
+`getSubscription` is a billing lookup: it prefers eligible access but may return historical data when none is eligible. Do not use its presence as proof of paid access. Overlapping eligible rows are ordered by period start, update time, creation time and finally ID as a tie breaker. Customer reuse must scope the lookup to its payment provider.
+
+In local membership simulation, the billing screen also shows the owner's saved renewal choices and verified simulated renewal amounts. This view cannot confirm external charges or issue invoices.

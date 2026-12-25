@@ -1,0 +1,75 @@
+---
+title: Modules
+section: Guides
+order: 1
+description: Install, remove, and manage Indigo modules
+---
+
+# Modules
+
+Indigo uses a modular architecture. The core framework provides CMS, auth, organizations, notifications, real-time, storage, and AI infrastructure. Additional features are installable modules.
+
+## Available Modules
+
+Modules are categorized as **primitives** (horizontal building blocks any SaaS can use) or **products** (vertical domain apps).
+
+### Primitives
+
+| Module | Type | Description |
+|--------|------|-------------|
+| `core-payments` | free | Payment provider abstraction (Stripe) |
+| `core-subscriptions` | free | Plans, tokens, discounts, dunning |
+| `core-docs` | free | Documentation system with LLM export |
+| `core-comments` | free | Polymorphic threaded comments with moderation |
+| `core-activity` | free | User-facing activity feed and timeline |
+| `core-support` | paid | AI support chat + ticket system |
+| `core-affiliates` | paid | Referral tracking and attribution |
+| `core-ai-writer` | paid | AI content generation and SEO |
+| `core-import` | paid | WordPress/Ghost/CSV import |
+| `core-authors` | paid | Multi-author profiles and bylines |
+| `core-multisite` | paid | Multi-tenant site isolation, domain mapping |
+| `core-api` | paid | Org-scoped REST API v2 with key management |
+| `core-payments-crypto` | paid | Cryptocurrency payments via NOWPayments |
+
+### Products
+
+| Module | Type | Description |
+|--------|------|-------------|
+| `core-store` | paid | E-commerce (products, cart, checkout, orders, EU VAT) |
+| `core-chat` | paid | AI character chat — characters, conversations, providers |
+| `core-booking` | paid | Booking and appointment scheduling |
+
+## CLI Commands
+
+```bash
+# List all modules and their install status
+bun run indigo list
+
+# Install a module
+bun run indigo add core-support
+
+# Remove a module
+bun run indigo remove core-support
+
+# Update a module
+bun run indigo update core-support
+
+# Update all modules
+bun run indigo update --all
+
+# Regenerate glue files after manual config changes
+bun run indigo sync
+```
+
+## How It Works
+
+Each module has a `module.config.ts` that self-describes its routers, schema, jobs, widgets, and project files. When you run `bun run indigo:sync`, these are merged into generated glue files in `src/generated/`.
+
+Modules are pulled in as git subtrees with `git subtree … --squash`, which doesn't require any shared history — so `indigo add` / `indigo update` work the same whether your project came from `bunx degit` or a `git clone`. (Pushing changes back to a module's upstream repo — `indigo push` — is for module maintainers and only works from the framework repo.)
+
+> [!NOTE]
+> After installing or removing a module, always run `bun run db:generate` and `bun run db:migrate` to apply schema changes.
+
+## Creating a Module
+
+See the [Module Development](/docs/api/module-development) guide for creating your own modules.

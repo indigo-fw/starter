@@ -1,0 +1,11 @@
+# JSON order witnesses for frozen imports
+
+`json-order-witness.ts` is a reusable operator/import utility. It changes only object-property order, retaining all values and array chronology. String IDs and numeric/boolean/null types are not converted. The witness never supplies replacement values. Unmatched old keys remain in their original input order; unmatched witness keys are not copied.
+
+A JSONB database retains JSON values without preserving source property order. A legacy importer may have hashed its original `JSON.stringify` representation. A current source record or an independently protected historical capture can propose the original order for the stored predecessor, recursively through nested JSON. This utility produces a candidate only. The caller must still match the full original frozen hash, counts, identity and ownership. It is never safe to replace an unknown old hash with a newly sorted one merely because fields look plausible.
+
+When a current source layout cannot reconstruct the original serialization, use a verified historical order witness and require the same complete original hash. A witness with changed values cannot authorize a changed predecessor: output values always come from that predecessor. Missing/reordered source structures may remain unverifiable without historical evidence; fail rather than guessing or weakening the checkpoint.
+
+Bounds apply separately to the witness and value: 100,000 visited nodes, depth 64, 10,000 properties per object, 100,000 array entries and 4 MiB serialized UTF-8 JSON. Both must be plain JSON. Nonfinite numbers, rich objects, functions, undefined, cycles/excessive depth, sparse arrays and accessors refuse. Accessor properties are rejected without evaluating them. An own `__proto__` key stays ordinary data through `Object.fromEntries`; it cannot modify the output prototype.
+
+Tests cover recursive source-order recovery, unchanged values/arrays, exact string BIGINTs, unmatched fields, prototype keys, accessors, cycles and structural/byte limits. The helper does not read files, access a database, perform authorization or establish a trusted backup. Brand-specific migration policy belongs in the consuming project.

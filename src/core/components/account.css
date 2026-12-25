@@ -1,0 +1,32 @@
+@layer theme, base, components, utilities;
+
+@layer components {
+  /* ===================== Account ===================== */
+  .account-sidebar {
+    /* Sidebar nav for account pages */
+  }
+
+  .account-sidebar-link {
+    /* Individual sidebar link */
+  }
+
+  .account-card {
+    background: var(--surface-primary);
+  }
+
+  .account-fact dd {
+    font-weight: 600;
+  }
+
+  .social-btn {
+    cursor: pointer;
+  }
+
+  .social-btn-google:hover {
+    border-color: #4285f4;
+  }
+
+  .social-btn-discord:hover {
+    border-color: #5865f2;
+  }
+}

@@ -1,0 +1,21 @@
+# DB queue execution leases
+
+Migration 0022 adds nullable lock_token to saas_task_queue. Every new claim receives a random token; existing task identity and payload remain unchanged. The database clock sets a five-minute deadline, renewed once per minute while a handler runs. The owner must still be processing and unexpired to renew, complete or record a failure. A late worker cannot acknowledge or overwrite a replacement claim. Recovery rechecks expiry and the selected token under the UPDATE lock and counts only rows actually changed. Expired pre-upgrade rows with null tokens can still be recovered.
+
+Handlers receive an optional-to-consume second argument: taskId, AbortSignal and assertActive(). The signal aborts on renewal failure, lost ownership or local expiry. A query acknowledgement delayed beyond the local deadline does not revive the handler. Heartbeats serialize; shutdown stops future renewals and waits for the one already in flight. The queue stop function still drains active handlers. A handler that ignores cancellation may continue external work; queue state fencing cannot forcibly undo that work.
+
+This is an at-least-once queue, not exactly-once billing or provider execution. Before external work, cooperative handlers should call assertActive and pass the signal to cancellable operations. That read is not an atomic domain-write fence. Domain records must independently identify/fence their execution attempt and preserve ambiguous external outcomes. Chat now applies its phase-aware response execution fence; see core-chat/RESPONSE_NOTES.md. Renewing a queue task alone never authorizes a second generation or refund.
+
+Upgrade order: apply the additive migration, drain/stop old worker binaries, then start the new workers. Do not mix old unfenced workers with new workers and claim lease isolation. No task payload conversion is required. Administrative task replay must not silently change a live claim into pending; require the domain's reconciliation policy. An active heartbeat can continue indefinitely if the handler never finishes, so provider/request time limits and operational cancellation remain separate concerns.
+
+Verification uses synthetic rows in disposable PostgreSQL databases. Independent connections exercise a late success and failure after replacement, renewal racing stale recovery, pre-upgrade null-token recovery and ownership/expiry checks. Fake-clock unit tests cover long-running renewal, database errors, stalled queries, delayed claim acknowledgement, cancellation and draining heartbeat shutdown. Native database heartbeat SQL is also exercised. No real external work is used.
+
+Workers may register an awaited beforePoll hook for domain recovery. Failure prevents dispatch for that poll; shutdown drains the hook. DbTaskContext exposes its server-generated lockToken so a domain can bind durable execution to the queue owner and enforce atomic write fences. Never accept that token from a customer.
+
+## Request scope (2026-10-23)
+
+enqueueTask stores getScope() in saas_task_queue.scope (migration 0068, nullable varchar(40)) and pollAndProcess runs the handler inside withScopeAsync(task.scope). Tasks queued outside a request keep NULL and run unscoped. The column is informational for the lease logic; stale recovery and terminal writes do not depend on it.
+
+BullMQ queues constructed through createQueue assign the request scope on add and addBulk. The top-level __indigoScope field is reserved and never comes from caller data. The original object format remains readable. A scoped array or primitive uses a versioned envelope. The worker restores the scope before invoking the processor and refuses malformed scope markers. Upgrade workers before producers begin sending scoped non-object payloads. Queue payloads must be JSON serializable. The database fallback stores its scope separately.
+
+The scheduler template also receives the current scope. Schedule IDs remain deployment-wide, so use distinct IDs for different sites. Inside a worker, `job.updateData` preserves the scope captured on delivery, even inside another site's callback. Processors receive the BullMQ cancellation signal and see only payload data. This guarantee applies to worker deliveries and excludes direct edits to raw jobs fetched from Redis.

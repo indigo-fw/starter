@@ -1,0 +1,9 @@
+# Runtime trace projection
+
+Retained production traces can refer to an original source snapshot and an independent dependency install. createRuntimeTraceProjector relocates only exact edges whose normalized original paths exist in independently captured inventories. It needs neither the original source directory nor source execution. The caller must bind inventories and input trace hashes to one matching build and rehash payloads while copying; projection is not a substitute for capture, the strict artifact inspector or native acceptance.
+
+Each root has an explicit artifact prefix. Project metadata outside those roots needs a separate exact file alias. Roots cannot overlap; case collisions, duplicate sources/destinations, excessive inputs, unknown references, escapes, changed trace hashes, malformed traces and warned trace results refuse. Directory records preserve presence only and never select children. Original edge order/spelling and old/new hashes are returned for the receipt. Filesystem NFT references are not URL-decoded. Nothing executes, installs, migrates or deploys.
+
+compiledRuntimeLauncher emits start.mjs for the existing root server.js and .next build. It requires production mode, changes cwd to its own artifact and loads only the bounded serialized build configuration through Next's official __NEXT_PRIVATE_STANDALONE_CONFIG. The original next.config.ts is unnecessary. It preserves server-only and does not inject providers, credentials, roles or bypasses. The entire artifact must still pass strict inspection and actual app/worker/WebSocket/browser acceptance.
+
+The app launcher binds the packaging host platform and architecture and refuses a mismatch before reading Next configuration or importing the server. The maintained job already requires that same target. This prevents a Windows-native payload from partly starting on another OS; target-platform native acceptance is still required.
